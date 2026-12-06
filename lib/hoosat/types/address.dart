@@ -10,10 +10,15 @@ part 'address.freezed.dart';
 
 const kAddressIdPubKey = 0x00;
 const kAddressIdPubKeyECDSA = 0x01;
+const kAddressIdPubKeyHashMLDSA44 = 0x04;
 const kAddressIdScriptHash = 0x08;
 
 const kPublicKeyLength = 32;
 const kPublicKeySizeECDSA = 33;
+
+/// A quantum-safe (ML-DSA-44) address holds only the BLAKE2b-256 hash of the
+/// 1312-byte public key, never the key itself.
+const kPublicKeyHashLengthMLDSA44 = 32;
 
 class UnknownAddressTypeException implements Exception {
   final int type;
@@ -39,6 +44,12 @@ class Address with _$Address {
     required Uint8List publicKey,
   }) = _AddressPubKeyECDSA;
 
+  @Assert('hash.length == kPublicKeyHashLengthMLDSA44')
+  factory Address.pubKeyHashMLDSA44({
+    required AddressPrefix prefix,
+    required Uint8List hash,
+  }) = _AddressPubKeyHashMLDSA44;
+
   factory Address.scriptHash({
     required AddressPrefix prefix,
     required Uint8List hash,
@@ -55,6 +66,11 @@ class Address with _$Address {
         prefix: prefix,
         payload: publicKey,
         version: kAddressIdPubKeyECDSA,
+      ),
+      pubKeyHashMLDSA44: (prefix, hash) => _encodeAddress(
+        prefix: prefix,
+        payload: hash,
+        version: kAddressIdPubKeyHashMLDSA44,
       ),
       scriptHash: (prefix, hash) => _encodeAddress(
         prefix: prefix,
@@ -95,6 +111,11 @@ class Address with _$Address {
         return Address.publicKey(prefix: prefix, publicKey: payload);
       case kAddressIdPubKeyECDSA:
         return Address.pubKeyECDSA(prefix: prefix, publicKey: payload);
+      case kAddressIdPubKeyHashMLDSA44:
+        if (payload.length != kPublicKeyHashLengthMLDSA44) {
+          throw Exception('Invalid quantum-safe address length');
+        }
+        return Address.pubKeyHashMLDSA44(prefix: prefix, hash: payload);
       case kAddressIdScriptHash:
         return Address.scriptHash(prefix: prefix, hash: payload);
       default:
@@ -106,6 +127,7 @@ class Address with _$Address {
     return when(
       publicKey: (_, publicKey) => Uint8List.fromList(publicKey),
       pubKeyECDSA: (_, publicKey) => Uint8List.fromList(publicKey),
+      pubKeyHashMLDSA44: (_, hash) => Uint8List.fromList(hash),
       scriptHash: (_, hash) => Uint8List.fromList(hash),
     );
   }

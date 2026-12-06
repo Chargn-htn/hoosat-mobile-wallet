@@ -23,6 +23,8 @@ mixin _$Address {
         publicKey,
     required TResult Function(AddressPrefix prefix, Uint8List publicKey)
         pubKeyECDSA,
+    required TResult Function(AddressPrefix prefix, Uint8List hash)
+        pubKeyHashMLDSA44,
     required TResult Function(AddressPrefix prefix, Uint8List hash) scriptHash,
   }) =>
       throw _privateConstructorUsedError;
@@ -30,6 +32,7 @@ mixin _$Address {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
     TResult? Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult? Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
     TResult? Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
   }) =>
       throw _privateConstructorUsedError;
@@ -37,6 +40,7 @@ mixin _$Address {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
     TResult Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
     TResult Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
     required TResult orElse(),
   }) =>
@@ -45,6 +49,8 @@ mixin _$Address {
   TResult map<TResult extends Object?>({
     required TResult Function(_AddressPublicKey value) publicKey,
     required TResult Function(_AddressPubKeyECDSA value) pubKeyECDSA,
+    required TResult Function(_AddressPubKeyHashMLDSA44 value)
+        pubKeyHashMLDSA44,
     required TResult Function(_AddressScriptHash value) scriptHash,
   }) =>
       throw _privateConstructorUsedError;
@@ -52,6 +58,7 @@ mixin _$Address {
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_AddressPublicKey value)? publicKey,
     TResult? Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult? Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
     TResult? Function(_AddressScriptHash value)? scriptHash,
   }) =>
       throw _privateConstructorUsedError;
@@ -59,6 +66,7 @@ mixin _$Address {
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_AddressPublicKey value)? publicKey,
     TResult Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
     TResult Function(_AddressScriptHash value)? scriptHash,
     required TResult orElse(),
   }) =>
@@ -177,6 +185,8 @@ class _$AddressPublicKeyImpl extends _AddressPublicKey {
         publicKey,
     required TResult Function(AddressPrefix prefix, Uint8List publicKey)
         pubKeyECDSA,
+    required TResult Function(AddressPrefix prefix, Uint8List hash)
+        pubKeyHashMLDSA44,
     required TResult Function(AddressPrefix prefix, Uint8List hash) scriptHash,
   }) {
     return publicKey(prefix, this.publicKey);
@@ -187,6 +197,7 @@ class _$AddressPublicKeyImpl extends _AddressPublicKey {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
     TResult? Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult? Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
     TResult? Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
   }) {
     return publicKey?.call(prefix, this.publicKey);
@@ -197,6 +208,7 @@ class _$AddressPublicKeyImpl extends _AddressPublicKey {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
     TResult Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
     TResult Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
     required TResult orElse(),
   }) {
@@ -211,6 +223,8 @@ class _$AddressPublicKeyImpl extends _AddressPublicKey {
   TResult map<TResult extends Object?>({
     required TResult Function(_AddressPublicKey value) publicKey,
     required TResult Function(_AddressPubKeyECDSA value) pubKeyECDSA,
+    required TResult Function(_AddressPubKeyHashMLDSA44 value)
+        pubKeyHashMLDSA44,
     required TResult Function(_AddressScriptHash value) scriptHash,
   }) {
     return publicKey(this);
@@ -221,6 +235,7 @@ class _$AddressPublicKeyImpl extends _AddressPublicKey {
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_AddressPublicKey value)? publicKey,
     TResult? Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult? Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
     TResult? Function(_AddressScriptHash value)? scriptHash,
   }) {
     return publicKey?.call(this);
@@ -231,6 +246,7 @@ class _$AddressPublicKeyImpl extends _AddressPublicKey {
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_AddressPublicKey value)? publicKey,
     TResult Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
     TResult Function(_AddressScriptHash value)? scriptHash,
     required TResult orElse(),
   }) {
@@ -333,6 +349,8 @@ class _$AddressPubKeyECDSAImpl extends _AddressPubKeyECDSA {
         publicKey,
     required TResult Function(AddressPrefix prefix, Uint8List publicKey)
         pubKeyECDSA,
+    required TResult Function(AddressPrefix prefix, Uint8List hash)
+        pubKeyHashMLDSA44,
     required TResult Function(AddressPrefix prefix, Uint8List hash) scriptHash,
   }) {
     return pubKeyECDSA(prefix, this.publicKey);
@@ -343,6 +361,7 @@ class _$AddressPubKeyECDSAImpl extends _AddressPubKeyECDSA {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
     TResult? Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult? Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
     TResult? Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
   }) {
     return pubKeyECDSA?.call(prefix, this.publicKey);
@@ -353,6 +372,7 @@ class _$AddressPubKeyECDSAImpl extends _AddressPubKeyECDSA {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
     TResult Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
     TResult Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
     required TResult orElse(),
   }) {
@@ -367,6 +387,8 @@ class _$AddressPubKeyECDSAImpl extends _AddressPubKeyECDSA {
   TResult map<TResult extends Object?>({
     required TResult Function(_AddressPublicKey value) publicKey,
     required TResult Function(_AddressPubKeyECDSA value) pubKeyECDSA,
+    required TResult Function(_AddressPubKeyHashMLDSA44 value)
+        pubKeyHashMLDSA44,
     required TResult Function(_AddressScriptHash value) scriptHash,
   }) {
     return pubKeyECDSA(this);
@@ -377,6 +399,7 @@ class _$AddressPubKeyECDSAImpl extends _AddressPubKeyECDSA {
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_AddressPublicKey value)? publicKey,
     TResult? Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult? Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
     TResult? Function(_AddressScriptHash value)? scriptHash,
   }) {
     return pubKeyECDSA?.call(this);
@@ -387,6 +410,7 @@ class _$AddressPubKeyECDSAImpl extends _AddressPubKeyECDSA {
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_AddressPublicKey value)? publicKey,
     TResult Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
     TResult Function(_AddressScriptHash value)? scriptHash,
     required TResult orElse(),
   }) {
@@ -413,6 +437,170 @@ abstract class _AddressPubKeyECDSA extends Address {
 }
 
 /// @nodoc
+abstract class _$$AddressPubKeyHashMLDSA44ImplCopyWith<$Res>
+    implements $AddressCopyWith<$Res> {
+  factory _$$AddressPubKeyHashMLDSA44ImplCopyWith(
+          _$AddressPubKeyHashMLDSA44Impl value,
+          $Res Function(_$AddressPubKeyHashMLDSA44Impl) then) =
+      __$$AddressPubKeyHashMLDSA44ImplCopyWithImpl<$Res>;
+  @override
+  @useResult
+  $Res call({AddressPrefix prefix, Uint8List hash});
+}
+
+/// @nodoc
+class __$$AddressPubKeyHashMLDSA44ImplCopyWithImpl<$Res>
+    extends _$AddressCopyWithImpl<$Res, _$AddressPubKeyHashMLDSA44Impl>
+    implements _$$AddressPubKeyHashMLDSA44ImplCopyWith<$Res> {
+  __$$AddressPubKeyHashMLDSA44ImplCopyWithImpl(
+      _$AddressPubKeyHashMLDSA44Impl _value,
+      $Res Function(_$AddressPubKeyHashMLDSA44Impl) _then)
+      : super(_value, _then);
+
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? prefix = null,
+    Object? hash = null,
+  }) {
+    return _then(_$AddressPubKeyHashMLDSA44Impl(
+      prefix: null == prefix
+          ? _value.prefix
+          : prefix // ignore: cast_nullable_to_non_nullable
+              as AddressPrefix,
+      hash: null == hash
+          ? _value.hash
+          : hash // ignore: cast_nullable_to_non_nullable
+              as Uint8List,
+    ));
+  }
+}
+
+/// @nodoc
+
+class _$AddressPubKeyHashMLDSA44Impl extends _AddressPubKeyHashMLDSA44 {
+  _$AddressPubKeyHashMLDSA44Impl({required this.prefix, required this.hash})
+      : super._();
+
+  @override
+  final AddressPrefix prefix;
+  @override
+  final Uint8List hash;
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$AddressPubKeyHashMLDSA44Impl &&
+            (identical(other.prefix, prefix) || other.prefix == prefix) &&
+            const DeepCollectionEquality().equals(other.hash, hash));
+  }
+
+  @override
+  int get hashCode => Object.hash(
+      runtimeType, prefix, const DeepCollectionEquality().hash(hash));
+
+  @JsonKey(ignore: true)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$AddressPubKeyHashMLDSA44ImplCopyWith<_$AddressPubKeyHashMLDSA44Impl>
+      get copyWith => __$$AddressPubKeyHashMLDSA44ImplCopyWithImpl<
+          _$AddressPubKeyHashMLDSA44Impl>(this, _$identity);
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function(AddressPrefix prefix, Uint8List publicKey)
+        publicKey,
+    required TResult Function(AddressPrefix prefix, Uint8List publicKey)
+        pubKeyECDSA,
+    required TResult Function(AddressPrefix prefix, Uint8List hash)
+        pubKeyHashMLDSA44,
+    required TResult Function(AddressPrefix prefix, Uint8List hash) scriptHash,
+  }) {
+    return pubKeyHashMLDSA44(prefix, hash);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
+    TResult? Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult? Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
+    TResult? Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
+  }) {
+    return pubKeyHashMLDSA44?.call(prefix, hash);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
+    TResult Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
+    TResult Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
+    required TResult orElse(),
+  }) {
+    if (pubKeyHashMLDSA44 != null) {
+      return pubKeyHashMLDSA44(prefix, hash);
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_AddressPublicKey value) publicKey,
+    required TResult Function(_AddressPubKeyECDSA value) pubKeyECDSA,
+    required TResult Function(_AddressPubKeyHashMLDSA44 value)
+        pubKeyHashMLDSA44,
+    required TResult Function(_AddressScriptHash value) scriptHash,
+  }) {
+    return pubKeyHashMLDSA44(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_AddressPublicKey value)? publicKey,
+    TResult? Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult? Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
+    TResult? Function(_AddressScriptHash value)? scriptHash,
+  }) {
+    return pubKeyHashMLDSA44?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_AddressPublicKey value)? publicKey,
+    TResult Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
+    TResult Function(_AddressScriptHash value)? scriptHash,
+    required TResult orElse(),
+  }) {
+    if (pubKeyHashMLDSA44 != null) {
+      return pubKeyHashMLDSA44(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _AddressPubKeyHashMLDSA44 extends Address {
+  factory _AddressPubKeyHashMLDSA44(
+      {required final AddressPrefix prefix,
+      required final Uint8List hash}) = _$AddressPubKeyHashMLDSA44Impl;
+  _AddressPubKeyHashMLDSA44._() : super._();
+
+  @override
+  AddressPrefix get prefix;
+  Uint8List get hash;
+  @override
+  @JsonKey(ignore: true)
+  _$$AddressPubKeyHashMLDSA44ImplCopyWith<_$AddressPubKeyHashMLDSA44Impl>
+      get copyWith => throw _privateConstructorUsedError;
+}
+
 abstract class _$$AddressScriptHashImplCopyWith<$Res>
     implements $AddressCopyWith<$Res> {
   factory _$$AddressScriptHashImplCopyWith(_$AddressScriptHashImpl value,
@@ -488,6 +676,8 @@ class _$AddressScriptHashImpl extends _AddressScriptHash {
         publicKey,
     required TResult Function(AddressPrefix prefix, Uint8List publicKey)
         pubKeyECDSA,
+    required TResult Function(AddressPrefix prefix, Uint8List hash)
+        pubKeyHashMLDSA44,
     required TResult Function(AddressPrefix prefix, Uint8List hash) scriptHash,
   }) {
     return scriptHash(prefix, hash);
@@ -498,6 +688,7 @@ class _$AddressScriptHashImpl extends _AddressScriptHash {
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
     TResult? Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult? Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
     TResult? Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
   }) {
     return scriptHash?.call(prefix, hash);
@@ -508,6 +699,7 @@ class _$AddressScriptHashImpl extends _AddressScriptHash {
   TResult maybeWhen<TResult extends Object?>({
     TResult Function(AddressPrefix prefix, Uint8List publicKey)? publicKey,
     TResult Function(AddressPrefix prefix, Uint8List publicKey)? pubKeyECDSA,
+    TResult Function(AddressPrefix prefix, Uint8List hash)? pubKeyHashMLDSA44,
     TResult Function(AddressPrefix prefix, Uint8List hash)? scriptHash,
     required TResult orElse(),
   }) {
@@ -522,6 +714,8 @@ class _$AddressScriptHashImpl extends _AddressScriptHash {
   TResult map<TResult extends Object?>({
     required TResult Function(_AddressPublicKey value) publicKey,
     required TResult Function(_AddressPubKeyECDSA value) pubKeyECDSA,
+    required TResult Function(_AddressPubKeyHashMLDSA44 value)
+        pubKeyHashMLDSA44,
     required TResult Function(_AddressScriptHash value) scriptHash,
   }) {
     return scriptHash(this);
@@ -532,6 +726,7 @@ class _$AddressScriptHashImpl extends _AddressScriptHash {
   TResult? mapOrNull<TResult extends Object?>({
     TResult? Function(_AddressPublicKey value)? publicKey,
     TResult? Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult? Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
     TResult? Function(_AddressScriptHash value)? scriptHash,
   }) {
     return scriptHash?.call(this);
@@ -542,6 +737,7 @@ class _$AddressScriptHashImpl extends _AddressScriptHash {
   TResult maybeMap<TResult extends Object?>({
     TResult Function(_AddressPublicKey value)? publicKey,
     TResult Function(_AddressPubKeyECDSA value)? pubKeyECDSA,
+    TResult Function(_AddressPubKeyHashMLDSA44 value)? pubKeyHashMLDSA44,
     TResult Function(_AddressScriptHash value)? scriptHash,
     required TResult orElse(),
   }) {

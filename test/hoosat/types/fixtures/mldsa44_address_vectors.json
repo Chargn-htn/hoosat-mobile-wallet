@@ -1,0 +1,89 @@
+{
+ "_about": "Made with the real HTND v2.19.2 wallet code from the PUBLIC test phrase 'abandon x11 about' (worthless, never funded). Only public data: address, public-key hash, output script.",
+ "vectors": [
+  {
+   "path": "m/0/0",
+   "address": "hoosat:qspne3k4ymnvh2z948qflw6t64xgcrw4tp397ujc92er9fedzep0gjjjl4pfe",
+   "testnetAddress": "hoosattest:qspne3k4ymnvh2z948qflw6t64xgcrw4tp397ujc92er9fedzep0gem2t99qe",
+   "pubKeyHash": "033cc6d526e6cba845a9c09fbb4bd54c8c0dd558625f72582ab232a72d1642f4",
+   "script": "76aa20033cc6d526e6cba845a9c09fbb4bd54c8c0dd558625f72582ab232a72d1642f488a6"
+  },
+  {
+   "path": "m/0/1",
+   "address": "hoosat:qneew2f34ce2cals8cs77mjrgxhhzzklx32204ewfh64c0n39c4n6uv5nvl4y",
+   "testnetAddress": "hoosattest:qneew2f34ce2cals8cs77mjrgxhhzzklx32204ewfh64c0n39c4n6h9v8umuy",
+   "pubKeyHash": "f3972931ae32ac77f03e21ef6e4341af710adf3454a7d72e4df55c3e712e2b3d",
+   "script": "76aa20f3972931ae32ac77f03e21ef6e4341af710adf3454a7d72e4df55c3e712e2b3d88a6"
+  },
+  {
+   "path": "m/0/2",
+   "address": "hoosat:qnexl6w7zjngtrpfamtss273wmu4khhdzrq4vxha2kq8l0adl5je6ew2q9egz",
+   "testnetAddress": "hoosattest:qnexl6w7zjngtrpfamtss273wmu4khhdzrq4vxha2kq8l0adl5je6j8j54apz",
+   "pubKeyHash": "f26fe9de14a6858c29eed7082bd176f95b5eed10c1561afd55807fbfadfd259d",
+   "script": "76aa20f26fe9de14a6858c29eed7082bd176f95b5eed10c1561afd55807fbfadfd259d88a6"
+  },
+  {
+   "path": "m/0/499",
+   "address": "hoosat:qj3wj95p2k694pedva3ktm7cvpnsx8hvtc3gfd8glms0y6h4g2n2j00k9nd8q",
+   "testnetAddress": "hoosattest:qj3wj95p2k694pedva3ktm7cvpnsx8hvtc3gfd8glms0y6h4g2n2jyxw3rfwq",
+   "pubKeyHash": "a2e9168155b45a872d676365efd86067031eec5e2284b4e8fee0f26af542a6a9",
+   "script": "76aa20a2e9168155b45a872d676365efd86067031eec5e2284b4e8fee0f26af542a6a988a6"
+  },
+  {
+   "path": "m/0/500",
+   "address": "hoosat:qj57xqprqqlslp8r696zzr33vpthj0qk6qt5gwd4dacc8zdx2g6w2z4aq8ezy",
+   "testnetAddress": "hoosattest:qj57xqprqqlslp8r696zzr33vpthj0qk6qt5gwd4dacc8zdx2g6w2fu95haty",
+   "pubKeyHash": "a9e30023003f0f84e3d174210e316057793c16d0174439b56f718389a65234e5",
+   "script": "76aa20a9e30023003f0f84e3d174210e316057793c16d0174439b56f718389a65234e588a6"
+  },
+  {
+   "path": "m/0/2999",
+   "address": "hoosat:qnweknuern9yrmftwn4xzdjhchrv9va09ku67kxhe92sgunqu7xszsdm674uy",
+   "testnetAddress": "hoosattest:qnweknuern9yrmftwn4xzdjhchrv9va09ku67kxhe92sgunqu7xszmyrww34y",
+   "pubKeyHash": "dd9b4f991cca41ed2b74ea613657c5c6c2b3af2db9af58d7c955047260e78d01",
+   "script": "76aa20dd9b4f991cca41ed2b74ea613657c5c6c2b3af2db9af58d7c955047260e78d0188a6"
+  },
+  {
+   "path": "m/1/0",
+   "address": "hoosat:qj3y85dyar2xarmd8dr4wmlgp7d4rg8nt6alvwaw8s6xd5vn8physx6v742d5",
+   "testnetAddress": "hoosattest:qj3y85dyar2xarmd8dr4wmlgp7d4rg8nt6alvwaw8s6xd5vn8physdn529wy5",
+   "pubKeyHash": "a243d1a4e8d46e8f6d3b47576fe80f9b51a0f35ebbf63bae3c3466d193386e48",
+   "script": "76aa20a243d1a4e8d46e8f6d3b47576fe80f9b51a0f35ebbf63bae3c3466d193386e4888a6"
+  },
+  {
+   "path": "m/1/1",
+   "address": "hoosat:qn3xrnwgjqg57lj0qhjrsw4ck46n9028wfkyhj96ctaqjl6p6y87j0rw95rhj",
+   "testnetAddress": "hoosattest:qn3xrnwgjqg57lj0qhjrsw4ck46n9028wfkyhj96ctaqjl6p6y87jy2k3y87j",
+   "pubKeyHash": "e261cdc890114f7e4f05e4383ab8b57532bd47726c4bc8bac2fa097f41d10fe9",
+   "script": "76aa20e261cdc890114f7e4f05e4383ab8b57532bd47726c4bc8bac2fa097f41d10fe988a6"
+  },
+  {
+   "path": "m/1/2",
+   "address": "hoosat:q3qz9y5k86lddgvehr835hfughurgts2wt7t8w5ptadnqcr0ssp4wduqtct6r",
+   "testnetAddress": "hoosattest:q3qz9y5k86lddgvehr835hfughurgts2wt7t8w5ptadnqcr0ssp4wx4clg0nr",
+   "pubKeyHash": "402292963ebed6a199b8cf1a5d3c45f8342e0a72fcb3ba815f5b30606f840357",
+   "script": "76aa20402292963ebed6a199b8cf1a5d3c45f8342e0a72fcb3ba815f5b30606f84035788a6"
+  },
+  {
+   "path": "m/1/499",
+   "address": "hoosat:q36m957m6vkel53nsvtucf7jxc35m2xkxrx9rp0c3gg66q4eeqdgj5axjrg3u",
+   "testnetAddress": "hoosattest:q36m957m6vkel53nsvtucf7jxc35m2xkxrx9rp0c3gg66q4eeqdgjl57xnvcu",
+   "pubKeyHash": "75b2d3dbd32d9fd2338317cc27d236234da8d630cc5185f88a11ad02b9c81a89",
+   "script": "76aa2075b2d3dbd32d9fd2338317cc27d236234da8d630cc5185f88a11ad02b9c81a8988a6"
+  },
+  {
+   "path": "m/1/500",
+   "address": "hoosat:qsd7x538h6xrgzzthd8d8knz8ax7v96xm9epvct69y2xtr9gxkt8vt79ka2mf",
+   "testnetAddress": "hoosattest:qsd7x538h6xrgzzthd8d8knz8ax7v96xm9epvct69y2xtr9gxkt8vqhazdwjf",
+   "pubKeyHash": "1be35227be8c34084bbb4ed3da623f4de61746d97216617a2914658ca8359676",
+   "script": "76aa201be35227be8c34084bbb4ed3da623f4de61746d97216617a2914658ca835967688a6"
+  },
+  {
+   "path": "m/1/2999",
+   "address": "hoosat:qjnjqdpnfju6m4d6gr3vgn73esklvvsugm8edkjadn8nj2xg8wv95hh45p8ym",
+   "testnetAddress": "hoosattest:qjnjqdpnfju6m4d6gr3vgn73esklvvsugm8edkjadn8nj2xg8wv95u7dq3rdm",
+   "pubKeyHash": "a72034334cb9add5ba40e2c44fd1cc2df6321c46cf96da5d6ccf3928c83b985a",
+   "script": "76aa20a72034334cb9add5ba40e2c44fd1cc2df6321c46cf96da5d6ccf3928c83b985a88a6"
+  }
+ ]
+}
