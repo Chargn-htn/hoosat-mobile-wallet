@@ -1,3 +1,4 @@
+import '../wallet_address/quantum_auto_setup.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -29,6 +30,9 @@ final _walletWatcherProvider = Provider.autoDispose((ref) {
   // any that belong to this wallet but are not tracked yet.
   ref.watch(accountMigrationProvider);
   ref.watch(accountAdoptionProvider);
+  // A wallet that can hold quantum-safe coins but has none set up yet gets
+  // them quietly (a restore whose setup could not reach the node).
+  ref.watch(quantumAutoSetupProvider);
 });
 
 /// Keeps wallet data (balance/tx/utxo/addresses) actively watched and

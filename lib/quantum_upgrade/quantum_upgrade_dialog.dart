@@ -12,6 +12,7 @@ import '../util/friendly_error.dart';
 import '../util/keep_awake.dart';
 import '../util/numberutil.dart';
 import '../util/ui_util.dart';
+import '../wallet_address/quantum_auto_setup.dart';
 import '../wallet_address/quantum_discovery.dart';
 import '../wallet_address/quantum_pool.dart';
 import '../widgets/app_simpledialog.dart';
@@ -89,6 +90,8 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
       //    unlocked wallet): create the pool if the wallet has none yet.
       try {
         final notifier = ref.read(addressNotifierProvider);
+        await setQuantumOptOut(ref.read(settingsRepositoryProvider),
+            ref.read(walletProvider).wid, false);
         if (notifier.hasQuantum) {
           await ensureQuantumPool(
             auth: ref.read(walletAuthProvider.notifier),

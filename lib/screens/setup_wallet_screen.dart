@@ -13,6 +13,7 @@ import '../wallet/wallet_types.dart';
 import '../wallet_address/address_discovery.dart';
 import '../quantum_upgrade/quantum_new_wallet.dart';
 import '../wallet_address/discovery_incomplete.dart';
+import '../wallet_address/quantum_auto_setup.dart';
 import '../wallet_address/quantum_discovery.dart';
 import '../wallet_address/quantum_pool.dart';
 import '../wallet_address/wallet_address.dart';
@@ -178,6 +179,10 @@ class SetupWalletScreen extends HookConsumerWidget {
         // for quantum-safe funds too, so restoring finds them. A wallet that
         // cannot hold them (passphrase, view-only, legacy), or one where this
         // fails, simply works as before: Home offers the upgrade later.
+        if (introData.generated && standardOnly) {
+          await setQuantumOptOut(
+              ref.read(settingsRepositoryProvider), wallet.wid, true);
+        }
         var quantumPool = <WalletAddress>[];
         final wantQuantum =
             auth.canUseQuantum && !(introData.generated && standardOnly);
@@ -193,7 +198,10 @@ class SetupWalletScreen extends HookConsumerWidget {
                   network: network,
                   usedAmong: introData.generated
                       ? null
-                      : (a) => quantumUsedAmong(client, api, a),
+                      : (a) => quantumUsedAmong(
+                            ref.read(hoosatClientProvider),
+                            ref.read(HoosatApiServiceProvider),
+                            a),
                   onProgress: (n) {
                     details.value = 'Quantum-safe addresses: $n checked';
                   },
