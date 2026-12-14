@@ -54,6 +54,9 @@ dependencies:
   collection: ^1.18.0
   fixnum: ^1.1.1
   pointycastle: ^4.0.0
+  # Quantum-safe (ML-DSA-44). Pure Dart, pinned exactly: it is young and unaudited,
+  # so every upgrade must be re-checked against the Go test vectors.
+  pqcrypto: 0.4.5
   flutter_portal: ^1.1.4
   flutter_gen: ^5.10.0
 
