@@ -1630,4 +1630,21 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get utxoSelectionHint => 'Veuillez sélectionner plus d\'UTXO';
+
+  @override
+  String get quantumSafeBadge => 'Quantum-safe';
+
+  @override
+  String get receiveQuantumNote =>
+      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+
+  @override
+  String get receiveUseStandard => 'Use a standard address instead';
+
+  @override
+  String get receiveUseQuantum => 'Use the quantum-safe address';
+
+  @override
+  String get receiveStandardWarning =>
+      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
 }

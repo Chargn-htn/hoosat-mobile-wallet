@@ -32,7 +32,10 @@ class ReceiveSheet extends HookConsumerWidget {
     final theme = ref.watch(themeProvider);
     final l10n = l10nOf(context);
 
-    final receiveAddress = ref.watch(selectedAddressProvider);
+    final receiveAddress = ref.watch(shownReceiveAddressProvider);
+    final hasQuantum = ref.watch(quantumReceiveAddressProvider) != null;
+    final useStandard = ref.watch(receiveUseStandardProvider);
+    final isQuantumShown = receiveAddress.type.isQuantum;
     final address = receiveAddress.encoded;
     final amount = ref.watch(amountProvider);
 
@@ -54,6 +57,8 @@ class ReceiveSheet extends HookConsumerWidget {
     }
 
     void selectAddress() {
+      // The list picks among standard addresses; the quantum-safe one is fixed.
+      if (isQuantumShown) return;
       Sheets.showAppHeightNineSheet(
         context: context,
         theme: theme,
@@ -149,6 +154,16 @@ class ReceiveSheet extends HookConsumerWidget {
                 ),
               ],
             ),
+            if (hasQuantum) ...[
+              const SizedBox(height: 8),
+              _QuantumReceiveBanner(
+                quantumShown: isQuantumShown,
+                useStandard: useStandard,
+                onToggle: () => ref
+                    .read(receiveUseStandardProvider.notifier)
+                    .state = !useStandard,
+              ),
+            ],
             const SizedBox(height: 20),
             ReceiveAmountField(hint: l10n.optionalLabel),
             Expanded(
@@ -196,6 +211,68 @@ class ReceiveSheet extends HookConsumerWidget {
             ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// Under the address: says whether it is quantum-safe, and lets the person
+/// switch to a standard address for someone who cannot pay a quantum-safe one.
+class _QuantumReceiveBanner extends ConsumerWidget {
+  const _QuantumReceiveBanner({
+    required this.quantumShown,
+    required this.useStandard,
+    required this.onToggle,
+  });
+
+  final bool quantumShown;
+  final bool useStandard;
+  final VoidCallback onToggle;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final theme = ref.watch(themeProvider);
+    final l10n = l10nOf(context);
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 28),
+      child: Column(
+        children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Icon(
+                quantumShown ? Icons.verified_user : Icons.warning_amber_rounded,
+                size: 16,
+                color: quantumShown ? theme.success : theme.primary,
+              ),
+              const SizedBox(width: 6),
+              Flexible(
+                child: Text(
+                  quantumShown ? l10n.quantumSafeBadge : l10n.receiveUseStandard,
+                  key: const Key('receive-quantum-badge'),
+                  style: TextStyle(
+                    color: theme.text,
+                    fontWeight: FontWeight.w600,
+                    fontSize: 13,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 4),
+          Text(
+            quantumShown ? l10n.receiveQuantumNote : l10n.receiveStandardWarning,
+            textAlign: TextAlign.center,
+            style: TextStyle(color: theme.text60, fontSize: 12),
+          ),
+          TextButton(
+            key: const Key('receive-quantum-toggle'),
+            onPressed: onToggle,
+            child: Text(
+              useStandard ? l10n.receiveUseQuantum : l10n.receiveUseStandard,
+            ),
+          ),
+        ],
       ),
     );
   }

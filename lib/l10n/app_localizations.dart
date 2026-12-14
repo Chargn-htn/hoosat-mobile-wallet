@@ -3072,6 +3072,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Please select more UTXOs'**
   String get utxoSelectionHint;
+
+  /// No description provided for @quantumSafeBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'Quantum-safe'**
+  String get quantumSafeBadge;
+
+  /// No description provided for @receiveQuantumNote.
+  ///
+  /// In en, this message translates to:
+  /// **'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.'**
+  String get receiveQuantumNote;
+
+  /// No description provided for @receiveUseStandard.
+  ///
+  /// In en, this message translates to:
+  /// **'Use a standard address instead'**
+  String get receiveUseStandard;
+
+  /// No description provided for @receiveUseQuantum.
+  ///
+  /// In en, this message translates to:
+  /// **'Use the quantum-safe address'**
+  String get receiveUseQuantum;
+
+  /// No description provided for @receiveStandardWarning.
+  ///
+  /// In en, this message translates to:
+  /// **'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.'**
+  String get receiveStandardWarning;
 }
 
 class _AppLocalizationsDelegate

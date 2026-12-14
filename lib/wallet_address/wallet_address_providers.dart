@@ -139,3 +139,25 @@ final receiveAddressProvider = Provider.autoDispose((ref) {
 final selectedAddressProvider = StateProvider.autoDispose((ref) {
   return ref.read(receiveAddressProvider);
 });
+
+/// The person chose "use a standard address instead" on the receive screen.
+/// Resets every time the screen closes: it always opens on the quantum-safe
+/// address when the wallet has one.
+final receiveUseStandardProvider = StateProvider.autoDispose<bool>((ref) => false);
+
+/// The wallet's quantum-safe address to receive on, or null when the wallet has
+/// no quantum-safe pool.
+final quantumReceiveAddressProvider = Provider.autoDispose<WalletAddress?>((ref) {
+  return ref.watch(
+    addressNotifierProvider.select((value) => value.quantumReceiveAddress),
+  );
+});
+
+/// The address the receive screen (and its share card) shows: the quantum-safe
+/// one unless there is none or the person asked for a standard address.
+final shownReceiveAddressProvider = Provider.autoDispose<WalletAddress>((ref) {
+  final standard = ref.watch(receiveUseStandardProvider);
+  final quantum = ref.watch(quantumReceiveAddressProvider);
+  if (!standard && quantum != null) return quantum;
+  return ref.watch(selectedAddressProvider);
+});

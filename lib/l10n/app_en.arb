@@ -688,5 +688,10 @@
   "txPendingActionRbf": "Replace by fee",
   "txInMempool": "in mempool",
   "utxoSelectionTitle": "Select utxos",
-  "utxoSelectionHint": "Please select more UTXOs"
+  "utxoSelectionHint": "Please select more UTXOs",
+  "quantumSafeBadge": "Quantum-safe",
+  "receiveQuantumNote": "This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.",
+  "receiveUseStandard": "Use a standard address instead",
+  "receiveUseQuantum": "Use the quantum-safe address",
+  "receiveStandardWarning": "A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address."
 }
