@@ -113,8 +113,9 @@ const kQuantumDiscoveryGap = 50;
 /// now, or any history), and the search runs on in batches of
 /// [kQuantumPoolStep] until [kQuantumDiscoveryGap] unused addresses follow the
 /// last used one (never past [kQuantumPoolMax]). Every address up to the last
-/// used one is marked used, so a quantum-safe address that has been spent from
-/// is never handed out for receiving again (spending reveals its public key).
+/// used one is marked used, so an address that has been spent from is not handed
+/// out for receiving again (a fresh address per payment keeps payments
+/// unlinkable).
 Future<List<WalletAddress>> buildQuantumPoolForSetup({
   required WalletAuthNotifier auth,
   required HoosatNetwork network,

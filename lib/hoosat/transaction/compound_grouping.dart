@@ -1,4 +1,6 @@
+import '../quantum/quantum_signing.dart';
 import '../transaction/types.dart';
+import '../types/address.dart';
 
 // ---------------------------------------------------------------------------
 // Merge down to a healthy handful, smallest coins first
@@ -108,6 +110,8 @@ List<(String, List<Utxo>)> planCompound({
       });
     for (final a in addresses) {
       if (excess <= 0) break;
+      // a quantum-safe input is about four times heavier: fewer per transaction
+      final cs = _chunkFor(a.key, chunkSize);
       // Smallest first; coins of equal value are ordered by their outpoint, so
       // the same coins always give the same plan (a plain sort is not stable).
       final coins = List.of(a.value)
@@ -120,11 +124,11 @@ List<(String, List<Utxo>)> planCompound({
       final m = coinsToMergeToRemove(
         excess < coins.length - 1 ? excess : coins.length - 1,
         available: coins.length,
-        chunkSize: chunkSize,
+        chunkSize: cs,
       );
       if (m < 2) continue;
       final smallest = coins.take(m).toList();
-      final txs = (m / chunkSize).ceil();
+      final txs = (m / cs).ceil();
       // spread evenly so every transaction has at least 2 inputs
       var from = 0;
       for (var t = 0; t < txs; t++) {
@@ -132,8 +136,22 @@ List<(String, List<Utxo>)> planCompound({
         plan.add((a.key, smallest.sublist(from, from + size)));
         from += size;
       }
-      excess -= coinsRemovedBy(m, chunkSize: chunkSize);
+      excess -= coinsRemovedBy(m, chunkSize: cs);
     }
   }
   return plan;
+}
+
+/// Chunk size for merging coins of [address]: the quantum-safe limit for a
+/// quantum-safe address, otherwise [classic].
+int _chunkFor(String address, int classic) {
+  try {
+    return isQuantumAddress(Address.decodeAddress(address))
+        ? (kMaxQuantumInputsPerTransaction < classic
+            ? kMaxQuantumInputsPerTransaction
+            : classic)
+        : classic;
+  } catch (_) {
+    return classic;
+  }
 }

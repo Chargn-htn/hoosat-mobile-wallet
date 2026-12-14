@@ -76,8 +76,9 @@ class WalletAddressNotifier extends SafeChangeNotifier
   int get quantumChangePoolSize => _quantumChange.allAddresses.length;
 
   /// The quantum-safe address to receive on: the first one not yet used (a
-  /// quantum-safe address reveals its public key when spent, so a used one is
-  /// never handed out again). Null when there is no pool.
+  /// fresh address for every payment keeps payments unlinkable; that is a
+  /// privacy habit, not a safety need: ML-DSA keys stay quantum-safe when an
+  /// address is used again). Null when there is no pool.
   WalletAddress? get quantumReceiveAddress =>
       _quantumReceive.nextUnusedAddress ?? _quantumReceive.lastUsedAddress;
 
@@ -160,6 +161,12 @@ class WalletAddressNotifier extends SafeChangeNotifier
     if (mode == ChangeAddressMode.keepPerAddress) {
       return fromAddress ?? defaultReceiveAddress;
     }
+    // A wallet with a quantum-safe pool hands change back to its quantum-safe
+    // change address: spending a quantum-safe coin must never leave the change
+    // on a standard address (the HTND 2.19.1 trap), and for a payment made
+    // from standard coins it upgrades the change for free.
+    final quantumChange = quantumChangeAddress;
+    if (quantumChange != null) return quantumChange;
     return nextChangeAddress;
   }
 

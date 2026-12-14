@@ -1,10 +1,10 @@
-import 'dart:math';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app_providers.dart';
 import '../hoosat/hoosat.dart';
 import '../wallet_address/wallet_address.dart';
+import '../hoosat/transaction/input_limits.dart';
 
 /// Which address this send draws from. It starts as MAIN: everything that is
 /// not set aside in a named account. Money in an account is only spent when the
@@ -45,7 +45,7 @@ final sendSpendableAmountProvider =
 final maxSendForProvider =
     Provider.autoDispose.family<Amount, WalletAddress?>((ref, address) {
   final utxos = ref.watch(sendSpendableUtxosForProvider(address));
-  final maxInputs = min(utxos.length, kMaxInputsPerTransaction);
+  final maxInputs = maxInputsFor(utxos);
 
   final maxWithFees =
       utxos.take(maxInputs).fold<BigInt>(BigInt.zero, (total, element) {

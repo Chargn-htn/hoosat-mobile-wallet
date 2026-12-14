@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'dart:math';
 
 import 'package:decimal/decimal.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -19,6 +18,7 @@ import '../util/biometrics.dart';
 import '../util/hapticutil.dart';
 import '../util/sharedprefsutil.dart';
 import '../util/vault.dart';
+import '../hoosat/transaction/input_limits.dart';
 
 final timeProvider = StreamProvider.autoDispose<DateTime>((ref) {
   return Stream.periodic(
@@ -226,7 +226,7 @@ final privacyOverlayDisabledProvider = StateProvider((ref) => false);
 
 final maxSendProvider = Provider.autoDispose((ref) {
   final utxos = ref.watch(spendableUtxosProvider);
-  final maxInputs = min(utxos.length, kMaxInputsPerTransaction);
+  final maxInputs = maxInputsFor(utxos);
 
   final maxWithFees =
       utxos.take(maxInputs).fold<BigInt>(BigInt.zero, (total, element) {

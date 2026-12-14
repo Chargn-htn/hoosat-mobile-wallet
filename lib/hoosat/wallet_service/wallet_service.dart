@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:flutter/foundation.dart' show visibleForTesting;
 
 import '../hoosat_client.dart';
+import '../transaction/input_limits.dart';
 import '../quantum/quantum_signing.dart';
 import '../transaction.dart';
 import '../transaction/mass_calculator.dart';
@@ -84,7 +85,7 @@ class WalletService {
     Amount? priorityFee,
   }) {
     final selectedUtxos =
-        spendableUtxos.take(kMaxInputsPerTransaction).toList();
+        spendableUtxos.take(maxInputsFor(spendableUtxos)).toList();
     final fee = BigInt.from(selectedUtxos.length) * feePerInput +
         (priorityFee?.raw ?? BigInt.zero);
     final selectedTotal = selectedUtxos.fold<BigInt>(
