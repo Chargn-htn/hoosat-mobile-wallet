@@ -46,6 +46,8 @@ BigInt? parseUpgradeAmount(String text) {
 class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
   bool _running = false;
   bool _showMore = false;
+  bool _showCoins = false;
+  final Set<String> _chosen = {};
   UpgradeProgress? _progress;
   QuantumUpgradeRunner? _runner;
   String? _setupError;
@@ -98,11 +100,15 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
       var target = _target;
       if (target == null || target.isEmpty) {
         final amount = parseUpgradeAmount(_amount.text);
+        // chosen coins win over an amount; neither means everything
+        final selection = _chosen.isNotEmpty
+            ? UpgradeSelection.coins({..._chosen})
+            : amount == null
+                ? const UpgradeSelection.all()
+                : UpgradeSelection.amount(amount);
         target = chooseUpgradeTarget(
           ref.read(liveUtxosProvider),
-          amount == null
-              ? const UpgradeSelection.all()
-              : UpgradeSelection.amount(amount),
+          selection,
           skipAddresses: ref.read(accountAddressesProvider),
         );
         _target = target;
@@ -150,6 +156,43 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
       default:
         return l10n.upgradeQuantumBlockedLegacy;
     }
+  }
+
+  /// The standard-address coins worth moving (not in an account), largest
+  /// first, as a short list to tick. Shows the 100 largest.
+  Widget _buildCoinPicker(String symbol) {
+    final styles = ref.watch(stylesProvider);
+    final accounts = ref.watch(accountAddressesProvider);
+    final coins = [
+      for (final u in ref.watch(liveUtxosProvider))
+        if (isClassicCoin(u) && isWorthMoving(u) && !accounts.contains(u.address)) u
+    ]..sort((a, b) => b.utxoEntry.amount.compareTo(a.utxoEntry.amount));
+    final shown = coins.take(100).toList();
+    return ConstrainedBox(
+      constraints: const BoxConstraints(maxHeight: 220),
+      child: ListView(
+        shrinkWrap: true,
+        children: [
+          for (final u in shown)
+            CheckboxListTile(
+              key: Key('coin-${coinKey(u)}'),
+              dense: true,
+              value: _chosen.contains(coinKey(u)),
+              onChanged: (v) => setState(() {
+                if (v == true) {
+                  _chosen.add(coinKey(u));
+                } else {
+                  _chosen.remove(coinKey(u));
+                }
+              }),
+              title: Text(
+                '${NumberUtil.formatedAmount(Amount.raw(u.utxoEntry.amount))} $symbol',
+                style: styles.textStyleParagraph,
+              ),
+            ),
+        ],
+      ),
+    );
   }
 
   @override
@@ -227,15 +270,31 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
                     ),
                   ),
                 ),
-                if (_showMore)
+                if (_showMore) ...[
                   TextField(
                     key: const Key('upgrade-amount'),
                     controller: _amount,
+                    enabled: _chosen.isEmpty,
                     keyboardType:
                         const TextInputType.numberWithOptions(decimal: true),
                     decoration:
                         InputDecoration(labelText: l10n.upgradeQuantumAmountLabel),
                   ),
+                  InkWell(
+                    key: const Key('upgrade-choose-coins'),
+                    onTap: () => setState(() => _showCoins = !_showCoins),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 8),
+                      child: Text(
+                        _chosen.isEmpty
+                            ? l10n.upgradeQuantumChooseCoins
+                            : l10n.upgradeQuantumCoinsChosen(_count(_chosen.length)),
+                        style: styles.textStyleSettingItemHeader,
+                      ),
+                    ),
+                  ),
+                  if (_showCoins) _buildCoinPicker(symbol),
+                ],
               ],
             ],
             if (_setupError != null) ...[

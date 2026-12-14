@@ -1720,4 +1720,12 @@ class AppLocalizationsRo extends AppLocalizations {
   @override
   String get upgradeQuantumAccountsNote =>
       'Money you set aside in accounts is not moved.';
+
+  @override
+  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+
+  @override
+  String upgradeQuantumCoinsChosen(String count) {
+    return '$count coins chosen';
+  }
 }

@@ -3241,6 +3241,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Money you set aside in accounts is not moved.'**
   String get upgradeQuantumAccountsNote;
+
+  /// No description provided for @upgradeQuantumChooseCoins.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose which coins to upgrade'**
+  String get upgradeQuantumChooseCoins;
+
+  /// No description provided for @upgradeQuantumCoinsChosen.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} coins chosen'**
+  String upgradeQuantumCoinsChosen(String count);
 }
 
 class _AppLocalizationsDelegate
