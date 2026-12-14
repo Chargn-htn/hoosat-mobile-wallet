@@ -101,3 +101,68 @@ Future<int> ensureQuantumPool({
   }
   return added;
 }
+
+/// How many unused quantum-safe addresses must follow the last used one before
+/// the search stops (the same idea as the standard address gap).
+const kQuantumDiscoveryGap = 50;
+
+/// Builds the pool for a wallet that is being set up (the box is still empty).
+///
+/// A NEW wallet just gets the starting pool. An IMPORTED one is searched for
+/// funds: [usedAmong] says which of a batch of addresses have been used (funds
+/// now, or any history), and the search runs on in batches of
+/// [kQuantumPoolStep] until [kQuantumDiscoveryGap] unused addresses follow the
+/// last used one (never past [kQuantumPoolMax]). Every address up to the last
+/// used one is marked used, so a quantum-safe address that has been spent from
+/// is never handed out for receiving again (spending reveals its public key).
+Future<List<WalletAddress>> buildQuantumPoolForSetup({
+  required WalletAuthNotifier auth,
+  required HoosatNetwork network,
+  Future<Set<String>> Function(List<String> addresses)? usedAmong,
+  void Function(int checked)? onProgress,
+}) async {
+  if (!auth.canUseQuantum) {
+    throw StateError('This wallet cannot hold quantum-safe coins');
+  }
+  final prefix = addressPrefixForNetwork(network);
+  final result = <WalletAddress>[];
+  var checked = 0;
+  for (final type in const [
+    AddressType.quantumReceive,
+    AddressType.quantumChange,
+  ]) {
+    var size = 0;
+    var lastUsed = -1;
+    final chain = <WalletAddress>[];
+    while (size < kQuantumPoolMax) {
+      final count = size + kQuantumPoolStep > kQuantumPoolMax
+          ? kQuantumPoolMax - size
+          : kQuantumPoolStep;
+      final hashes = await auth.quantumPublicKeyHashes(
+        chain: type.chain,
+        startIndex: size,
+        count: count,
+      );
+      final batch = quantumPoolAddresses(
+        type: type,
+        startIndex: size,
+        publicKeyHashes: hashes,
+        prefix: prefix,
+      );
+      chain.addAll(batch);
+      size += count;
+      checked += count;
+      onProgress?.call(checked);
+      if (usedAmong == null) break; // a new wallet: the starting pool is enough
+      final used = await usedAmong([for (final a in batch) a.encoded]);
+      for (final a in batch) {
+        if (used.contains(a.encoded) && a.index > lastUsed) lastUsed = a.index;
+      }
+      if (size - 1 - lastUsed >= kQuantumDiscoveryGap) break;
+    }
+    result.addAll([
+      for (final a in chain) a.copyWith(used: a.index <= lastUsed),
+    ]);
+  }
+  return result;
+}

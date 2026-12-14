@@ -1629,4 +1629,14 @@ class AppLocalizationsZh extends AppLocalizations {
   String upgradeQuantumProgress(String left, String total) {
     return '$left of $total coins left to move';
   }
+
+  @override
+  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+
+  @override
+  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+
+  @override
+  String get newStandardWalletNote =>
+      'A standard wallet is not quantum-safe. You can upgrade it later.';
 }

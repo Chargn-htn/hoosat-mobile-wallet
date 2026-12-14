@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:fixnum/fixnum.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
@@ -11,7 +12,9 @@ import '../hoosat/hoosat.dart';
 import '../l10n/l10n.dart';
 import '../wallet/wallet_types.dart';
 import '../wallet_address/address_discovery.dart';
+import '../quantum_upgrade/quantum_new_wallet.dart';
 import '../wallet_address/discovery_incomplete.dart';
+import '../wallet_address/quantum_pool.dart';
 import '../wallet_address/wallet_address.dart';
 import 'setup_failed_page.dart';
 
@@ -44,6 +47,9 @@ class SetupWalletScreen extends HookConsumerWidget {
         setupFailed.value = false;
         final introData = ref.read(introDataProvider);
         ref.read(introDataProvider.notifier).clear();
+        // "Advanced: create a standard wallet" applies to this one wallet only.
+        final standardOnly = ref.read(createStandardWalletProvider);
+        ref.read(createStandardWalletProvider.notifier).state = false;
 
         final seed = await introData.seed;
 
@@ -166,13 +172,58 @@ class SetupWalletScreen extends HookConsumerWidget {
           discovery = addressDiscovery.newWalletDiscoveryResult;
         }
 
+        // Quantum-safe addresses (public data, made from the seed while the
+        // wallet is unlocked). A NEW wallet gets them from the start unless the
+        // person chose "create a standard wallet"; an IMPORTED one is searched
+        // for quantum-safe funds too, so restoring finds them. A wallet that
+        // cannot hold them (passphrase, view-only, legacy), or one where this
+        // fails, simply works as before: Home offers the upgrade later.
+        var quantumPool = <WalletAddress>[];
+        final wantQuantum =
+            auth.canUseQuantum && !(introData.generated && standardOnly);
+        if (wantQuantum) {
+          try {
+            message.value = l10n.walletSetupQuantum;
+            Future<Set<String>> usedAmong(List<String> addresses) async {
+              final used = <String>{};
+              final entries = await client.getBalancesByAddresses(addresses);
+              for (final e in entries) {
+                if (e.balance > Int64.ZERO) used.add(e.address);
+              }
+              // Spent-from addresses are empty: the explorer's history shows
+              // them (best effort; a testnet has no explorer).
+              for (final a in addresses) {
+                if (used.contains(a)) continue;
+                try {
+                  if (await api.getTxCountForAddress(a, retryCount: 1) > 0) used.add(a);
+                } catch (_) {}
+              }
+              return used;
+            }
+
+            quantumPool = await buildQuantumPoolForSetup(
+              auth: auth,
+              network: network,
+              usedAmong: introData.generated ? null : usedAmong,
+              onProgress: (n) {
+                details.value = 'Quantum-safe addresses: $n checked';
+              },
+            );
+          } catch (e, st) {
+            ref
+                .read(loggerProvider)
+                .e('Quantum pool setup failed', error: e, stackTrace: st);
+            quantumPool = [];
+          }
+        }
+
         final walletRepository = ref.read(walletRepositoryProvider);
         await walletRepository.openWalletBoxes(wallet, networkId: networkId);
 
         final addressBox = ref.read(addressBoxProvider(wallet));
 
         await addressBox.setAll(Map.fromEntries(
-          discovery.addresses.map(
+          [...discovery.addresses, ...quantumPool].map(
             (address) => MapEntry(address.key, address),
           ),
         ));

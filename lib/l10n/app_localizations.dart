@@ -3217,6 +3217,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{left} of {total} coins left to move'**
   String upgradeQuantumProgress(String left, String total);
+
+  /// No description provided for @walletSetupQuantum.
+  ///
+  /// In en, this message translates to:
+  /// **'Setting up quantum-safe addresses…'**
+  String get walletSetupQuantum;
+
+  /// No description provided for @newStandardWalletAdvanced.
+  ///
+  /// In en, this message translates to:
+  /// **'Advanced: create a standard wallet'**
+  String get newStandardWalletAdvanced;
+
+  /// No description provided for @newStandardWalletNote.
+  ///
+  /// In en, this message translates to:
+  /// **'A standard wallet is not quantum-safe. You can upgrade it later.'**
+  String get newStandardWalletNote;
 }
 
 class _AppLocalizationsDelegate

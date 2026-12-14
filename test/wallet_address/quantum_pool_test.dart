@@ -66,6 +66,7 @@ Future<WalletAuthNotifier> _auth({
 }
 
 void main() {
+  group('setup pool', setupPoolTests);
   late Directory dir;
   late TypedBox<WalletAddress> box;
   late WalletAuthNotifier auth;
@@ -264,4 +265,86 @@ void main() {
     expect(kQuantumPoolLowWater < kQuantumPoolStart, isTrue);
     expect(kMaxQuantumInputsPerTransaction, 20);
   });
+}
+
+// ---- the pool for a wallet being set up (new or imported) ------------------
+void setupPoolTests() {
+  late WalletAuthNotifier auth;
+  setUp(() async => auth = await _auth());
+
+  test('a new wallet gets the starting pool, nothing marked used', () async {
+    final pool = await buildQuantumPoolForSetup(
+        auth: auth, network: HoosatNetwork.mainnet);
+    expect(pool.length, 2 * kQuantumPoolStart);
+    expect(pool.every((a) => !a.used), isTrue);
+    expect(pool.where((a) => a.type == AddressType.quantumReceive).length, 50);
+  });
+
+  test('an imported wallet with no funds stops after one batch per chain',
+      () async {
+    var calls = 0;
+    final pool = await buildQuantumPoolForSetup(
+        auth: auth,
+        network: HoosatNetwork.mainnet,
+        usedAmong: (a) async {
+          calls++;
+          return <String>{};
+        });
+    expect(pool.length, 2 * kQuantumPoolStart);
+    expect(calls, 2, reason: 'one batch per chain; 50 unused meets the gap');
+  });
+
+  test('an imported wallet: funds at 3 and 60 keep the search going and mark up to 60 used',
+      () async {
+    // find the real addresses of m/0/3 and m/0/60 first
+    final probe = await buildQuantumPoolForSetup(
+        auth: auth,
+        network: HoosatNetwork.mainnet,
+        usedAmong: (a) async => <String>{});
+    final recv = probe.where((a) => a.type == AddressType.quantumReceive).toList();
+    // make a bigger pool by pretending index 60 is used (needs a second batch)
+    final big = await buildQuantumPoolForSetup(
+        auth: auth,
+        network: HoosatNetwork.mainnet,
+        usedAmong: (addrs) async {
+          // only the second batch can contain index 60, so build its address
+          return {
+            recv[3].encoded,
+            ...addrs.where((a) => a.isNotEmpty && a == _addrAt(auth, 0, 60)),
+          };
+        });
+    final r = big.where((a) => a.type == AddressType.quantumReceive).toList();
+    expect(r.length >= 110, isTrue, reason: '60 used + 50 gap');
+    expect(r.where((a) => a.index <= 60).every((a) => a.used), isTrue);
+    expect(r.where((a) => a.index > 60).every((a) => !a.used), isTrue);
+    final c = big.where((a) => a.type == AddressType.quantumChange).toList();
+    expect(c.length, kQuantumPoolStart);
+    expect(c.every((a) => !a.used), isTrue);
+  });
+
+  test('the search never goes past the 3,000 Manager range', () async {
+    final pool = await buildQuantumPoolForSetup(
+        auth: auth,
+        network: HoosatNetwork.mainnet,
+        // everything "used": the search would run forever without the cap
+        usedAmong: (addrs) async => addrs.toSet());
+    final r = pool.where((a) => a.type == AddressType.quantumReceive).toList();
+    expect(r.length, kQuantumPoolMax);
+    expect(r.last.index, kQuantumPoolMax - 1);
+    expect(r.every((a) => a.used), isTrue);
+  }, timeout: const Timeout(Duration(minutes: 5)));
+
+  test('a passphrase wallet is refused', () async {
+    final a = await _auth(passphrase: true);
+    expect(() => buildQuantumPoolForSetup(auth: a, network: HoosatNetwork.mainnet),
+        throwsStateError);
+  });
+}
+
+String _addrAt(WalletAuthNotifier auth, int chain, int index) {
+  // the same derivation the pool uses (computed directly from the seed)
+  final kp = deriveQuantumKeyPair(hexToBytes(_seedHex), chain, index);
+  return Address.pubKeyHashMLDSA44(
+          prefix: AddressPrefix.hoosat, hash: kp.publicKeyHash)
+      .encoded;
 }

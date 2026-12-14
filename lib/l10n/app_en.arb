@@ -716,5 +716,8 @@
   "upgradeQuantumBlockedLegacy": "This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.",
   "upgradeQuantumSetupFailed": "Could not set up the quantum-safe addresses. Your coins are safe. Please try again.",
   "upgradeQuantumProgress": "{left} of {total} coins left to move",
-  "@upgradeQuantumProgress": {"placeholders": {"left": {"type": "String"}, "total": {"type": "String"}}}
+  "@upgradeQuantumProgress": {"placeholders": {"left": {"type": "String"}, "total": {"type": "String"}}},
+  "walletSetupQuantum": "Setting up quantum-safe addresses…",
+  "newStandardWalletAdvanced": "Advanced: create a standard wallet",
+  "newStandardWalletNote": "A standard wallet is not quantum-safe. You can upgrade it later."
 }

@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../app_router.dart';
 import '../l10n/l10n.dart';
+import '../quantum_upgrade/quantum_new_wallet.dart';
 import '../util/ui_util.dart';
 import '../widgets/buttons.dart';
 import 'intro_providers.dart';
@@ -23,6 +24,11 @@ class IntroActionsWidget extends ConsumerWidget {
       }
     }
 
+    void newStandardWallet() {
+      ref.read(createStandardWalletProvider.notifier).state = true;
+      newWallet();
+    }
+
     void importWallet() {
       final notifier = ref.read(introStateProvider.notifier);
       notifier.importSelect();
@@ -39,6 +45,12 @@ class IntroActionsWidget extends ConsumerWidget {
         PrimaryOutlineButton(
           title: l10n.importWallet,
           onPressed: importWallet,
+        ),
+        const SizedBox(height: 8),
+        TextButton(
+          key: const Key('new-standard-wallet'),
+          onPressed: newStandardWallet,
+          child: Text(l10n.newStandardWalletAdvanced),
         ),
       ]),
     );
