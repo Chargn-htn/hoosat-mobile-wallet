@@ -98,7 +98,15 @@ class SetupWalletScreen extends HookConsumerWidget {
         await auth.unlock(password: introData.password);
 
         // address discovery
-        final client = ref.read(hoosatClientProvider);
+        // The wallet's own connection for the whole setup. The shared node client
+        // is rebuilt now and then while a wallet is being set up, and a search
+        // that holds the old one dies with 'Channel shutting down' (so funds on
+        // a restored wallet were reported as not found).
+        final nodeConfig = ref.read(hoosatNodeConfigProvider);
+        final nodeHost =
+            ref.read(resolvedNodeHostProvider).valueOrNull ?? nodeConfig.url;
+        final client =
+            HoosatClient.url(nodeHost, isSecure: nodeConfig.isSecure);
         final api = ref.read(HoosatApiServiceProvider);
         final addressGenerator = auth.addressGenerator(network);
 
@@ -198,10 +206,7 @@ class SetupWalletScreen extends HookConsumerWidget {
                   network: network,
                   usedAmong: introData.generated
                       ? null
-                      : (a) => quantumUsedAmong(
-                            ref.read(hoosatClientProvider),
-                            ref.read(HoosatApiServiceProvider),
-                            a),
+                      : (a) => quantumUsedAmong(client, api, a),
                   onProgress: (n) {
                     details.value = 'Quantum-safe addresses: $n checked';
                   },
@@ -218,6 +223,8 @@ class SetupWalletScreen extends HookConsumerWidget {
             quantumPool = [];
           }
         }
+
+        await client.close();
 
         final walletRepository = ref.read(walletRepositoryProvider);
         await walletRepository.openWalletBoxes(wallet, networkId: networkId);
