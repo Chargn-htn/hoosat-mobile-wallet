@@ -1604,116 +1604,120 @@ class AppLocalizationsPl extends AppLocalizations {
   String get utxoSelectionHint => 'Wybierz więcej UTXO';
 
   @override
-  String get quantumSafeBadge => 'Quantum-safe';
+  String get quantumSafeBadge => 'Odporny na komputery kwantowe';
 
   @override
   String get receiveQuantumNote =>
-      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+      'Ten adres jest odporny na komputery kwantowe. Niektóre portfele i giełdy nie mogą jeszcze na niego płacić. Jeśli płatność nie przejdzie, użyj zamiast tego adresu standardowego.';
 
   @override
-  String get receiveUseStandard => 'Use a standard address instead';
+  String get receiveUseStandard => 'Użyj zamiast tego adresu standardowego';
 
   @override
-  String get receiveUseQuantum => 'Use the quantum-safe address';
+  String get receiveUseQuantum => 'Użyj adresu odpornego na komputery kwantowe';
 
   @override
   String get receiveStandardWarning =>
-      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+      'Adres standardowy nie jest odporny na komputery kwantowe. Monety wysłane tutaj pozostają narażone, dopóki nie przeniesiesz ich na swój adres odporny na komputery kwantowe.';
 
   @override
-  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+  String get upgradeQuantumTitle =>
+      'Spraw, by portfel był odporny na komputery kwantowe';
 
   @override
   String get upgradeQuantumCardText =>
-      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+      'Przenieś monety na adres odporny na komputery kwantowe. Jedno dotknięcie, resztę zrobi aplikacja.';
 
   @override
-  String get upgradeQuantumButton => 'Upgrade';
+  String get upgradeQuantumButton => 'Ulepsz';
 
   @override
-  String get upgradeQuantumContinue => 'Continue';
+  String get upgradeQuantumContinue => 'Dalej';
 
   @override
-  String get upgradeQuantumStop => 'Stop';
+  String get upgradeQuantumStop => 'Zatrzymaj';
 
   @override
   String get upgradeQuantumExplain =>
-      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+      'Pewnego dnia komputery kwantowe mogą złamać klucze chroniące adresy standardowe. Adresy odporne na komputery kwantowe używają nowego rodzaju klucza, którego nie mogą złamać. Ulepszenie przenosi monety z Twoich adresów standardowych na Twój własny adres odporny na komputery kwantowe.';
 
   @override
   String upgradeQuantumFee(String symbol) {
-    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+    return 'Każda przeniesiona moneta kosztuje niewielką opłatę sieciową (około 0,0001 $symbol).';
   }
 
   @override
   String get upgradeQuantumKeepOpen =>
-      'This can take several minutes. Keep the app open.';
+      'To może potrwać kilka minut. Nie zamykaj aplikacji.';
 
   @override
   String upgradeQuantumStandardCoins(
       String count, String amount, String symbol) {
-    return '$count coins ($amount $symbol) on standard addresses';
+    return '$count monet ($amount $symbol) na adresach standardowych';
   }
 
   @override
   String upgradeQuantumSafeCoins(String count) {
-    return '$count coins on your quantum-safe address';
+    return '$count monet na Twoim adresie odpornym na komputery kwantowe';
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+  String get upgradeQuantumAllSafe =>
+      'Wszystkie Twoje monety są odporne na komputery kwantowe.';
 
   @override
   String get upgradeQuantumDone =>
-      'Done. Your coins are now on your quantum-safe address.';
+      'Gotowe. Twoje monety są teraz na adresie odpornym na komputery kwantowe.';
 
   @override
-  String get upgradeQuantumMoreOptions => 'More options';
+  String get upgradeQuantumMoreOptions => 'Więcej opcji';
 
   @override
   String get upgradeQuantumAmountLabel =>
-      'Upgrade only about this much (optional)';
+      'Ulepsz tylko mniej więcej tyle (opcjonalnie)';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+      'Ten portfel używa dodatkowego tajnego słowa (hasła). Inne portfele Hoosat nie mogą otworzyć monet odpornych na komputery kwantowe utworzonych z takiego portfela, więc ulepszenie jest niedostępne. Twoje monety są bezpieczne, a portfel działa jak dotąd. Aby uzyskać odporność, utwórz nowy portfel i wyślij do niego monety.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+      'To portfel tylko do podglądu. Nie może przechowywać monet odpornych na komputery kwantowe.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+      'Ten starszy typ portfela nie może przechowywać monet odpornych na komputery kwantowe. Utwórz nowy portfel i wyślij do niego monety.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+      'Nie udało się skonfigurować adresów odpornych na komputery kwantowe. Twoje monety są bezpieczne. Spróbuj ponownie.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
-    return '$left of $total coins left to move';
+    return 'Zostało do przeniesienia: $left z $total monet';
   }
 
   @override
-  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+  String get walletSetupQuantum =>
+      'Konfigurowanie adresów odpornych na komputery kwantowe…';
 
   @override
-  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+  String get newStandardWalletAdvanced =>
+      'Zaawansowane: utwórz portfel standardowy';
 
   @override
   String get newStandardWalletNote =>
-      'A standard wallet is not quantum-safe. You can upgrade it later.';
+      'Portfel standardowy nie jest odporny na komputery kwantowe. Możesz go ulepszyć później.';
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Money you set aside in accounts is not moved.';
+      'Pieniądze odłożone na kontach nie są przenoszone.';
 
   @override
-  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+  String get upgradeQuantumChooseCoins => 'Wybierz monety do ulepszenia';
 
   @override
   String upgradeQuantumCoinsChosen(String count) {
-    return '$count coins chosen';
+    return 'Wybrano monet: $count';
   }
 }

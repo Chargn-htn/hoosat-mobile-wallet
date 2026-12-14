@@ -1602,116 +1602,116 @@ class AppLocalizationsSv extends AppLocalizations {
   String get utxoSelectionHint => 'Välj fler UTXO:er';
 
   @override
-  String get quantumSafeBadge => 'Quantum-safe';
+  String get quantumSafeBadge => 'Kvantsäker';
 
   @override
   String get receiveQuantumNote =>
-      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+      'Den här adressen är kvantsäker. Några plånböcker och börser kan inte betala till den ännu. Om en betalning inte går igenom, använd en standardadress i stället.';
 
   @override
-  String get receiveUseStandard => 'Use a standard address instead';
+  String get receiveUseStandard => 'Använd en standardadress i stället';
 
   @override
-  String get receiveUseQuantum => 'Use the quantum-safe address';
+  String get receiveUseQuantum => 'Använd den kvantsäkra adressen';
 
   @override
   String get receiveStandardWarning =>
-      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+      'En standardadress är inte kvantsäker. Mynt som skickas hit förblir utsatta tills du flyttar dem till din kvantsäkra adress.';
 
   @override
-  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+  String get upgradeQuantumTitle => 'Gör din plånbok kvantsäker';
 
   @override
   String get upgradeQuantumCardText =>
-      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+      'Flytta dina mynt till en kvantsäker adress. Ett tryck, så sköter appen resten.';
 
   @override
-  String get upgradeQuantumButton => 'Upgrade';
+  String get upgradeQuantumButton => 'Uppgradera';
 
   @override
-  String get upgradeQuantumContinue => 'Continue';
+  String get upgradeQuantumContinue => 'Fortsätt';
 
   @override
-  String get upgradeQuantumStop => 'Stop';
+  String get upgradeQuantumStop => 'Stopp';
 
   @override
   String get upgradeQuantumExplain =>
-      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+      'En dag kan kvantdatorer knäcka nycklarna som skyddar standardadresser. Kvantsäkra adresser använder en ny sorts nyckel som de inte kan knäcka. Uppgraderingen flyttar dina mynt från dina standardadresser till din egen kvantsäkra adress.';
 
   @override
   String upgradeQuantumFee(String symbol) {
-    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+    return 'Varje flyttat mynt kostar en liten nätverksavgift (ungefär 0,0001 $symbol).';
   }
 
   @override
   String get upgradeQuantumKeepOpen =>
-      'This can take several minutes. Keep the app open.';
+      'Det kan ta flera minuter. Låt appen vara öppen.';
 
   @override
   String upgradeQuantumStandardCoins(
       String count, String amount, String symbol) {
-    return '$count coins ($amount $symbol) on standard addresses';
+    return '$count mynt ($amount $symbol) på standardadresser';
   }
 
   @override
   String upgradeQuantumSafeCoins(String count) {
-    return '$count coins on your quantum-safe address';
+    return '$count mynt på din kvantsäkra adress';
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+  String get upgradeQuantumAllSafe => 'Alla dina mynt är kvantsäkra.';
 
   @override
   String get upgradeQuantumDone =>
-      'Done. Your coins are now on your quantum-safe address.';
+      'Klart. Dina mynt ligger nu på din kvantsäkra adress.';
 
   @override
-  String get upgradeQuantumMoreOptions => 'More options';
+  String get upgradeQuantumMoreOptions => 'Fler alternativ';
 
   @override
   String get upgradeQuantumAmountLabel =>
-      'Upgrade only about this much (optional)';
+      'Uppgradera bara ungefär så här mycket (valfritt)';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+      'Den här plånboken använder ett extra hemligt ord (en lösenfras). Andra Hoosat-plånböcker kan inte öppna kvantsäkra mynt från en sådan plånbok, så uppgraderingen är inte tillgänglig. Dina mynt är säkra och plånboken fungerar som förut. Skapa en ny plånbok och skicka dina mynt dit för att bli kvantsäker.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+      'Det här är en plånbok för enbart visning. Den kan inte hålla kvantsäkra mynt.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+      'Den här äldre typen av plånbok kan inte hålla kvantsäkra mynt. Skapa en ny plånbok och skicka dina mynt dit.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+      'Det gick inte att ställa in de kvantsäkra adresserna. Dina mynt är säkra. Försök igen.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
-    return '$left of $total coins left to move';
+    return '$left av $total mynt kvar att flytta';
   }
 
   @override
-  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+  String get walletSetupQuantum => 'Ställer in kvantsäkra adresser…';
 
   @override
-  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+  String get newStandardWalletAdvanced => 'Avancerat: skapa en standardplånbok';
 
   @override
   String get newStandardWalletNote =>
-      'A standard wallet is not quantum-safe. You can upgrade it later.';
+      'En standardplånbok är inte kvantsäker. Du kan uppgradera den senare.';
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Money you set aside in accounts is not moved.';
+      'Pengar du har lagt undan i konton flyttas inte.';
 
   @override
-  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+  String get upgradeQuantumChooseCoins => 'Välj vilka mynt som ska uppgraderas';
 
   @override
   String upgradeQuantumCoinsChosen(String count) {
-    return '$count coins chosen';
+    return '$count mynt valda';
   }
 }

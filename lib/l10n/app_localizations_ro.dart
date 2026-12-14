@@ -1616,116 +1616,119 @@ class AppLocalizationsRo extends AppLocalizations {
   String get utxoSelectionHint => 'Selectează mai multe UTXO';
 
   @override
-  String get quantumSafeBadge => 'Quantum-safe';
+  String get quantumSafeBadge => 'Rezistent cuantic';
 
   @override
   String get receiveQuantumNote =>
-      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+      'Această adresă este rezistentă la calculatoarele cuantice. Unele portofele și burse nu pot plăti încă către ea. Dacă o plată nu trece, folosește o adresă standard.';
 
   @override
-  String get receiveUseStandard => 'Use a standard address instead';
+  String get receiveUseStandard => 'Folosește în schimb o adresă standard';
 
   @override
-  String get receiveUseQuantum => 'Use the quantum-safe address';
+  String get receiveUseQuantum => 'Folosește adresa rezistentă cuantic';
 
   @override
   String get receiveStandardWarning =>
-      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+      'O adresă standard nu este rezistentă la calculatoarele cuantice. Monedele trimise aici rămân expuse până le muți la adresa ta rezistentă cuantic.';
 
   @override
-  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+  String get upgradeQuantumTitle => 'Fă-ți portofelul rezistent cuantic';
 
   @override
   String get upgradeQuantumCardText =>
-      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+      'Mută-ți monedele la o adresă rezistentă cuantic. O atingere, iar aplicația face restul.';
 
   @override
-  String get upgradeQuantumButton => 'Upgrade';
+  String get upgradeQuantumButton => 'Actualizează';
 
   @override
-  String get upgradeQuantumContinue => 'Continue';
+  String get upgradeQuantumContinue => 'Continuă';
 
   @override
-  String get upgradeQuantumStop => 'Stop';
+  String get upgradeQuantumStop => 'Oprește';
 
   @override
   String get upgradeQuantumExplain =>
-      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+      'Într-o zi, calculatoarele cuantice ar putea sparge cheile care protejează adresele standard. Adresele rezistente cuantic folosesc un nou tip de cheie pe care nu o pot sparge. Actualizarea îți mută monedele de la adresele standard la propria adresă rezistentă cuantic.';
 
   @override
   String upgradeQuantumFee(String symbol) {
-    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+    return 'Fiecare monedă mutată costă o mică taxă de rețea (aproximativ 0,0001 $symbol).';
   }
 
   @override
   String get upgradeQuantumKeepOpen =>
-      'This can take several minutes. Keep the app open.';
+      'Poate dura câteva minute. Ține aplicația deschisă.';
 
   @override
   String upgradeQuantumStandardCoins(
       String count, String amount, String symbol) {
-    return '$count coins ($amount $symbol) on standard addresses';
+    return '$count monede ($amount $symbol) pe adrese standard';
   }
 
   @override
   String upgradeQuantumSafeCoins(String count) {
-    return '$count coins on your quantum-safe address';
+    return '$count monede pe adresa ta rezistentă cuantic';
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+  String get upgradeQuantumAllSafe =>
+      'Toate monedele tale sunt rezistente cuantic.';
 
   @override
   String get upgradeQuantumDone =>
-      'Done. Your coins are now on your quantum-safe address.';
+      'Gata. Monedele tale sunt acum la adresa ta rezistentă cuantic.';
 
   @override
-  String get upgradeQuantumMoreOptions => 'More options';
+  String get upgradeQuantumMoreOptions => 'Mai multe opțiuni';
 
   @override
   String get upgradeQuantumAmountLabel =>
-      'Upgrade only about this much (optional)';
+      'Actualizează doar aproximativ această sumă (opțional)';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+      'Acest portofel folosește un cuvânt secret în plus (o frază de acces). Alte portofele Hoosat nu pot deschide monedele rezistente cuantic create dintr-un astfel de portofel, deci actualizarea nu este disponibilă. Monedele tale sunt în siguranță, iar portofelul funcționează ca înainte. Pentru a deveni rezistent cuantic, creează un portofel nou și trimite-i monedele.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+      'Acesta este un portofel doar pentru vizualizare. Nu poate deține monede rezistente cuantic.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+      'Acest tip mai vechi de portofel nu poate deține monede rezistente cuantic. Creează un portofel nou și trimite-i monedele.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+      'Adresele rezistente cuantic nu au putut fi configurate. Monedele tale sunt în siguranță. Încearcă din nou.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
-    return '$left of $total coins left to move';
+    return 'Mai sunt de mutat $left din $total monede';
   }
 
   @override
-  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+  String get walletSetupQuantum =>
+      'Se configurează adresele rezistente cuantic…';
 
   @override
-  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+  String get newStandardWalletAdvanced =>
+      'Avansat: creează un portofel standard';
 
   @override
   String get newStandardWalletNote =>
-      'A standard wallet is not quantum-safe. You can upgrade it later.';
+      'Un portofel standard nu este rezistent cuantic. Îl poți actualiza mai târziu.';
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Money you set aside in accounts is not moved.';
+      'Banii puși deoparte în conturi nu sunt mutați.';
 
   @override
-  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+  String get upgradeQuantumChooseCoins => 'Alege ce monede să actualizezi';
 
   @override
   String upgradeQuantumCoinsChosen(String count) {
-    return '$count coins chosen';
+    return '$count monede alese';
   }
 }

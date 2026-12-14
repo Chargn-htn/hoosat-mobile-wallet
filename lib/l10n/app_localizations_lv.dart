@@ -1593,116 +1593,116 @@ class AppLocalizationsLv extends AppLocalizations {
   String get utxoSelectionHint => 'Lūdzu, izvēlieties vairāk UTXO';
 
   @override
-  String get quantumSafeBadge => 'Quantum-safe';
+  String get quantumSafeBadge => 'Kvantu drošs';
 
   @override
   String get receiveQuantumNote =>
-      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+      'Šī adrese ir droša pret kvantu datoriem. Dažas maciņu un biržu sistēmas tai vēl nevar maksāt. Ja maksājums neizdodas, izmantojiet standarta adresi.';
 
   @override
-  String get receiveUseStandard => 'Use a standard address instead';
+  String get receiveUseStandard => 'Tā vietā izmantot standarta adresi';
 
   @override
-  String get receiveUseQuantum => 'Use the quantum-safe address';
+  String get receiveUseQuantum => 'Izmantot kvantu drošo adresi';
 
   @override
   String get receiveStandardWarning =>
-      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+      'Standarta adrese nav droša pret kvantu datoriem. Šeit nosūtītās monētas paliek neaizsargātas, līdz pārvietojat tās uz savu kvantu drošo adresi.';
 
   @override
-  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+  String get upgradeQuantumTitle => 'Padariet maciņu kvantu drošu';
 
   @override
   String get upgradeQuantumCardText =>
-      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+      'Pārvietojiet monētas uz kvantu drošu adresi. Viens pieskāriens, pārējo izdara lietotne.';
 
   @override
-  String get upgradeQuantumButton => 'Upgrade';
+  String get upgradeQuantumButton => 'Jaunināt';
 
   @override
-  String get upgradeQuantumContinue => 'Continue';
+  String get upgradeQuantumContinue => 'Turpināt';
 
   @override
-  String get upgradeQuantumStop => 'Stop';
+  String get upgradeQuantumStop => 'Apturēt';
 
   @override
   String get upgradeQuantumExplain =>
-      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+      'Kādu dienu kvantu datori varētu uzlauzt atslēgas, kas aizsargā standarta adreses. Kvantu drošās adreses izmanto jauna veida atslēgu, ko tie nevar uzlauzt. Jaunināšana pārvieto jūsu monētas no standarta adresēm uz jūsu pašu kvantu drošo adresi.';
 
   @override
   String upgradeQuantumFee(String symbol) {
-    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+    return 'Katra pārvietotā monēta maksā nelielu tīkla komisiju (apmēram 0,0001 $symbol).';
   }
 
   @override
   String get upgradeQuantumKeepOpen =>
-      'This can take several minutes. Keep the app open.';
+      'Tas var aizņemt vairākas minūtes. Turiet lietotni atvērtu.';
 
   @override
   String upgradeQuantumStandardCoins(
       String count, String amount, String symbol) {
-    return '$count coins ($amount $symbol) on standard addresses';
+    return '$count monētas ($amount $symbol) standarta adresēs';
   }
 
   @override
   String upgradeQuantumSafeCoins(String count) {
-    return '$count coins on your quantum-safe address';
+    return '$count monētas jūsu kvantu drošajā adresē';
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+  String get upgradeQuantumAllSafe => 'Visas jūsu monētas ir kvantu drošas.';
 
   @override
   String get upgradeQuantumDone =>
-      'Done. Your coins are now on your quantum-safe address.';
+      'Gatavs. Jūsu monētas tagad ir kvantu drošajā adresē.';
 
   @override
-  String get upgradeQuantumMoreOptions => 'More options';
+  String get upgradeQuantumMoreOptions => 'Citas iespējas';
 
   @override
   String get upgradeQuantumAmountLabel =>
-      'Upgrade only about this much (optional)';
+      'Jaunināt tikai aptuveni šo summu (nav obligāti)';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+      'Šis maciņš izmanto papildu slepeno vārdu (paroles frāzi). Citi Hoosat maciņi nevar atvērt kvantu drošas monētas, kas izveidotas no šāda maciņa, tāpēc jaunināšana nav pieejama. Jūsu monētas ir drošībā, un maciņš darbojas kā iepriekš. Lai kļūtu kvantu drošs, izveidojiet jaunu maciņu un nosūtiet tajā monētas.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+      'Šis ir maciņš tikai skatīšanai. Tajā nevar glabāt kvantu drošas monētas.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+      'Šāda veca veida maciņš nevar glabāt kvantu drošas monētas. Izveidojiet jaunu maciņu un nosūtiet tajā monētas.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+      'Neizdevās iestatīt kvantu drošās adreses. Jūsu monētas ir drošībā. Lūdzu, mēģiniet vēlreiz.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
-    return '$left of $total coins left to move';
+    return 'Atlicis pārvietot $left no $total monētām';
   }
 
   @override
-  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+  String get walletSetupQuantum => 'Tiek iestatītas kvantu drošās adreses…';
 
   @override
-  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+  String get newStandardWalletAdvanced => 'Papildu: izveidot standarta maciņu';
 
   @override
   String get newStandardWalletNote =>
-      'A standard wallet is not quantum-safe. You can upgrade it later.';
+      'Standarta maciņš nav kvantu drošs. Varat to jaunināt vēlāk.';
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Money you set aside in accounts is not moved.';
+      'Nauda, ko atlicāt kontos, netiek pārvietota.';
 
   @override
-  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+  String get upgradeQuantumChooseCoins => 'Izvēlieties, kuras monētas jaunināt';
 
   @override
   String upgradeQuantumCoinsChosen(String count) {
-    return '$count coins chosen';
+    return 'Izvēlētas monētas: $count';
   }
 }

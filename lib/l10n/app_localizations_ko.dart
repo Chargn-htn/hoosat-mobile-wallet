@@ -1569,116 +1569,111 @@ class AppLocalizationsKo extends AppLocalizations {
   String get utxoSelectionHint => 'UTXO를 더 선택하세요';
 
   @override
-  String get quantumSafeBadge => 'Quantum-safe';
+  String get quantumSafeBadge => '양자 안전';
 
   @override
   String get receiveQuantumNote =>
-      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+      '이 주소는 양자 컴퓨터에 안전합니다. 일부 지갑과 거래소는 아직 이 주소로 결제할 수 없습니다. 결제가 되지 않으면 표준 주소를 사용하세요.';
 
   @override
-  String get receiveUseStandard => 'Use a standard address instead';
+  String get receiveUseStandard => '대신 표준 주소 사용';
 
   @override
-  String get receiveUseQuantum => 'Use the quantum-safe address';
+  String get receiveUseQuantum => '양자 안전 주소 사용';
 
   @override
   String get receiveStandardWarning =>
-      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+      '표준 주소는 양자 컴퓨터에 안전하지 않습니다. 여기로 보낸 코인은 양자 안전 주소로 옮길 때까지 위험한 상태로 남습니다.';
 
   @override
-  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+  String get upgradeQuantumTitle => '지갑을 양자 안전하게 만드세요';
 
   @override
   String get upgradeQuantumCardText =>
-      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+      '코인을 양자 안전 주소로 옮기세요. 한 번만 누르면 나머지는 앱이 처리합니다.';
 
   @override
-  String get upgradeQuantumButton => 'Upgrade';
+  String get upgradeQuantumButton => '업그레이드';
 
   @override
-  String get upgradeQuantumContinue => 'Continue';
+  String get upgradeQuantumContinue => '계속';
 
   @override
-  String get upgradeQuantumStop => 'Stop';
+  String get upgradeQuantumStop => '중지';
 
   @override
   String get upgradeQuantumExplain =>
-      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+      '언젠가 양자 컴퓨터가 표준 주소를 보호하는 키를 깨뜨릴 수 있습니다. 양자 안전 주소는 깨뜨릴 수 없는 새로운 종류의 키를 사용합니다. 업그레이드하면 코인이 표준 주소에서 내 양자 안전 주소로 옮겨집니다.';
 
   @override
   String upgradeQuantumFee(String symbol) {
-    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+    return '코인을 하나 옮길 때마다 소액의 네트워크 수수료가 듭니다(약 0.0001 $symbol).';
   }
 
   @override
-  String get upgradeQuantumKeepOpen =>
-      'This can take several minutes. Keep the app open.';
+  String get upgradeQuantumKeepOpen => '몇 분 걸릴 수 있습니다. 앱을 열어 두세요.';
 
   @override
   String upgradeQuantumStandardCoins(
       String count, String amount, String symbol) {
-    return '$count coins ($amount $symbol) on standard addresses';
+    return '표준 주소에 코인 $count개 ($amount $symbol)';
   }
 
   @override
   String upgradeQuantumSafeCoins(String count) {
-    return '$count coins on your quantum-safe address';
+    return '양자 안전 주소에 코인 $count개';
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+  String get upgradeQuantumAllSafe => '모든 코인이 양자 안전합니다.';
 
   @override
-  String get upgradeQuantumDone =>
-      'Done. Your coins are now on your quantum-safe address.';
+  String get upgradeQuantumDone => '완료되었습니다. 이제 코인이 양자 안전 주소에 있습니다.';
 
   @override
-  String get upgradeQuantumMoreOptions => 'More options';
+  String get upgradeQuantumMoreOptions => '옵션 더 보기';
 
   @override
-  String get upgradeQuantumAmountLabel =>
-      'Upgrade only about this much (optional)';
+  String get upgradeQuantumAmountLabel => '대략 이 금액만 업그레이드 (선택)';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+      '이 지갑은 추가 비밀 단어(패스프레이즈)를 사용합니다. 다른 Hoosat 지갑은 이런 지갑에서 만든 양자 안전 코인을 열 수 없어서 업그레이드할 수 없습니다. 코인은 안전하며 지갑은 이전처럼 작동합니다. 양자 안전해지려면 새 지갑을 만들고 코인을 보내세요.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+      '이 지갑은 보기 전용입니다. 양자 안전 코인을 보유할 수 없습니다.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+      '이 오래된 유형의 지갑은 양자 안전 코인을 보유할 수 없습니다. 새 지갑을 만들고 코인을 보내세요.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+      '양자 안전 주소를 설정하지 못했습니다. 코인은 안전합니다. 다시 시도해 주세요.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
-    return '$left of $total coins left to move';
+    return '옮길 코인 $total개 중 $left개 남음';
   }
 
   @override
-  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+  String get walletSetupQuantum => '양자 안전 주소 설정 중…';
 
   @override
-  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+  String get newStandardWalletAdvanced => '고급: 표준 지갑 만들기';
 
   @override
-  String get newStandardWalletNote =>
-      'A standard wallet is not quantum-safe. You can upgrade it later.';
+  String get newStandardWalletNote => '표준 지갑은 양자 안전하지 않습니다. 나중에 업그레이드할 수 있습니다.';
 
   @override
-  String get upgradeQuantumAccountsNote =>
-      'Money you set aside in accounts is not moved.';
+  String get upgradeQuantumAccountsNote => '계정에 따로 둔 돈은 옮겨지지 않습니다.';
 
   @override
-  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+  String get upgradeQuantumChooseCoins => '업그레이드할 코인 선택';
 
   @override
   String upgradeQuantumCoinsChosen(String count) {
-    return '$count coins chosen';
+    return '코인 $count개 선택됨';
   }
 }

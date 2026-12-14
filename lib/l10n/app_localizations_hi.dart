@@ -1592,116 +1592,117 @@ class AppLocalizationsHi extends AppLocalizations {
   String get utxoSelectionHint => 'कृपया और UTXO चुनें';
 
   @override
-  String get quantumSafeBadge => 'Quantum-safe';
+  String get quantumSafeBadge => 'क्वांटम-सुरक्षित';
 
   @override
   String get receiveQuantumNote =>
-      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+      'यह पता क्वांटम कंप्यूटरों से सुरक्षित है। कुछ वॉलेट और एक्सचेंज अभी इस पर भुगतान नहीं कर सकते। अगर भुगतान न हो, तो इसके बजाय मानक पता इस्तेमाल करें।';
 
   @override
-  String get receiveUseStandard => 'Use a standard address instead';
+  String get receiveUseStandard => 'इसके बजाय मानक पता इस्तेमाल करें';
 
   @override
-  String get receiveUseQuantum => 'Use the quantum-safe address';
+  String get receiveUseQuantum => 'क्वांटम-सुरक्षित पता इस्तेमाल करें';
 
   @override
   String get receiveStandardWarning =>
-      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+      'मानक पता क्वांटम कंप्यूटरों से सुरक्षित नहीं है। यहाँ भेजे गए सिक्के तब तक जोखिम में रहते हैं जब तक आप उन्हें अपने क्वांटम-सुरक्षित पते पर नहीं ले जाते।';
 
   @override
-  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+  String get upgradeQuantumTitle => 'अपने वॉलेट को क्वांटम-सुरक्षित बनाएँ';
 
   @override
   String get upgradeQuantumCardText =>
-      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+      'अपने सिक्के क्वांटम-सुरक्षित पते पर ले जाएँ। बस एक टैप, बाकी ऐप कर देगा।';
 
   @override
-  String get upgradeQuantumButton => 'Upgrade';
+  String get upgradeQuantumButton => 'अपग्रेड';
 
   @override
-  String get upgradeQuantumContinue => 'Continue';
+  String get upgradeQuantumContinue => 'जारी रखें';
 
   @override
-  String get upgradeQuantumStop => 'Stop';
+  String get upgradeQuantumStop => 'रोकें';
 
   @override
   String get upgradeQuantumExplain =>
-      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+      'किसी दिन क्वांटम कंप्यूटर उन कुंजियों को तोड़ सकते हैं जो मानक पतों की रक्षा करती हैं। क्वांटम-सुरक्षित पते नई तरह की कुंजी इस्तेमाल करते हैं जिसे वे नहीं तोड़ सकते। अपग्रेड आपके सिक्के आपके मानक पतों से आपके अपने क्वांटम-सुरक्षित पते पर ले जाता है।';
 
   @override
   String upgradeQuantumFee(String symbol) {
-    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+    return 'हर सिक्का ले जाने पर थोड़ी नेटवर्क फ़ीस लगती है (लगभग 0.0001 $symbol)।';
   }
 
   @override
   String get upgradeQuantumKeepOpen =>
-      'This can take several minutes. Keep the app open.';
+      'इसमें कई मिनट लग सकते हैं। ऐप खुला रखें।';
 
   @override
   String upgradeQuantumStandardCoins(
       String count, String amount, String symbol) {
-    return '$count coins ($amount $symbol) on standard addresses';
+    return 'मानक पतों पर $count सिक्के ($amount $symbol)';
   }
 
   @override
   String upgradeQuantumSafeCoins(String count) {
-    return '$count coins on your quantum-safe address';
+    return 'आपके क्वांटम-सुरक्षित पते पर $count सिक्के';
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+  String get upgradeQuantumAllSafe => 'आपके सभी सिक्के क्वांटम-सुरक्षित हैं।';
 
   @override
   String get upgradeQuantumDone =>
-      'Done. Your coins are now on your quantum-safe address.';
+      'हो गया। आपके सिक्के अब आपके क्वांटम-सुरक्षित पते पर हैं।';
 
   @override
-  String get upgradeQuantumMoreOptions => 'More options';
+  String get upgradeQuantumMoreOptions => 'और विकल्प';
 
   @override
   String get upgradeQuantumAmountLabel =>
-      'Upgrade only about this much (optional)';
+      'सिर्फ़ लगभग इतनी राशि अपग्रेड करें (वैकल्पिक)';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+      'यह वॉलेट एक अतिरिक्त गुप्त शब्द (पासफ़्रेज़) इस्तेमाल करता है। दूसरे Hoosat वॉलेट ऐसे वॉलेट से बने क्वांटम-सुरक्षित सिक्के नहीं खोल सकते, इसलिए अपग्रेड उपलब्ध नहीं है। आपके सिक्के सुरक्षित हैं और वॉलेट पहले की तरह काम करता है। क्वांटम-सुरक्षित होने के लिए नया वॉलेट बनाएँ और अपने सिक्के उसमें भेजें।';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+      'यह सिर्फ़ देखने वाला वॉलेट है। इसमें क्वांटम-सुरक्षित सिक्के नहीं रखे जा सकते।';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+      'इस पुराने प्रकार के वॉलेट में क्वांटम-सुरक्षित सिक्के नहीं रखे जा सकते। नया वॉलेट बनाएँ और अपने सिक्के उसमें भेजें।';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+      'क्वांटम-सुरक्षित पते सेट नहीं हो सके। आपके सिक्के सुरक्षित हैं। कृपया फिर कोशिश करें।';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
-    return '$left of $total coins left to move';
+    return '$total में से $left सिक्के ले जाने बाकी हैं';
   }
 
   @override
-  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+  String get walletSetupQuantum => 'क्वांटम-सुरक्षित पते सेट हो रहे हैं…';
 
   @override
-  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+  String get newStandardWalletAdvanced => 'उन्नत: मानक वॉलेट बनाएँ';
 
   @override
   String get newStandardWalletNote =>
-      'A standard wallet is not quantum-safe. You can upgrade it later.';
+      'मानक वॉलेट क्वांटम-सुरक्षित नहीं होता। आप इसे बाद में अपग्रेड कर सकते हैं।';
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Money you set aside in accounts is not moved.';
+      'खातों में अलग रखा गया पैसा नहीं ले जाया जाता।';
 
   @override
-  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+  String get upgradeQuantumChooseCoins =>
+      'चुनें कि कौन से सिक्के अपग्रेड करने हैं';
 
   @override
   String upgradeQuantumCoinsChosen(String count) {
-    return '$count coins chosen';
+    return '$count सिक्के चुने गए';
   }
 }

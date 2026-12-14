@@ -1567,116 +1567,109 @@ class AppLocalizationsJa extends AppLocalizations {
   String get utxoSelectionHint => 'UTXOをさらに選択してください';
 
   @override
-  String get quantumSafeBadge => 'Quantum-safe';
+  String get quantumSafeBadge => '量子耐性';
 
   @override
   String get receiveQuantumNote =>
-      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+      'このアドレスは量子コンピューターに耐性があります。一部のウォレットや取引所はまだ送金できません。送金できない場合は、標準アドレスを使ってください。';
 
   @override
-  String get receiveUseStandard => 'Use a standard address instead';
+  String get receiveUseStandard => '代わりに標準アドレスを使う';
 
   @override
-  String get receiveUseQuantum => 'Use the quantum-safe address';
+  String get receiveUseQuantum => '量子耐性アドレスを使う';
 
   @override
   String get receiveStandardWarning =>
-      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+      '標準アドレスは量子コンピューターに耐性がありません。ここに送られたコインは、量子耐性アドレスに移すまで危険にさらされたままです。';
 
   @override
-  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+  String get upgradeQuantumTitle => 'ウォレットを量子耐性にしましょう';
 
   @override
-  String get upgradeQuantumCardText =>
-      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+  String get upgradeQuantumCardText => 'コインを量子耐性アドレスに移します。ワンタップで、あとはアプリにおまかせ。';
 
   @override
-  String get upgradeQuantumButton => 'Upgrade';
+  String get upgradeQuantumButton => 'アップグレード';
 
   @override
-  String get upgradeQuantumContinue => 'Continue';
+  String get upgradeQuantumContinue => '続ける';
 
   @override
-  String get upgradeQuantumStop => 'Stop';
+  String get upgradeQuantumStop => '停止';
 
   @override
   String get upgradeQuantumExplain =>
-      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+      'いつか量子コンピューターが、標準アドレスを守る鍵を破るかもしれません。量子耐性アドレスは、破られない新しい種類の鍵を使います。アップグレードすると、コインが標準アドレスからあなた自身の量子耐性アドレスに移されます。';
 
   @override
   String upgradeQuantumFee(String symbol) {
-    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+    return '移すコイン1枚ごとに、少額のネットワーク手数料がかかります（約 0.0001 $symbol）。';
   }
 
   @override
-  String get upgradeQuantumKeepOpen =>
-      'This can take several minutes. Keep the app open.';
+  String get upgradeQuantumKeepOpen => '数分かかることがあります。アプリを開いたままにしてください。';
 
   @override
   String upgradeQuantumStandardCoins(
       String count, String amount, String symbol) {
-    return '$count coins ($amount $symbol) on standard addresses';
+    return '標準アドレスに $count 枚（$amount $symbol）';
   }
 
   @override
   String upgradeQuantumSafeCoins(String count) {
-    return '$count coins on your quantum-safe address';
+    return '量子耐性アドレスに $count 枚';
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+  String get upgradeQuantumAllSafe => 'すべてのコインが量子耐性です。';
 
   @override
-  String get upgradeQuantumDone =>
-      'Done. Your coins are now on your quantum-safe address.';
+  String get upgradeQuantumDone => '完了しました。コインは量子耐性アドレスに移りました。';
 
   @override
-  String get upgradeQuantumMoreOptions => 'More options';
+  String get upgradeQuantumMoreOptions => 'その他のオプション';
 
   @override
-  String get upgradeQuantumAmountLabel =>
-      'Upgrade only about this much (optional)';
+  String get upgradeQuantumAmountLabel => 'この金額くらいだけアップグレード（任意）';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+      'このウォレットは追加の秘密の言葉（パスフレーズ）を使っています。このようなウォレットから作った量子耐性コインは、他の Hoosat ウォレットでは開けないため、アップグレードはできません。コインは安全で、ウォレットはこれまでどおり使えます。量子耐性にするには、新しいウォレットを作ってコインを送ってください。';
 
   @override
-  String get upgradeQuantumBlockedViewOnly =>
-      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+  String get upgradeQuantumBlockedViewOnly => 'これは閲覧専用ウォレットです。量子耐性コインは保有できません。';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+      'この古いタイプのウォレットは量子耐性コインを保有できません。新しいウォレットを作ってコインを送ってください。';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+      '量子耐性アドレスを設定できませんでした。コインは安全です。もう一度お試しください。';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
-    return '$left of $total coins left to move';
+    return '$total 枚中あと $left 枚を移します';
   }
 
   @override
-  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+  String get walletSetupQuantum => '量子耐性アドレスを設定中…';
 
   @override
-  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+  String get newStandardWalletAdvanced => '詳細設定：標準ウォレットを作成';
 
   @override
-  String get newStandardWalletNote =>
-      'A standard wallet is not quantum-safe. You can upgrade it later.';
+  String get newStandardWalletNote => '標準ウォレットは量子耐性ではありません。あとでアップグレードできます。';
 
   @override
-  String get upgradeQuantumAccountsNote =>
-      'Money you set aside in accounts is not moved.';
+  String get upgradeQuantumAccountsNote => 'アカウントに取り分けたお金は移されません。';
 
   @override
-  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+  String get upgradeQuantumChooseCoins => 'アップグレードするコインを選択';
 
   @override
   String upgradeQuantumCoinsChosen(String count) {
-    return '$count coins chosen';
+    return '$count 枚を選択中';
   }
 }

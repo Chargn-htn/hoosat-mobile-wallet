@@ -1597,116 +1597,116 @@ class AppLocalizationsHu extends AppLocalizations {
   String get utxoSelectionHint => 'Válassz további UTXO-kat';
 
   @override
-  String get quantumSafeBadge => 'Quantum-safe';
+  String get quantumSafeBadge => 'Kvantumbiztos';
 
   @override
   String get receiveQuantumNote =>
-      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+      'Ez a cím kvantumbiztos. Néhány tárca és tőzsde még nem tud fizetni rá. Ha egy fizetés nem megy át, használj inkább szokásos címet.';
 
   @override
-  String get receiveUseStandard => 'Use a standard address instead';
+  String get receiveUseStandard => 'Inkább szokásos címet használok';
 
   @override
-  String get receiveUseQuantum => 'Use the quantum-safe address';
+  String get receiveUseQuantum => 'Kvantumbiztos cím használata';
 
   @override
   String get receiveStandardWarning =>
-      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+      'A szokásos cím nem kvantumbiztos. Az ide küldött érmék addig ki vannak téve, amíg át nem helyezed őket a kvantumbiztos címedre.';
 
   @override
-  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+  String get upgradeQuantumTitle => 'Tedd kvantumbiztossá a tárcádat';
 
   @override
   String get upgradeQuantumCardText =>
-      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+      'Helyezd át az érméidet kvantumbiztos címre. Egy koppintás, a többit az app elvégzi.';
 
   @override
-  String get upgradeQuantumButton => 'Upgrade';
+  String get upgradeQuantumButton => 'Frissítés';
 
   @override
-  String get upgradeQuantumContinue => 'Continue';
+  String get upgradeQuantumContinue => 'Tovább';
 
   @override
-  String get upgradeQuantumStop => 'Stop';
+  String get upgradeQuantumStop => 'Leállítás';
 
   @override
   String get upgradeQuantumExplain =>
-      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+      'Egy napon a kvantumszámítógépek feltörhetik a szokásos címeket védő kulcsokat. A kvantumbiztos címek új fajta kulcsot használnak, amelyet nem tudnak feltörni. A frissítés a szokásos címeidről a saját kvantumbiztos címedre helyezi át az érméidet.';
 
   @override
   String upgradeQuantumFee(String symbol) {
-    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+    return 'Minden áthelyezett érme kis hálózati díjba kerül (kb. 0,0001 $symbol).';
   }
 
   @override
   String get upgradeQuantumKeepOpen =>
-      'This can take several minutes. Keep the app open.';
+      'Ez eltarthat néhány percig. Tartsd nyitva az appot.';
 
   @override
   String upgradeQuantumStandardCoins(
       String count, String amount, String symbol) {
-    return '$count coins ($amount $symbol) on standard addresses';
+    return '$count érme ($amount $symbol) szokásos címeken';
   }
 
   @override
   String upgradeQuantumSafeCoins(String count) {
-    return '$count coins on your quantum-safe address';
+    return '$count érme a kvantumbiztos címeden';
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+  String get upgradeQuantumAllSafe => 'Minden érméd kvantumbiztos.';
 
   @override
   String get upgradeQuantumDone =>
-      'Done. Your coins are now on your quantum-safe address.';
+      'Kész. Az érméid mostantól a kvantumbiztos címeden vannak.';
 
   @override
-  String get upgradeQuantumMoreOptions => 'More options';
+  String get upgradeQuantumMoreOptions => 'További lehetőségek';
 
   @override
   String get upgradeQuantumAmountLabel =>
-      'Upgrade only about this much (optional)';
+      'Csak körülbelül ennyit frissítsen (nem kötelező)';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+      'Ez a tárca egy extra titkos szót (jelmondatot) használ. A többi Hoosat-tárca nem tudja megnyitni az ilyen tárcából készült kvantumbiztos érméket, ezért a frissítés nem érhető el. Az érméid biztonságban vannak, a tárca a megszokott módon működik. A kvantumbiztossághoz hozz létre új tárcát, és küldd oda az érméidet.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+      'Ez egy csak megtekintésre szolgáló tárca. Nem tarthat kvantumbiztos érméket.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+      'Ez a régebbi típusú tárca nem tarthat kvantumbiztos érméket. Hozz létre új tárcát, és küldd oda az érméidet.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+      'A kvantumbiztos címeket nem sikerült beállítani. Az érméid biztonságban vannak. Próbáld újra.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
-    return '$left of $total coins left to move';
+    return 'Még $left / $total érme áthelyezése van hátra';
   }
 
   @override
-  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+  String get walletSetupQuantum => 'Kvantumbiztos címek beállítása…';
 
   @override
-  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+  String get newStandardWalletAdvanced => 'Haladó: szokásos tárca létrehozása';
 
   @override
   String get newStandardWalletNote =>
-      'A standard wallet is not quantum-safe. You can upgrade it later.';
+      'A szokásos tárca nem kvantumbiztos. Később frissítheted.';
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Money you set aside in accounts is not moved.';
+      'A számlákra félretett pénz nem kerül áthelyezésre.';
 
   @override
-  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+  String get upgradeQuantumChooseCoins => 'Válaszd ki, mely érméket frissítsd';
 
   @override
   String upgradeQuantumCoinsChosen(String count) {
-    return '$count coins chosen';
+    return '$count érme kiválasztva';
   }
 }

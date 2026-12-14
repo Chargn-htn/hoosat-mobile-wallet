@@ -1589,116 +1589,116 @@ class AppLocalizationsVi extends AppLocalizations {
   String get utxoSelectionHint => 'Vui lòng chọn thêm UTXO';
 
   @override
-  String get quantumSafeBadge => 'Quantum-safe';
+  String get quantumSafeBadge => 'An toàn lượng tử';
 
   @override
   String get receiveQuantumNote =>
-      'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.';
+      'Địa chỉ này an toàn trước máy tính lượng tử. Một số ví và sàn chưa thể thanh toán đến địa chỉ này. Nếu giao dịch không được, hãy dùng địa chỉ tiêu chuẩn.';
 
   @override
-  String get receiveUseStandard => 'Use a standard address instead';
+  String get receiveUseStandard => 'Dùng địa chỉ tiêu chuẩn';
 
   @override
-  String get receiveUseQuantum => 'Use the quantum-safe address';
+  String get receiveUseQuantum => 'Dùng địa chỉ an toàn lượng tử';
 
   @override
   String get receiveStandardWarning =>
-      'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+      'Địa chỉ tiêu chuẩn không an toàn trước máy tính lượng tử. Xu gửi đến đây vẫn bị lộ cho đến khi bạn chuyển chúng sang địa chỉ an toàn lượng tử của mình.';
 
   @override
-  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+  String get upgradeQuantumTitle => 'Làm cho ví của bạn an toàn lượng tử';
 
   @override
   String get upgradeQuantumCardText =>
-      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+      'Chuyển xu của bạn sang địa chỉ an toàn lượng tử. Chỉ một chạm, ứng dụng sẽ lo phần còn lại.';
 
   @override
-  String get upgradeQuantumButton => 'Upgrade';
+  String get upgradeQuantumButton => 'Nâng cấp';
 
   @override
-  String get upgradeQuantumContinue => 'Continue';
+  String get upgradeQuantumContinue => 'Tiếp tục';
 
   @override
-  String get upgradeQuantumStop => 'Stop';
+  String get upgradeQuantumStop => 'Dừng';
 
   @override
   String get upgradeQuantumExplain =>
-      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+      'Một ngày nào đó, máy tính lượng tử có thể phá được các khóa bảo vệ địa chỉ tiêu chuẩn. Địa chỉ an toàn lượng tử dùng loại khóa mới mà chúng không phá được. Nâng cấp sẽ chuyển xu của bạn từ các địa chỉ tiêu chuẩn sang địa chỉ an toàn lượng tử của riêng bạn.';
 
   @override
   String upgradeQuantumFee(String symbol) {
-    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+    return 'Mỗi xu được chuyển tốn một khoản phí mạng nhỏ (khoảng 0,0001 $symbol).';
   }
 
   @override
   String get upgradeQuantumKeepOpen =>
-      'This can take several minutes. Keep the app open.';
+      'Việc này có thể mất vài phút. Hãy giữ ứng dụng mở.';
 
   @override
   String upgradeQuantumStandardCoins(
       String count, String amount, String symbol) {
-    return '$count coins ($amount $symbol) on standard addresses';
+    return '$count xu ($amount $symbol) trên địa chỉ tiêu chuẩn';
   }
 
   @override
   String upgradeQuantumSafeCoins(String count) {
-    return '$count coins on your quantum-safe address';
+    return '$count xu trên địa chỉ an toàn lượng tử của bạn';
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+  String get upgradeQuantumAllSafe => 'Tất cả xu của bạn đều an toàn lượng tử.';
 
   @override
   String get upgradeQuantumDone =>
-      'Done. Your coins are now on your quantum-safe address.';
+      'Xong. Xu của bạn hiện đã ở địa chỉ an toàn lượng tử.';
 
   @override
-  String get upgradeQuantumMoreOptions => 'More options';
+  String get upgradeQuantumMoreOptions => 'Thêm tùy chọn';
 
   @override
   String get upgradeQuantumAmountLabel =>
-      'Upgrade only about this much (optional)';
+      'Chỉ nâng cấp khoảng số tiền này (tùy chọn)';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+      'Ví này dùng thêm một từ bí mật (cụm mật khẩu). Các ví Hoosat khác không thể mở xu an toàn lượng tử tạo từ ví như vậy, nên không thể nâng cấp. Xu của bạn vẫn an toàn và ví hoạt động như trước. Để an toàn lượng tử, hãy tạo ví mới và gửi xu sang đó.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+      'Đây là ví chỉ xem. Nó không thể chứa xu an toàn lượng tử.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+      'Loại ví cũ này không thể chứa xu an toàn lượng tử. Hãy tạo ví mới và gửi xu sang đó.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+      'Không thể thiết lập địa chỉ an toàn lượng tử. Xu của bạn vẫn an toàn. Vui lòng thử lại.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
-    return '$left of $total coins left to move';
+    return 'Còn $left trên $total xu cần chuyển';
   }
 
   @override
-  String get walletSetupQuantum => 'Setting up quantum-safe addresses…';
+  String get walletSetupQuantum => 'Đang thiết lập địa chỉ an toàn lượng tử…';
 
   @override
-  String get newStandardWalletAdvanced => 'Advanced: create a standard wallet';
+  String get newStandardWalletAdvanced => 'Nâng cao: tạo ví tiêu chuẩn';
 
   @override
   String get newStandardWalletNote =>
-      'A standard wallet is not quantum-safe. You can upgrade it later.';
+      'Ví tiêu chuẩn không an toàn lượng tử. Bạn có thể nâng cấp sau.';
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Money you set aside in accounts is not moved.';
+      'Tiền bạn để riêng trong các tài khoản sẽ không được chuyển.';
 
   @override
-  String get upgradeQuantumChooseCoins => 'Choose which coins to upgrade';
+  String get upgradeQuantumChooseCoins => 'Chọn xu cần nâng cấp';
 
   @override
   String upgradeQuantumCoinsChosen(String count) {
-    return '$count coins chosen';
+    return 'Đã chọn $count xu';
   }
 }
