@@ -25,13 +25,18 @@ Utxo coin(String address, int sompi) => Utxo(
     );
 
 QuantumStatus status({
+  Set<String> skip = const {},
   bool can = true,
   String? reason,
   bool pool = true,
   List<Utxo> coins = const [],
 }) =>
     computeQuantumStatus(
-        canUseQuantum: can, blockedReason: reason, hasPool: pool, coins: coins);
+        canUseQuantum: can,
+        blockedReason: reason,
+        hasPool: pool,
+        coins: coins,
+        skipAddresses: skip);
 
 void main() {
   test('a wallet that can never be quantum-safe says why and offers nothing', () {
@@ -69,5 +74,12 @@ void main() {
 
   test('an empty wallet with a pool is all safe', () {
     expect(status().kind, QuantumStatusKind.allSafe);
+  });
+
+  test('coins set aside in an account do not count and are never chosen', () {
+    final acct = coin(_classic, 500000000);
+    final s2 = status(coins: [acct, coin(_quantum, 100000000)], skip: {acct.address});
+    expect(s2.kind, QuantumStatusKind.allSafe);
+    expect(s2.standardCoins, 0);
   });
 }

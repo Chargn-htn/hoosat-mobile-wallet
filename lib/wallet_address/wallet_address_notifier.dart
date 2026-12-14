@@ -70,7 +70,9 @@ class WalletAddressNotifier extends SafeChangeNotifier
   // ---------------------------------------------------------------- quantum
 
   /// True once the quantum-safe pool exists (the wallet is quantum-enabled).
-  bool get hasQuantum => _quantumReceive.allAddresses.isNotEmpty;
+  bool get hasQuantum =>
+      _quantumReceive.allAddresses.isNotEmpty &&
+      _quantumChange.allAddresses.isNotEmpty;
 
   int get quantumReceivePoolSize => _quantumReceive.allAddresses.length;
   int get quantumChangePoolSize => _quantumChange.allAddresses.length;
@@ -112,6 +114,20 @@ class WalletAddressNotifier extends SafeChangeNotifier
       _quantumReceive.activeAddresses;
   IList<WalletAddress> get quantumChangeAddresses =>
       _quantumChange.activeAddresses;
+
+  /// Pool addresses not yet known to be used, nearest first: the ones whose
+  /// history is worth checking (a payment may have arrived and been spent while
+  /// the app was closed). Limited to [window] per chain.
+  Iterable<WalletAddress> quantumPendingAddresses({int window = 20}) sync* {
+    for (final m in [_quantumReceive, _quantumChange]) {
+      var n = 0;
+      for (var i = m.nextUnusedIndex; n < window; i++, n++) {
+        final a = m.addressAtIndex(i);
+        if (a == null) break;
+        if (!a.used) yield a;
+      }
+    }
+  }
 
   bool containsQuantumAddress(String address) =>
       quantumPathOf(address) != null;
@@ -159,7 +175,11 @@ class WalletAddressNotifier extends SafeChangeNotifier
     WalletAddress? fromAddress,
   }) async {
     if (mode == ChangeAddressMode.keepPerAddress) {
-      return fromAddress ?? defaultReceiveAddress;
+      if (fromAddress != null) return fromAddress;
+      // "Main": in a wallet with a quantum-safe pool its change goes to the
+      // quantum-safe change address (Main's coins may include quantum-safe
+      // ones, whose change must never land on a standard address).
+      return quantumChangeAddress ?? defaultReceiveAddress;
     }
     // A wallet with a quantum-safe pool hands change back to its quantum-safe
     // change address: spending a quantum-safe coin must never leave the change

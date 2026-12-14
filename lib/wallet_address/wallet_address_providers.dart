@@ -8,6 +8,7 @@ import '../l10n/l10n.dart';
 import '../settings/address_settings.dart';
 import '../wallet/wallet_types.dart';
 import 'wallet_address.dart';
+import 'quantum_pool.dart';
 import 'wallet_address_notifier.dart';
 
 final addressBoxProvider = Provider.autoDispose
@@ -55,7 +56,21 @@ final addressMonitorProvider = Provider.autoDispose((ref) {
   ref.listen(lastBalanceChangesProvider, (_, next) {
     final addresses = next.where((_, balance) => balance != BigInt.zero).keys;
     final notifier = ref.read(addressNotifierProvider);
-    notifier.markUsed(addresses);
+    notifier.markUsed(addresses).then((_) async {
+      // Keep the quantum-safe pool ahead of use. Needs the unlocked wallet
+      // (the keys come from the seed); if it is locked this is simply tried
+      // again at the next payment.
+      final auth = ref.read(walletAuthProvider.notifier);
+      if (notifier.hasQuantum && auth.canUseQuantum && !auth.walletIsLocked) {
+        try {
+          await ensureQuantumPool(
+            auth: auth,
+            addresses: notifier,
+            network: ref.read(networkProvider),
+          );
+        } catch (_) {}
+      }
+    });
   });
 
   ref.listen(
@@ -117,9 +132,12 @@ final filteredAddressesOfTypeProvider =
   final filter = ref.watch(addressFilterProvider);
   final balanceNotifier = ref.watch(balanceNotifierProvider);
   final addresses = ref.watch(
-    addressNotifierProvider.select((value) => type == AddressType.receive
-        ? value.receiveAddresses
-        : value.changeAddresses),
+    addressNotifierProvider.select((value) => switch (type) {
+          AddressType.receive => value.receiveAddresses,
+          AddressType.change => value.changeAddresses,
+          AddressType.quantumReceive => value.quantumReceiveAddresses,
+          AddressType.quantumChange => value.quantumChangeAddresses,
+        }),
   );
   if (filter == AddressFilter.nonZero) {
     return addresses

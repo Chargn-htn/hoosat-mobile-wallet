@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hoosat_mobile/hoosat/hoosat.dart';
 import 'package:hoosat_mobile/hoosat/quantum/quantum_signing.dart';
 import 'package:hoosat_mobile/hoosat/transaction/compound_grouping.dart';
+import 'package:hoosat_mobile/hoosat/transaction/move_to_main_grouping.dart';
 import 'package:hoosat_mobile/hoosat/transaction/input_limits.dart';
 import 'package:hoosat_mobile/hoosat/transaction/mass_calculator.dart';
 import 'package:hoosat_mobile/util/friendly_error.dart';
@@ -88,6 +89,43 @@ void main() {
       expect(biggest <= 84 && biggest > 20, isTrue,
           reason: 'classic merges still use the big chunks (spread evenly)');
     });
+  });
+
+
+  test('move to main never sweeps a quantum-safe coin into the classic main address',
+      () {
+    final other = Address.publicKey(
+            prefix: AddressPrefix.hoosat, publicKey: Uint8List(32)..[0] = 5)
+        .encoded;
+    final coins = [
+      coin(_classic, 500000000),
+      coin(other, 500000000),
+      coin(_quantum, 900000000),
+    ];
+    final chunks = groupUtxosForMoveToMain(coins, mainAddress: _classic);
+    expect(chunks.map((c) => c.$1), [other]);
+    expect(chunks.expand((c) => c.$2).any(isQuantumCoin), isFalse);
+  });
+
+  test('the builder allows a mix that fits the mass limit (10 quantum + 30 classic)',
+      () {
+    final q = [for (var i = 0; i < 10; i++) coin(_quantum, 100000000)];
+    final c = [for (var i = 0; i < 30; i++) coin(_classic, 100000000)];
+    final all = [...q, ...c];
+    final tx = TransactionBuilder(utxos: all).createUnsignedTransaction(
+        toAddress: Address.decodeAddress(_classic),
+        amountRaw: BigInt.from(3900000000),
+        changeAddress: Address.decodeAddress(_quantum),
+        preselectedUtxos: all);
+    expect(tx.inputs.length, 40);
+    final tooMany = [for (var i = 0; i < 21; i++) coin(_quantum, 100000000)];
+    expect(
+        () => TransactionBuilder(utxos: tooMany).createUnsignedTransaction(
+            toAddress: Address.decodeAddress(_classic),
+            amountRaw: BigInt.from(2000000000),
+            changeAddress: Address.decodeAddress(_quantum),
+            preselectedUtxos: tooMany),
+        throwsA(isA<TooManyQuantumInputsException>()));
   });
 
   test('the two quantum rules read in plain words', () {

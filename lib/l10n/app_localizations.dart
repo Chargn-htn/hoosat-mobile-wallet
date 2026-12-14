@@ -3235,6 +3235,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A standard wallet is not quantum-safe. You can upgrade it later.'**
   String get newStandardWalletNote;
+
+  /// No description provided for @upgradeQuantumAccountsNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Money you set aside in accounts is not moved.'**
+  String get upgradeQuantumAccountsNote;
 }
 
 class _AppLocalizationsDelegate

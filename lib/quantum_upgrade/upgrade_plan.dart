@@ -77,9 +77,14 @@ class UpgradeTarget {
 /// Decides, once, which coins an upgrade will move.
 UpgradeTarget chooseUpgradeTarget(
   Iterable<Utxo> coins,
-  UpgradeSelection selection,
-) {
-  final classic = coins.where(isClassicCoin).toList();
+  UpgradeSelection selection, {
+  Set<String> skipAddresses = const {},
+}) {
+  // Money set aside in a named account stays in that account (as for Move to
+  // Main): [skipAddresses] are the account addresses, never touched here.
+  final classic = coins
+      .where((u) => isClassicCoin(u) && !skipAddresses.contains(u.address))
+      .toList();
   final movable = classic.where(isWorthMoving).toList();
   final tooSmall = classic.length - movable.length;
 

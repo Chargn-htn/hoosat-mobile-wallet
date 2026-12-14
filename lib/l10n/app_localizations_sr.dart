@@ -1696,4 +1696,8 @@ class AppLocalizationsSr extends AppLocalizations {
   @override
   String get newStandardWalletNote =>
       'A standard wallet is not quantum-safe. You can upgrade it later.';
+
+  @override
+  String get upgradeQuantumAccountsNote =>
+      'Money you set aside in accounts is not moved.';
 }

@@ -103,6 +103,7 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
           amount == null
               ? const UpgradeSelection.all()
               : UpgradeSelection.amount(amount),
+          skipAddresses: ref.read(accountAddressesProvider),
         );
         _target = target;
       }
@@ -200,6 +201,12 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
               if (status.kind == QuantumStatusKind.allSafe && progress == null) ...[
                 const SizedBox(height: 8),
                 Text(l10n.upgradeQuantumAllSafe, style: styles.textStyleParagraph),
+              ],
+              if (ref.watch(accountAddressesProvider).isNotEmpty &&
+                  status.offersUpgrade) ...[
+                const SizedBox(height: 8),
+                Text(l10n.upgradeQuantumAccountsNote,
+                    style: styles.textStyleParagraph),
               ],
               if (status.offersUpgrade || _running) ...[
                 const SizedBox(height: 10),

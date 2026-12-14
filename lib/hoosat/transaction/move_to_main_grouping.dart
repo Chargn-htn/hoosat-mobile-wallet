@@ -1,4 +1,6 @@
+import '../quantum/quantum_signing.dart';
 import '../transaction/types.dart';
+import '../types/address.dart';
 
 /// The dust floor below which an address's balance isn't worth moving --
 /// it couldn't even cover its own network fee. Matches Node Manager's
@@ -29,6 +31,9 @@ List<(String, List<Utxo>)> groupUtxosForMoveToMain(
     if (utxo.address == mainAddress || excludeAddresses.contains(utxo.address)) {
       continue;
     }
+    // A quantum-safe coin is never swept into the (classic) main address: that
+    // would quietly make protected money exposed again. It stays where it is.
+    if (_isQuantumAddress(utxo.address)) continue;
     byAddress.putIfAbsent(utxo.address, () => []).add(utxo);
   }
 
@@ -51,4 +56,12 @@ List<(String, List<Utxo>)> groupUtxosForMoveToMain(
     }
   }
   return chunks;
+}
+
+bool _isQuantumAddress(String address) {
+  try {
+    return isQuantumAddress(Address.decodeAddress(address));
+  } catch (_) {
+    return false;
+  }
 }

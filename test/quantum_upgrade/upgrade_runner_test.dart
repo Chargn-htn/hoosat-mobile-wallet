@@ -141,6 +141,14 @@ void main() {
       expect(none.isEmpty, isTrue);
     });
 
+    test('account addresses are skipped', () {
+      final a = coin(_classicA, hoo(5));
+      final b = coin(_classicB, hoo(5));
+      final t = chooseUpgradeTarget([a, b], const UpgradeSelection.all(),
+          skipAddresses: {_classicB});
+      expect(t.keys, {coinKey(a)});
+    });
+
     test('chosen coins: exactly those, but never a quantum one', () {
       final a = coin(_classicA, hoo(5));
       final q = coin(_quantumMain, hoo(5));

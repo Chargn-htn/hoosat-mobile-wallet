@@ -165,6 +165,7 @@ class TransactionsWidget extends ConsumerWidget {
       final addressNotifier = ref.read(addressNotifierProvider);
       final pendingAddresses = addressNotifier.receiveAddresses
           .followedBy(addressNotifier.changeAddresses)
+          .followedBy(addressNotifier.quantumPendingAddresses())
           .where((address) => address.used == false)
           .map((e) => e.encoded)
           .toIList();

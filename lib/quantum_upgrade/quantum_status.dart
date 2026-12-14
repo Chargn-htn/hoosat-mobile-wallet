@@ -58,6 +58,7 @@ QuantumStatus computeQuantumStatus({
   required String? blockedReason,
   required bool hasPool,
   required Iterable<Utxo> coins,
+  Set<String> skipAddresses = const {},
 }) {
   if (!canUseQuantum) {
     return QuantumStatus(
@@ -69,7 +70,7 @@ QuantumStatus computeQuantumStatus({
   var standardTotal = BigInt.zero, quantumTotal = BigInt.zero;
   for (final u in coins) {
     if (isClassicCoin(u)) {
-      if (isWorthMoving(u)) {
+      if (isWorthMoving(u) && !skipAddresses.contains(u.address)) {
         standardCoins++;
         standardTotal += u.utxoEntry.amount;
       }
@@ -104,5 +105,6 @@ final quantumStatusProvider = Provider.autoDispose<QuantumStatus>((ref) {
     blockedReason: auth.quantumBlockedReason,
     hasPool: hasPool,
     coins: coins,
+    skipAddresses: ref.watch(accountAddressesProvider),
   );
 });

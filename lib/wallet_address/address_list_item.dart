@@ -50,7 +50,7 @@ class AddressListItem extends ConsumerWidget {
 
     Future<void> copyAddress() async {
       await Clipboard.setData(ClipboardData(text: address.encoded));
-      final message = address.type == AddressType.receive
+      final message = address.type.chain == 0
           ? l10n.receiveAddressCopied
           : l10n.changeAddressCopied;
       UIUtil.showSnackbar(message, context);

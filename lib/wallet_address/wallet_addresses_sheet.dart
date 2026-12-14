@@ -82,9 +82,10 @@ class WalletAddressesSheet extends HookConsumerWidget {
             l10n.change,
           ),
         null => (
-            addressNotifier.receiveAddresses.followedBy(
-              addressNotifier.changeAddresses,
-            ),
+            addressNotifier.receiveAddresses
+                .followedBy(addressNotifier.changeAddresses)
+                .followedBy(addressNotifier.quantumReceiveAddresses)
+                .followedBy(addressNotifier.quantumChangeAddresses),
             l10n.walletAddresses
           ),
       };

@@ -1,4 +1,5 @@
 import 'dart:async';
+import '../hoosat/quantum/quantum_keys.dart';
 import 'dart:typed_data';
 
 import '../hoosat/hoosat.dart';
@@ -46,7 +47,20 @@ class WalletSigner implements SignerBase, QuantumSignerBase {
       List<Uint8List> messages, Address address) async {
     final path = _wallet.quantumPathOf(address.encoded);
     if (path == null) throw Exception('Address not found');
-    return _walletAuth.signManyQuantum(messages,
+    final result = await _walletAuth.signManyQuantum(messages,
         chain: path.$1, index: path.$2);
+    // The key we signed with must be the one the address commits to; if the
+    // stored pool and the seed ever disagreed, stop here instead of sending a
+    // transaction the node will reject.
+    final hash = quantumPublicKeyHash(result.publicKey);
+    final want = address.scriptAddress();
+    var same = hash.length == want.length;
+    for (var i = 0; same && i < hash.length; i++) {
+      same = hash[i] == want[i];
+    }
+    if (!same) {
+      throw StateError('The quantum-safe key does not match this address');
+    }
+    return result;
   }
 }

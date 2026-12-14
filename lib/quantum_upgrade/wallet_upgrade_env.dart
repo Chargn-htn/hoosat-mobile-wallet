@@ -3,6 +3,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import '../app_providers.dart';
 import '../hoosat/hoosat.dart';
 import '../transactions/recent_outpoints_provider.dart';
+import 'upgrade_plan.dart' show isClassicCoin;
 import 'upgrade_runner.dart';
 
 /// The real wallet behind [QuantumUpgradeEnv]. [alive] says whether the screen
@@ -54,6 +55,10 @@ class WalletQuantumUpgradeEnv implements QuantumUpgradeEnv {
   @override
   Future<void> sendChunk(String destination, List<Utxo> chunk) async {
     if (!alive()) throw Exception('stopped');
+    // Defence in depth (the runner already filters): only classic coins move.
+    if (!chunk.every(isClassicCoin)) {
+      throw StateError('A quantum-safe coin can not be part of an upgrade');
+    }
     final prefix = ref.read(addressPrefixProvider);
     final to = Address.tryParse(destination, expectedPrefix: prefix);
     if (to == null) {

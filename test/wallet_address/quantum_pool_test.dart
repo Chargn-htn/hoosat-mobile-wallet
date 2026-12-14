@@ -12,6 +12,7 @@ import 'package:hoosat_mobile/hoosat/quantum/quantum_signing.dart';
 import 'package:hoosat_mobile/util/vault.dart';
 import 'package:hoosat_mobile/wallet/wallet_types.dart';
 import 'package:hoosat_mobile/wallet/wallet_vault.dart';
+import 'package:hoosat_mobile/settings/address_settings/address_settings_types.dart';
 import 'package:hoosat_mobile/wallet_address/quantum_pool.dart';
 import 'package:hoosat_mobile/wallet_address/wallet_address.dart';
 import 'package:hoosat_mobile/wallet_address/wallet_address_notifier.dart';
@@ -257,6 +258,68 @@ void main() {
     final stranger = Address.pubKeyHashMLDSA44(
         prefix: AddressPrefix.hoosat, hash: Uint8List(32));
     expect(() => signer.signManyQuantum([msg], stranger), throwsException);
+  });
+
+  test('Main\'s change in a quantum wallet is the quantum change address (review fix)',
+      () async {
+    final plain = await notifier.changeAddressFor(ChangeAddressMode.keepPerAddress);
+    expect(plain.type, AddressType.receive, reason: 'no pool: unchanged');
+    await ensureQuantumPool(
+        auth: auth, addresses: notifier, network: HoosatNetwork.mainnet);
+    final main = await notifier.changeAddressFor(ChangeAddressMode.keepPerAddress);
+    expect(main.type, AddressType.quantumChange);
+    // a specific (account) address keeps its own change, as before
+    final acct = notifier.receiveAddress;
+    final kept = await notifier.changeAddressFor(
+        ChangeAddressMode.keepPerAddress, fromAddress: acct);
+    expect(kept.encoded, acct.encoded);
+    final next = await notifier.changeAddressFor(ChangeAddressMode.private);
+    expect(next.type, AddressType.quantumChange);
+  });
+
+  test('a half-made pool (receive chain only) does not count as quantum-enabled',
+      () async {
+    final hashes = await auth.quantumPublicKeyHashes(chain: 0, startIndex: 0, count: 3);
+    await notifier.addQuantumPool(quantumPoolAddresses(
+        type: AddressType.quantumReceive,
+        startIndex: 0,
+        publicKeyHashes: hashes,
+        prefix: AddressPrefix.hoosat));
+    expect(notifier.hasQuantum, isFalse);
+    // ensureQuantumPool completes the missing chain
+    await ensureQuantumPool(
+        auth: auth, addresses: notifier, network: HoosatNetwork.mainnet);
+    expect(notifier.hasQuantum, isTrue);
+    expect(notifier.quantumChangePoolSize, kQuantumPoolStart);
+  });
+
+  test('pending quantum addresses: the nearest unused ones, per chain', () async {
+    await ensureQuantumPool(
+        auth: auth, addresses: notifier, network: HoosatNetwork.mainnet);
+    final p = notifier.quantumPendingAddresses(window: 5).toList();
+    expect(p.length, 10);
+    expect(p.where((a) => a.type == AddressType.quantumReceive).map((a) => a.index),
+        [0, 1, 2, 3, 4]);
+    await notifier.markUsed([notifier.quantumReceiveAddressAt(0)!.encoded]);
+    final q = notifier.quantumPendingAddresses(window: 5).toList();
+    expect(q.where((a) => a.type == AddressType.quantumReceive).map((a) => a.index),
+        [1, 2, 3, 4, 5]);
+  });
+
+  test('WalletSigner refuses when the stored address does not match the seed key',
+      () async {
+    final bad = WalletAddress(
+        index: 0,
+        type: AddressType.quantumReceive,
+        name: 'bad',
+        address: Address.pubKeyHashMLDSA44(
+            prefix: AddressPrefix.hoosat, hash: Uint8List(32)..[0] = 99),
+        used: false);
+    await notifier.addQuantumPool([bad]);
+    final signer = WalletSigner(notifier, auth);
+    final msg = Uint8List(32);
+    await expectLater(
+        signer.signManyQuantum([msg], bad.address), throwsStateError);
   });
 
   test('constants are consistent with the Manager restore range', () {

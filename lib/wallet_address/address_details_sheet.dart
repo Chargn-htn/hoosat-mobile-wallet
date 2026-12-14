@@ -35,7 +35,7 @@ class AddressDetailsSheet extends HookConsumerWidget {
     final nameFocusNode = useFocusNode();
     final nameController = useTextEditingController(text: address.name);
 
-    final title = address.type == AddressType.receive
+    final title = address.type.chain == 0
         ? l10n.receiveAddress
         : l10n.changeAddress;
 
@@ -88,7 +88,7 @@ class AddressDetailsSheet extends HookConsumerWidget {
             type: AddressTextType.PRIMARY60,
           ),
           const SizedBox(height: 12),
-          if (address.type == AddressType.receive)
+          if (address.type.chain == 0)
             Expanded(
               child: Center(
                 child: Container(

@@ -44,7 +44,7 @@ class AddressListWidget extends HookConsumerWidget {
 
     useAutomaticKeepAlive();
 
-    final emptyDescription = addressType == AddressType.receive
+    final emptyDescription = addressType.chain == 0
         ? l10n.receiveAddressListEmpty
         : l10n.changeAddressListEmpty;
 

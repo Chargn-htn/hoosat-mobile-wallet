@@ -5,6 +5,7 @@ import 'package:fixnum/fixnum.dart';
 
 import '../hoosat.dart';
 import '../quantum/quantum_signing.dart';
+import 'input_limits.dart';
 import 'mass_calculator.dart';
 import 'txscript.dart';
 
@@ -78,6 +79,10 @@ class TransactionBuilder {
           preselectedUtxos: txUtxos,
         );
         return tx;
+      } on TooManyQuantumInputsException {
+        rethrow; // another coin only makes it worse
+      } on ChangeNotQuantumSafeException {
+        rethrow;
       } catch (e) {
         if (utxos.length == txUtxos.length) {
           // Not enough funds
@@ -226,7 +231,7 @@ class TransactionBuilder {
         .where((u) => isQuantumAddress(Address.decodeAddress(u.address)))
         .length;
     if (quantumInputs == 0) return;
-    if (selected.length > kMaxQuantumInputsPerTransaction) {
+    if (selected.length > maxInputsFor(selected)) {
       throw TooManyQuantumInputsException(selected.length);
     }
     if (!isQuantumAddress(changeAddress)) {

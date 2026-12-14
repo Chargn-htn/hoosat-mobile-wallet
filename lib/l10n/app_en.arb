@@ -719,5 +719,6 @@
   "@upgradeQuantumProgress": {"placeholders": {"left": {"type": "String"}, "total": {"type": "String"}}},
   "walletSetupQuantum": "Setting up quantum-safe addresses…",
   "newStandardWalletAdvanced": "Advanced: create a standard wallet",
-  "newStandardWalletNote": "A standard wallet is not quantum-safe. You can upgrade it later."
+  "newStandardWalletNote": "A standard wallet is not quantum-safe. You can upgrade it later.",
+  "upgradeQuantumAccountsNote": "Money you set aside in accounts is not moved."
 }
