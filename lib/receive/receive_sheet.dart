@@ -267,6 +267,7 @@ class _QuantumReceiveBanner extends ConsumerWidget {
           ),
           TextButton(
             key: const Key('receive-quantum-toggle'),
+            style: TextButton.styleFrom(foregroundColor: theme.primary),
             onPressed: onToggle,
             child: Text(
               useStandard ? l10n.receiveUseQuantum : l10n.receiveUseStandard,
