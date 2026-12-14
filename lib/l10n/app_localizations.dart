@@ -3102,6 +3102,121 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.'**
   String get receiveStandardWarning;
+
+  /// No description provided for @upgradeQuantumTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Make your wallet quantum-safe'**
+  String get upgradeQuantumTitle;
+
+  /// No description provided for @upgradeQuantumCardText.
+  ///
+  /// In en, this message translates to:
+  /// **'Move your coins to a quantum-safe address. One tap, and the app does the rest.'**
+  String get upgradeQuantumCardText;
+
+  /// No description provided for @upgradeQuantumButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Upgrade'**
+  String get upgradeQuantumButton;
+
+  /// No description provided for @upgradeQuantumContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get upgradeQuantumContinue;
+
+  /// No description provided for @upgradeQuantumStop.
+  ///
+  /// In en, this message translates to:
+  /// **'Stop'**
+  String get upgradeQuantumStop;
+
+  /// No description provided for @upgradeQuantumExplain.
+  ///
+  /// In en, this message translates to:
+  /// **'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.'**
+  String get upgradeQuantumExplain;
+
+  /// No description provided for @upgradeQuantumFee.
+  ///
+  /// In en, this message translates to:
+  /// **'Each coin moved costs a small network fee (about 0.0001 {symbol}).'**
+  String upgradeQuantumFee(String symbol);
+
+  /// No description provided for @upgradeQuantumKeepOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'This can take several minutes. Keep the app open.'**
+  String get upgradeQuantumKeepOpen;
+
+  /// No description provided for @upgradeQuantumStandardCoins.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} coins ({amount} {symbol}) on standard addresses'**
+  String upgradeQuantumStandardCoins(
+      String count, String amount, String symbol);
+
+  /// No description provided for @upgradeQuantumSafeCoins.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} coins on your quantum-safe address'**
+  String upgradeQuantumSafeCoins(String count);
+
+  /// No description provided for @upgradeQuantumAllSafe.
+  ///
+  /// In en, this message translates to:
+  /// **'All your coins are quantum-safe.'**
+  String get upgradeQuantumAllSafe;
+
+  /// No description provided for @upgradeQuantumDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done. Your coins are now on your quantum-safe address.'**
+  String get upgradeQuantumDone;
+
+  /// No description provided for @upgradeQuantumMoreOptions.
+  ///
+  /// In en, this message translates to:
+  /// **'More options'**
+  String get upgradeQuantumMoreOptions;
+
+  /// No description provided for @upgradeQuantumAmountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Upgrade only about this much (optional)'**
+  String get upgradeQuantumAmountLabel;
+
+  /// No description provided for @upgradeQuantumBlockedPassphrase.
+  ///
+  /// In en, this message translates to:
+  /// **'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.'**
+  String get upgradeQuantumBlockedPassphrase;
+
+  /// No description provided for @upgradeQuantumBlockedViewOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'This is a view-only wallet. It cannot hold quantum-safe coins.'**
+  String get upgradeQuantumBlockedViewOnly;
+
+  /// No description provided for @upgradeQuantumBlockedLegacy.
+  ///
+  /// In en, this message translates to:
+  /// **'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.'**
+  String get upgradeQuantumBlockedLegacy;
+
+  /// No description provided for @upgradeQuantumSetupFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.'**
+  String get upgradeQuantumSetupFailed;
+
+  /// No description provided for @upgradeQuantumProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'{left} of {total} coins left to move'**
+  String upgradeQuantumProgress(String left, String total);
 }
 
 class _AppLocalizationsDelegate

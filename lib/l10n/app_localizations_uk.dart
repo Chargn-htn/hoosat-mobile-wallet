@@ -1620,4 +1620,79 @@ class AppLocalizationsUk extends AppLocalizations {
   @override
   String get receiveStandardWarning =>
       'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.';
+
+  @override
+  String get upgradeQuantumTitle => 'Make your wallet quantum-safe';
+
+  @override
+  String get upgradeQuantumCardText =>
+      'Move your coins to a quantum-safe address. One tap, and the app does the rest.';
+
+  @override
+  String get upgradeQuantumButton => 'Upgrade';
+
+  @override
+  String get upgradeQuantumContinue => 'Continue';
+
+  @override
+  String get upgradeQuantumStop => 'Stop';
+
+  @override
+  String get upgradeQuantumExplain =>
+      'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.';
+
+  @override
+  String upgradeQuantumFee(String symbol) {
+    return 'Each coin moved costs a small network fee (about 0.0001 $symbol).';
+  }
+
+  @override
+  String get upgradeQuantumKeepOpen =>
+      'This can take several minutes. Keep the app open.';
+
+  @override
+  String upgradeQuantumStandardCoins(
+      String count, String amount, String symbol) {
+    return '$count coins ($amount $symbol) on standard addresses';
+  }
+
+  @override
+  String upgradeQuantumSafeCoins(String count) {
+    return '$count coins on your quantum-safe address';
+  }
+
+  @override
+  String get upgradeQuantumAllSafe => 'All your coins are quantum-safe.';
+
+  @override
+  String get upgradeQuantumDone =>
+      'Done. Your coins are now on your quantum-safe address.';
+
+  @override
+  String get upgradeQuantumMoreOptions => 'More options';
+
+  @override
+  String get upgradeQuantumAmountLabel =>
+      'Upgrade only about this much (optional)';
+
+  @override
+  String get upgradeQuantumBlockedPassphrase =>
+      'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.';
+
+  @override
+  String get upgradeQuantumBlockedViewOnly =>
+      'This is a view-only wallet. It cannot hold quantum-safe coins.';
+
+  @override
+  String get upgradeQuantumBlockedLegacy =>
+      'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.';
+
+  @override
+  String get upgradeQuantumSetupFailed =>
+      'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.';
+
+  @override
+  String upgradeQuantumProgress(String left, String total) {
+    return '$left of $total coins left to move';
+  }
 }

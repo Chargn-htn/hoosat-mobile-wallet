@@ -11,6 +11,7 @@ import '../receive/receive_sheet.dart';
 import '../send_sheet/send_sheet.dart';
 import '../settings/available_themes.dart';
 import '../settings/wallet_accounts.dart';
+import '../quantum_upgrade/quantum_upgrade_card.dart';
 import '../settings_advanced/compound_utxos_dialog.dart';
 import '../util/numberutil.dart';
 import '../transactions/transactions_widget.dart';
@@ -497,6 +498,9 @@ class HomeTabContent extends HookConsumerWidget {
               ],
             ),
           ),
+
+          // Quantum-safe upgrade (only when there is something to do)
+          const QuantumUpgradeCard(),
 
           // Accounts preview
           Padding(
