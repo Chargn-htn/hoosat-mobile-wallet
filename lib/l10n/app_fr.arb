@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Configuration des adresses résistantes au quantique…",
   "newStandardWalletAdvanced": "Avancé : créer un portefeuille standard",
   "newStandardWalletNote": "Un portefeuille standard n'est pas résistant au quantique. Vous pourrez le mettre à niveau plus tard.",
-  "upgradeQuantumAccountsNote": "L'argent mis de côté dans des comptes n'est pas déplacé.",
+  "upgradeQuantumAccountsNote": "Chacun de vos comptes passe dans un compte résistant au quantique portant le même nom.",
   "upgradeQuantumChooseCoins": "Choisissez les pièces à mettre à niveau",
-  "upgradeQuantumCoinsChosen": "{count} pièces choisies"
+  "upgradeQuantumCoinsChosen": "{count} pièces choisies",
+  "scopeMainStandard": "Principal (Standard)",
+  "scopeMainQuantum": "Principal (résistant au quantique)",
+  "scopeAccountStandard": "{name} (Standard)",
+  "scopeAccountQuantum": "{name} (résistant au quantique)",
+  "accountsTabQuantum": "Résistant au quantique",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "Ces comptes gardent vos pièces sur des adresses résistantes au quantique.",
+  "accountsStandardIntro": "Ces comptes utilisent des adresses ordinaires. Elles ne sont pas résistantes au quantique.",
+  "accountsUpgradeStandard": "Passer à la résistance quantique",
+  "accountsQuantumNotReady": "Ce portefeuille n'a pas encore d'adresses résistantes au quantique."
 }

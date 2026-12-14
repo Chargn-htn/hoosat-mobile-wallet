@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Tiek iestatītas kvantu drošās adreses…",
   "newStandardWalletAdvanced": "Papildu: izveidot standarta maciņu",
   "newStandardWalletNote": "Standarta maciņš nav kvantu drošs. Varat to jaunināt vēlāk.",
-  "upgradeQuantumAccountsNote": "Nauda, ko atlicāt kontos, netiek pārvietota.",
+  "upgradeQuantumAccountsNote": "Katrs jūsu konts tiek pārvietots uz kvantu drošu kontu ar to pašu nosaukumu.",
   "upgradeQuantumChooseCoins": "Izvēlieties, kuras monētas jaunināt",
-  "upgradeQuantumCoinsChosen": "Izvēlētas monētas: {count}"
+  "upgradeQuantumCoinsChosen": "Izvēlētas monētas: {count}",
+  "scopeMainStandard": "Galvenais (Standarta)",
+  "scopeMainQuantum": "Galvenais (kvantu drošs)",
+  "scopeAccountStandard": "{name} (Standarta)",
+  "scopeAccountQuantum": "{name} (kvantu drošs)",
+  "accountsTabQuantum": "Kvantu drošs",
+  "accountsTabStandard": "Standarta",
+  "accountsQuantumIntro": "Šie konti glabā jūsu monētas kvantu drošās adresēs.",
+  "accountsStandardIntro": "Šie konti izmanto parastas adreses. Tās nav kvantu drošas.",
+  "accountsUpgradeStandard": "Jaunināt uz kvantu drošu",
+  "accountsQuantumNotReady": "Šajā maciņā vēl nav kvantu drošu adrešu."
 }

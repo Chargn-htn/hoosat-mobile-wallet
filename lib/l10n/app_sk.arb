@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Nastavujú sa kvantovo bezpečné adresy…",
   "newStandardWalletAdvanced": "Pokročilé: vytvoriť štandardnú peňaženku",
   "newStandardWalletNote": "Štandardná peňaženka nie je kvantovo bezpečná. Môžete ju upgradovať neskôr.",
-  "upgradeQuantumAccountsNote": "Peniaze odložené v účtoch sa nepresúvajú.",
+  "upgradeQuantumAccountsNote": "Každý z vašich účtov sa presunie do kvantovo bezpečného účtu s rovnakým názvom.",
   "upgradeQuantumChooseCoins": "Vyberte mince na upgrade",
-  "upgradeQuantumCoinsChosen": "Vybraté mince: {count}"
+  "upgradeQuantumCoinsChosen": "Vybraté mince: {count}",
+  "scopeMainStandard": "Hlavný (Štandardný)",
+  "scopeMainQuantum": "Hlavný (kvantovo bezpečný)",
+  "scopeAccountStandard": "{name} (Štandardný)",
+  "scopeAccountQuantum": "{name} (kvantovo bezpečný)",
+  "accountsTabQuantum": "Kvantovo bezpečné",
+  "accountsTabStandard": "Štandardný",
+  "accountsQuantumIntro": "Tieto účty držia vaše mince na kvantovo bezpečných adresách.",
+  "accountsStandardIntro": "Tieto účty používajú bežné adresy. Nie sú kvantovo bezpečné.",
+  "accountsUpgradeStandard": "Prejsť na kvantovo bezpečné",
+  "accountsQuantumNotReady": "Táto peňaženka zatiaľ nemá žiadne kvantovo bezpečné adresy."
 }

@@ -1667,7 +1667,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get newStandardWalletNote => '표준 지갑은 양자 안전하지 않습니다. 나중에 업그레이드할 수 있습니다.';
 
   @override
-  String get upgradeQuantumAccountsNote => '계정에 따로 둔 돈은 옮겨지지 않습니다.';
+  String get upgradeQuantumAccountsNote => '각 계정은 이름이 같은 양자 안전 계정으로 이동합니다.';
 
   @override
   String get upgradeQuantumChooseCoins => '업그레이드할 코인 선택';
@@ -1678,39 +1678,36 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => '메인 (일반)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => '메인 (양자 안전)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (일반)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (양자 안전)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => '양자 안전';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => '일반';
 
   @override
-  String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+  String get accountsQuantumIntro => '이 계정들은 코인을 양자 안전 주소에 보관합니다.';
 
   @override
-  String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+  String get accountsStandardIntro => '이 계정들은 일반 주소를 사용합니다. 양자 안전하지 않습니다.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => '양자 안전으로 업그레이드';
 
   @override
-  String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+  String get accountsQuantumNotReady => '이 지갑에는 아직 양자 안전 주소가 없습니다.';
 }

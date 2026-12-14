@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Configurando endereços resistentes a quântico…",
   "newStandardWalletAdvanced": "Avançado: criar uma carteira padrão",
   "newStandardWalletNote": "Uma carteira padrão não é resistente a quântico. Você pode atualizá-la depois.",
-  "upgradeQuantumAccountsNote": "O dinheiro que você separou em contas não é movido.",
+  "upgradeQuantumAccountsNote": "Cada uma das suas contas passa para uma conta resistente a quântico com o mesmo nome.",
   "upgradeQuantumChooseCoins": "Escolha quais moedas atualizar",
-  "upgradeQuantumCoinsChosen": "{count} moedas escolhidas"
+  "upgradeQuantumCoinsChosen": "{count} moedas escolhidas",
+  "scopeMainStandard": "Principal (Padrão)",
+  "scopeMainQuantum": "Principal (resistente a quântico)",
+  "scopeAccountStandard": "{name} (Padrão)",
+  "scopeAccountQuantum": "{name} (resistente a quântico)",
+  "accountsTabQuantum": "Resistente a quântico",
+  "accountsTabStandard": "Padrão",
+  "accountsQuantumIntro": "Estas contas guardam suas moedas em endereços resistentes a quântico.",
+  "accountsStandardIntro": "Estas contas usam endereços comuns. Elas não são resistentes a quântico.",
+  "accountsUpgradeStandard": "Atualizar para resistente a quântico",
+  "accountsQuantumNotReady": "Esta carteira ainda não tem endereços resistentes a quântico."
 }

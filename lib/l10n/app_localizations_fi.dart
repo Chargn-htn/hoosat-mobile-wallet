@@ -1701,7 +1701,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Tileille erilleen laitettuja varoja ei siirretä.';
+      'Jokainen tilisi siirtyy samannimiseen kvanttiturvalliseen tiliin.';
 
   @override
   String get upgradeQuantumChooseCoins => 'Valitse päivitettävät kolikot';
@@ -1712,39 +1712,39 @@ class AppLocalizationsFi extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'Päätili (Tavallinen)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'Päätili (kvanttiturvallinen)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (Tavallinen)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (kvanttiturvallinen)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => 'Kvanttiturvallinen';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => 'Tavallinen';
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'Nämä tilit pitävät kolikkosi kvanttiturvallisissa osoitteissa.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'Nämä tilit käyttävät tavallisia osoitteita. Ne eivät ole kvanttiturvallisia.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => 'Päivitä kvanttiturvalliseksi';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'Tässä lompakossa ei ole vielä kvanttiturvallisia osoitteita.';
 }

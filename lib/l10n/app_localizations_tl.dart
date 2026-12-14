@@ -1703,7 +1703,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Hindi inililipat ang pera na itinabi mo sa mga account.';
+      'Lilipat ang bawat account mo sa quantum-safe na account na may parehong pangalan.';
 
   @override
   String get upgradeQuantumChooseCoins =>
@@ -1715,14 +1715,14 @@ class AppLocalizationsTl extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'Pangunahin (Standard)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'Pangunahin (quantum-safe)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (Standard)';
   }
 
   @override
@@ -1738,16 +1738,16 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'Nasa quantum-safe na address ang mga coin mo sa mga account na ito.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'Karaniwang address ang gamit ng mga account na ito. Hindi sila quantum-safe.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => 'Mag-upgrade sa quantum-safe';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'Wala pang quantum-safe na address ang wallet na ito.';
 }

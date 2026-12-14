@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Setter opp kvantesikre adresser…",
   "newStandardWalletAdvanced": "Avansert: opprett en standardlommebok",
   "newStandardWalletNote": "En standardlommebok er ikke kvantesikker. Du kan oppgradere den senere.",
-  "upgradeQuantumAccountsNote": "Penger du har satt til side i kontoer, flyttes ikke.",
+  "upgradeQuantumAccountsNote": "Hver av kontoene dine flyttes til en kvantesikker konto med samme navn.",
   "upgradeQuantumChooseCoins": "Velg hvilke mynter som skal oppgraderes",
-  "upgradeQuantumCoinsChosen": "{count} mynter valgt"
+  "upgradeQuantumCoinsChosen": "{count} mynter valgt",
+  "scopeMainStandard": "Hoved (Standard)",
+  "scopeMainQuantum": "Hoved (kvantesikker)",
+  "scopeAccountStandard": "{name} (Standard)",
+  "scopeAccountQuantum": "{name} (kvantesikker)",
+  "accountsTabQuantum": "Kvantesikker",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "Disse kontoene holder myntene dine på kvantesikre adresser.",
+  "accountsStandardIntro": "Disse kontoene bruker vanlige adresser. De er ikke kvantesikre.",
+  "accountsUpgradeStandard": "Oppgrader til kvantesikker",
+  "accountsQuantumNotReady": "Denne lommeboken har ingen kvantesikre adresser ennå."
 }

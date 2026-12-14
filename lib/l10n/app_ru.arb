@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Настройка квантово-безопасных адресов…",
   "newStandardWalletAdvanced": "Дополнительно: создать обычный кошелёк",
   "newStandardWalletNote": "Обычный кошелёк не защищён от квантовых компьютеров. Его можно обновить позже.",
-  "upgradeQuantumAccountsNote": "Деньги, отложенные в счетах, не перемещаются.",
+  "upgradeQuantumAccountsNote": "Каждый ваш счёт переходит в квантово-безопасный счёт с тем же названием.",
   "upgradeQuantumChooseCoins": "Выберите монеты для обновления",
-  "upgradeQuantumCoinsChosen": "Выбрано монет: {count}"
+  "upgradeQuantumCoinsChosen": "Выбрано монет: {count}",
+  "scopeMainStandard": "Основной (Стандартный)",
+  "scopeMainQuantum": "Основной (квантово-безопасный)",
+  "scopeAccountStandard": "{name} (Стандартный)",
+  "scopeAccountQuantum": "{name} (квантово-безопасный)",
+  "accountsTabQuantum": "Квантово-безопасный",
+  "accountsTabStandard": "Стандартный",
+  "accountsQuantumIntro": "Эти счета хранят ваши монеты на квантово-безопасных адресах.",
+  "accountsStandardIntro": "Эти счета используют обычные адреса. Они не квантово-безопасны.",
+  "accountsUpgradeStandard": "Перейти на квантово-безопасный",
+  "accountsQuantumNotReady": "В этом кошельке пока нет квантово-безопасных адресов."
 }

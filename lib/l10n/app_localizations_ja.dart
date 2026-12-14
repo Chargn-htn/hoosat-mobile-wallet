@@ -1663,7 +1663,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get newStandardWalletNote => '標準ウォレットは量子耐性ではありません。あとでアップグレードできます。';
 
   @override
-  String get upgradeQuantumAccountsNote => 'アカウントに取り分けたお金は移されません。';
+  String get upgradeQuantumAccountsNote => '各アカウントは、同じ名前の量子耐性アカウントに移行します。';
 
   @override
   String get upgradeQuantumChooseCoins => 'アップグレードするコインを選択';
@@ -1674,39 +1674,36 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'メイン (標準)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'メイン (量子耐性)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (標準)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (量子耐性)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => '量子耐性';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => '標準';
 
   @override
-  String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+  String get accountsQuantumIntro => 'これらのアカウントは、コインを量子耐性のアドレスで保管します。';
 
   @override
-  String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+  String get accountsStandardIntro => 'これらのアカウントは通常のアドレスを使います。量子耐性はありません。';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => '量子耐性にアップグレード';
 
   @override
-  String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+  String get accountsQuantumNotReady => 'このウォレットには、まだ量子耐性のアドレスがありません。';
 }

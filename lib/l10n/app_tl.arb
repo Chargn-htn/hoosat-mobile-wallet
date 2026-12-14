@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Sine-set up ang mga quantum-safe na address…",
   "newStandardWalletAdvanced": "Advanced: gumawa ng standard na wallet",
   "newStandardWalletNote": "Hindi quantum-safe ang standard na wallet. Maaari mo itong i-upgrade mamaya.",
-  "upgradeQuantumAccountsNote": "Hindi inililipat ang pera na itinabi mo sa mga account.",
+  "upgradeQuantumAccountsNote": "Lilipat ang bawat account mo sa quantum-safe na account na may parehong pangalan.",
   "upgradeQuantumChooseCoins": "Piliin kung aling mga coin ang i-upgrade",
-  "upgradeQuantumCoinsChosen": "{count} coin ang napili"
+  "upgradeQuantumCoinsChosen": "{count} coin ang napili",
+  "scopeMainStandard": "Pangunahin (Standard)",
+  "scopeMainQuantum": "Pangunahin (quantum-safe)",
+  "scopeAccountStandard": "{name} (Standard)",
+  "scopeAccountQuantum": "{name} (quantum-safe)",
+  "accountsTabQuantum": "Quantum-safe",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "Nasa quantum-safe na address ang mga coin mo sa mga account na ito.",
+  "accountsStandardIntro": "Karaniwang address ang gamit ng mga account na ito. Hindi sila quantum-safe.",
+  "accountsUpgradeStandard": "Mag-upgrade sa quantum-safe",
+  "accountsQuantumNotReady": "Wala pang quantum-safe na address ang wallet na ito."
 }

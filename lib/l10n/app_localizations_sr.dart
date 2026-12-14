@@ -1700,7 +1700,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Новац који сте издвојили на рачунима се не премешта.';
+      'Сваки ваш налог прелази у квантно безбедан налог са истим именом.';
 
   @override
   String get upgradeQuantumChooseCoins => 'Изаберите новчиће за надоградњу';
@@ -1711,39 +1711,39 @@ class AppLocalizationsSr extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'Главни (Стандардни)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'Главни (квантно безбедан)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (Стандардни)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (квантно безбедан)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => 'Квантно безбедан';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => 'Стандардни';
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'Ови налози чувају ваше новчиће на квантно безбедним адресама.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'Ови налози користе обичне адресе. Нису квантно безбедни.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => 'Пређите на квантно безбедно';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'Овај новчаник још нема квантно безбедне адресе.';
 }

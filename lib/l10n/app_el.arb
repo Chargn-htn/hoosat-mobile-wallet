@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Ρύθμιση διευθύνσεων ασφαλών έναντι κβαντικών…",
   "newStandardWalletAdvanced": "Για προχωρημένους: δημιουργία τυπικού πορτοφολιού",
   "newStandardWalletNote": "Ένα τυπικό πορτοφόλι δεν είναι ασφαλές έναντι κβαντικών. Μπορείτε να το αναβαθμίσετε αργότερα.",
-  "upgradeQuantumAccountsNote": "Τα χρήματα που έχετε βάλει στην άκρη σε λογαριασμούς δεν μετακινούνται.",
+  "upgradeQuantumAccountsNote": "Κάθε λογαριασμός σας μεταφέρεται σε έναν λογαριασμό ασφαλή έναντι κβαντικών με το ίδιο όνομα.",
   "upgradeQuantumChooseCoins": "Επιλέξτε ποια νομίσματα θα αναβαθμιστούν",
-  "upgradeQuantumCoinsChosen": "{count} νομίσματα επιλέχθηκαν"
+  "upgradeQuantumCoinsChosen": "{count} νομίσματα επιλέχθηκαν",
+  "scopeMainStandard": "Κύριος (Τυπικός)",
+  "scopeMainQuantum": "Κύριος (ασφαλής έναντι κβαντικών)",
+  "scopeAccountStandard": "{name} (Τυπικός)",
+  "scopeAccountQuantum": "{name} (ασφαλής έναντι κβαντικών)",
+  "accountsTabQuantum": "Ασφαλές έναντι κβαντικών",
+  "accountsTabStandard": "Τυπικός",
+  "accountsQuantumIntro": "Αυτοί οι λογαριασμοί κρατούν τα νομίσματά σας σε διευθύνσεις ασφαλείς έναντι κβαντικών.",
+  "accountsStandardIntro": "Αυτοί οι λογαριασμοί χρησιμοποιούν συνηθισμένες διευθύνσεις. Δεν είναι ασφαλείς έναντι κβαντικών.",
+  "accountsUpgradeStandard": "Αναβάθμιση σε ασφάλεια έναντι κβαντικών",
+  "accountsQuantumNotReady": "Αυτό το πορτοφόλι δεν έχει ακόμα διευθύνσεις ασφαλείς έναντι κβαντικών."
 }

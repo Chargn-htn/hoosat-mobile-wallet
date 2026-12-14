@@ -1633,7 +1633,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get newStandardWalletNote => '标准钱包不是抗量子的。你可以稍后升级。';
 
   @override
-  String get upgradeQuantumAccountsNote => '你在账户中留存的资金不会被转移。';
+  String get upgradeQuantumAccountsNote => '你的每个账户都会转入一个同名的抗量子账户。';
 
   @override
   String get upgradeQuantumChooseCoins => '选择要升级的币';
@@ -1644,39 +1644,36 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => '主账户 (标准)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => '主账户 (抗量子)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (标准)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (抗量子)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => '抗量子';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => '标准';
 
   @override
-  String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+  String get accountsQuantumIntro => '这些账户把你的币存放在抗量子地址上。';
 
   @override
-  String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+  String get accountsStandardIntro => '这些账户使用普通地址，不具备抗量子能力。';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => '升级为抗量子';
 
   @override
-  String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+  String get accountsQuantumNotReady => '这个钱包还没有抗量子地址。';
 }

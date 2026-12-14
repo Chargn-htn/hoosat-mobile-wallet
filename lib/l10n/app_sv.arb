@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Ställer in kvantsäkra adresser…",
   "newStandardWalletAdvanced": "Avancerat: skapa en standardplånbok",
   "newStandardWalletNote": "En standardplånbok är inte kvantsäker. Du kan uppgradera den senare.",
-  "upgradeQuantumAccountsNote": "Pengar du har lagt undan i konton flyttas inte.",
+  "upgradeQuantumAccountsNote": "Vart och ett av dina konton flyttas till ett kvantsäkert konto med samma namn.",
   "upgradeQuantumChooseCoins": "Välj vilka mynt som ska uppgraderas",
-  "upgradeQuantumCoinsChosen": "{count} mynt valda"
+  "upgradeQuantumCoinsChosen": "{count} mynt valda",
+  "scopeMainStandard": "Huvud (Standard)",
+  "scopeMainQuantum": "Huvud (kvantsäker)",
+  "scopeAccountStandard": "{name} (Standard)",
+  "scopeAccountQuantum": "{name} (kvantsäker)",
+  "accountsTabQuantum": "Kvantsäker",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "De här kontona håller dina mynt på kvantsäkra adresser.",
+  "accountsStandardIntro": "De här kontona använder vanliga adresser. De är inte kvantsäkra.",
+  "accountsUpgradeStandard": "Uppgradera till kvantsäker",
+  "accountsQuantumNotReady": "Den här plånboken har inga kvantsäkra adresser än."
 }

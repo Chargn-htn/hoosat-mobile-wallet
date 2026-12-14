@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Kuantum güvenli adresler kuruluyor…",
   "newStandardWalletAdvanced": "Gelişmiş: standart cüzdan oluştur",
   "newStandardWalletNote": "Standart cüzdan kuantum güvenli değildir. Daha sonra yükseltebilirsiniz.",
-  "upgradeQuantumAccountsNote": "Hesaplarda ayırdığınız para taşınmaz.",
+  "upgradeQuantumAccountsNote": "Her hesabınız, aynı adlı kuantum güvenli bir hesaba taşınır.",
   "upgradeQuantumChooseCoins": "Yükseltilecek paraları seçin",
-  "upgradeQuantumCoinsChosen": "{count} para seçildi"
+  "upgradeQuantumCoinsChosen": "{count} para seçildi",
+  "scopeMainStandard": "Ana (Standart)",
+  "scopeMainQuantum": "Ana (kuantum güvenli)",
+  "scopeAccountStandard": "{name} (Standart)",
+  "scopeAccountQuantum": "{name} (kuantum güvenli)",
+  "accountsTabQuantum": "Kuantum güvenli",
+  "accountsTabStandard": "Standart",
+  "accountsQuantumIntro": "Bu hesaplar paralarınızı kuantum güvenli adreslerde tutar.",
+  "accountsStandardIntro": "Bu hesaplar sıradan adresler kullanır. Kuantum güvenli değildirler.",
+  "accountsUpgradeStandard": "Kuantum güvenliye yükseltin",
+  "accountsQuantumNotReady": "Bu cüzdanda henüz kuantum güvenli adres yok."
 }

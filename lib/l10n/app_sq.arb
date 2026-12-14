@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Po konfigurohen adresat e sigurta kuantike…",
   "newStandardWalletAdvanced": "E avancuar: krijo një portofol standard",
   "newStandardWalletNote": "Një portofol standard nuk është i sigurt kuantik. Mund ta përmirësosh më vonë.",
-  "upgradeQuantumAccountsNote": "Paratë që ke ndarë në llogari nuk zhvendosen.",
+  "upgradeQuantumAccountsNote": "Çdo llogari e jotja kalon në një llogari të sigurt kuantike me të njëjtin emër.",
   "upgradeQuantumChooseCoins": "Zgjidh cilat monedha të përmirësohen",
-  "upgradeQuantumCoinsChosen": "{count} monedha të zgjedhura"
+  "upgradeQuantumCoinsChosen": "{count} monedha të zgjedhura",
+  "scopeMainStandard": "Kryesore (Standard)",
+  "scopeMainQuantum": "Kryesore (i sigurt kuantik)",
+  "scopeAccountStandard": "{name} (Standard)",
+  "scopeAccountQuantum": "{name} (i sigurt kuantik)",
+  "accountsTabQuantum": "Kuantik i sigurt",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "Këto llogari i mbajnë monedhat e tua në adresa të sigurta kuantike.",
+  "accountsStandardIntro": "Këto llogari përdorin adresa të zakonshme. Nuk janë të sigurta kuantike.",
+  "accountsUpgradeStandard": "Përmirësoje në të sigurt kuantik",
+  "accountsQuantumNotReady": "Ky portofol nuk ka ende adresa të sigurta kuantike."
 }

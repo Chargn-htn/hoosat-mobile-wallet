@@ -23,9 +23,23 @@ class MyAccountsPickerSheet extends ConsumerWidget {
     final mainAddress = addressNotifier.defaultReceiveAddress;
     final active = ref.watch(activeAdditionalAccountsProvider);
 
+    // With quantum-safe addresses every entry says which kind it is, so a
+    // payment between your own accounts goes where you mean it to.
+    final mainQuantum = ref.watch(mainQuantumAddressProvider);
+    String named(String label, String address) {
+      if (mainQuantum == null) return label;
+      return isQuantumAddressString(address)
+          ? l10n.scopeAccountQuantum(label)
+          : l10n.scopeAccountStandard(label);
+    }
+
     final entries = <(String, String)>[
-      (l10n.mainAccountLabel, mainAddress.encoded),
-      ...active.map((a) => (a.label, a.address)),
+      if (mainQuantum != null) (l10n.scopeMainQuantum, mainQuantum),
+      (
+        mainQuantum == null ? l10n.mainAccountLabel : l10n.scopeMainStandard,
+        mainAddress.encoded
+      ),
+      ...active.map((a) => (named(a.label, a.address), a.address)),
     ];
 
     return SheetWidget(

@@ -510,7 +510,17 @@
   "walletSetupQuantum": "კვანტურად დაცული მისამართები მზადდება…",
   "newStandardWalletAdvanced": "გაფართოებული: სტანდარტული საფულის შექმნა",
   "newStandardWalletNote": "სტანდარტული საფულე არ არის კვანტურად დაცული. მოგვიანებით შეგიძლიათ განაახლოთ.",
-  "upgradeQuantumAccountsNote": "ანგარიშებში განცალკევებული თანხა არ გადაიტანება.",
+  "upgradeQuantumAccountsNote": "თქვენი თითოეული ანგარიში გადადის იმავე სახელის მქონე კვანტურად დაცულ ანგარიშზე.",
   "upgradeQuantumChooseCoins": "აირჩიეთ, რომელი მონეტები განაახლოთ",
-  "upgradeQuantumCoinsChosen": "არჩეულია {count} მონეტა"
+  "upgradeQuantumCoinsChosen": "არჩეულია {count} მონეტა",
+  "scopeMainStandard": "ძირითადი (სტანდარტული)",
+  "scopeMainQuantum": "ძირითადი (კვანტურად დაცული)",
+  "scopeAccountStandard": "{name} (სტანდარტული)",
+  "scopeAccountQuantum": "{name} (კვანტურად დაცული)",
+  "accountsTabQuantum": "კვანტურად დაცული",
+  "accountsTabStandard": "სტანდარტული",
+  "accountsQuantumIntro": "ეს ანგარიშები თქვენს მონეტებს კვანტურად დაცულ მისამართებზე ინახავს.",
+  "accountsStandardIntro": "ეს ანგარიშები ჩვეულებრივ მისამართებს იყენებს. ისინი კვანტურად დაცული არ არის.",
+  "accountsUpgradeStandard": "კვანტურად დაცულზე გადასვლა",
+  "accountsQuantumNotReady": "ამ საფულეს ჯერ არ აქვს კვანტურად დაცული მისამართები."
 }

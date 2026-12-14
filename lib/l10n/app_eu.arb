@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Helbide kuantiko-seguruak konfiguratzen…",
   "newStandardWalletAdvanced": "Aurreratua: sortu zorro estandarra",
   "newStandardWalletNote": "Zorro estandarra ez da kuantiko-segurua. Geroago eguneratu dezakezu.",
-  "upgradeQuantumAccountsNote": "Kontuetan aparte utzi duzun dirua ez da mugitzen.",
+  "upgradeQuantumAccountsNote": "Zure kontu bakoitza izen bereko kuantikoen aurkako kontu batera pasatzen da.",
   "upgradeQuantumChooseCoins": "Aukeratu zein txanpon eguneratu",
-  "upgradeQuantumCoinsChosen": "{count} txanpon aukeratuta"
+  "upgradeQuantumCoinsChosen": "{count} txanpon aukeratuta",
+  "scopeMainStandard": "Nagusia (Estandarra)",
+  "scopeMainQuantum": "Nagusia (kuantikoen aurkakoa)",
+  "scopeAccountStandard": "{name} (Estandarra)",
+  "scopeAccountQuantum": "{name} (kuantikoen aurkakoa)",
+  "accountsTabQuantum": "Kuantikoen aurkakoa",
+  "accountsTabStandard": "Estandarra",
+  "accountsQuantumIntro": "Kontu hauek zure txanponak kuantikoen aurkako helbideetan gordetzen dituzte.",
+  "accountsStandardIntro": "Kontu hauek ohiko helbideak erabiltzen dituzte. Ez dira kuantikoen aurkakoak.",
+  "accountsUpgradeStandard": "Eguneratu kuantikoen aurkakora",
+  "accountsQuantumNotReady": "Zorro honek ez du oraindik kuantikoen aurkako helbiderik."
 }

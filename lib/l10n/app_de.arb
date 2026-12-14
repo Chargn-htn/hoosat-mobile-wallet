@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Quantensichere Adressen werden eingerichtet…",
   "newStandardWalletAdvanced": "Erweitert: Standard-Wallet erstellen",
   "newStandardWalletNote": "Ein Standard-Wallet ist nicht quantensicher. Du kannst es später upgraden.",
-  "upgradeQuantumAccountsNote": "Geld, das du in Konten beiseitegelegt hast, wird nicht verschoben.",
+  "upgradeQuantumAccountsNote": "Jedes deiner Konten wird in ein quantensicheres Konto mit demselben Namen verschoben.",
   "upgradeQuantumChooseCoins": "Wähle die Coins für das Upgrade",
-  "upgradeQuantumCoinsChosen": "{count} Coins ausgewählt"
+  "upgradeQuantumCoinsChosen": "{count} Coins ausgewählt",
+  "scopeMainStandard": "Hauptkonto (Standard)",
+  "scopeMainQuantum": "Hauptkonto (quantensicher)",
+  "scopeAccountStandard": "{name} (Standard)",
+  "scopeAccountQuantum": "{name} (quantensicher)",
+  "accountsTabQuantum": "Quantensicher",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "Diese Konten halten deine Coins auf quantensicheren Adressen.",
+  "accountsStandardIntro": "Diese Konten nutzen normale Adressen. Sie sind nicht quantensicher.",
+  "accountsUpgradeStandard": "Auf quantensicher upgraden",
+  "accountsQuantumNotReady": "Dieses Wallet hat noch keine quantensicheren Adressen."
 }

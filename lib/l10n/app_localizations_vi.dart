@@ -1692,7 +1692,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Tiền bạn để riêng trong các tài khoản sẽ không được chuyển.';
+      'Mỗi tài khoản của bạn sẽ chuyển sang một tài khoản an toàn lượng tử có cùng tên.';
 
   @override
   String get upgradeQuantumChooseCoins => 'Chọn xu cần nâng cấp';
@@ -1703,39 +1703,39 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'Chính (Tiêu chuẩn)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'Chính (an toàn lượng tử)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (Tiêu chuẩn)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (an toàn lượng tử)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => 'An toàn lượng tử';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => 'Tiêu chuẩn';
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'Các tài khoản này giữ coin của bạn trên địa chỉ an toàn lượng tử.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'Các tài khoản này dùng địa chỉ thông thường. Chúng không an toàn lượng tử.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => 'Nâng cấp lên an toàn lượng tử';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'Ví này chưa có địa chỉ an toàn lượng tử.';
 }

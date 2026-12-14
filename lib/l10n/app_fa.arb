@@ -510,7 +510,17 @@
   "walletSetupQuantum": "در حال راه‌اندازی آدرس‌های ایمن در برابر کوانتوم…",
   "newStandardWalletAdvanced": "پیشرفته: ساخت کیف‌پول استاندارد",
   "newStandardWalletNote": "کیف‌پول استاندارد در برابر کوانتوم ایمن نیست. می‌توانید بعداً آن را ارتقا دهید.",
-  "upgradeQuantumAccountsNote": "پولی که در حساب‌ها کنار گذاشته‌اید منتقل نمی‌شود.",
+  "upgradeQuantumAccountsNote": "هر یک از حساب‌های شما به یک حساب ایمن در برابر کوانتوم با همان نام منتقل می‌شود.",
   "upgradeQuantumChooseCoins": "سکه‌های مورد نظر برای ارتقا را انتخاب کنید",
-  "upgradeQuantumCoinsChosen": "{count} سکه انتخاب شد"
+  "upgradeQuantumCoinsChosen": "{count} سکه انتخاب شد",
+  "scopeMainStandard": "اصلی (استاندارد)",
+  "scopeMainQuantum": "اصلی (ایمن در برابر کوانتوم)",
+  "scopeAccountStandard": "{name} (استاندارد)",
+  "scopeAccountQuantum": "{name} (ایمن در برابر کوانتوم)",
+  "accountsTabQuantum": "ایمن در برابر کوانتوم",
+  "accountsTabStandard": "استاندارد",
+  "accountsQuantumIntro": "این حساب‌ها سکه‌های شما را در آدرس‌های ایمن در برابر کوانتوم نگه می‌دارند.",
+  "accountsStandardIntro": "این حساب‌ها از آدرس‌های معمولی استفاده می‌کنند. آن‌ها در برابر کوانتوم ایمن نیستند.",
+  "accountsUpgradeStandard": "ارتقا به ایمن در برابر کوانتوم",
+  "accountsQuantumNotReady": "این کیف‌پول هنوز آدرس ایمن در برابر کوانتوم ندارد."
 }

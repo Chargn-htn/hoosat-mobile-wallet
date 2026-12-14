@@ -510,7 +510,17 @@
   "walletSetupQuantum": "מגדיר כתובות חסינות קוונטים…",
   "newStandardWalletAdvanced": "מתקדם: צור ארנק רגיל",
   "newStandardWalletNote": "ארנק רגיל אינו חסין קוונטים. אפשר לשדרג אותו אחר כך.",
-  "upgradeQuantumAccountsNote": "כסף שהפרשתם בחשבונות לא יועבר.",
+  "upgradeQuantumAccountsNote": "כל אחד מהחשבונות שלכם עובר לחשבון חסין קוונטים באותו שם.",
   "upgradeQuantumChooseCoins": "בחרו אילו מטבעות לשדרג",
-  "upgradeQuantumCoinsChosen": "נבחרו {count} מטבעות"
+  "upgradeQuantumCoinsChosen": "נבחרו {count} מטבעות",
+  "scopeMainStandard": "ראשי (רגיל)",
+  "scopeMainQuantum": "ראשי (חסין קוונטים)",
+  "scopeAccountStandard": "{name} (רגיל)",
+  "scopeAccountQuantum": "{name} (חסין קוונטים)",
+  "accountsTabQuantum": "חסין קוונטים",
+  "accountsTabStandard": "רגיל",
+  "accountsQuantumIntro": "החשבונות האלה שומרים את המטבעות שלכם בכתובות חסינות קוונטים.",
+  "accountsStandardIntro": "החשבונות האלה משתמשים בכתובות רגילות. הם אינם חסינים קוונטים.",
+  "accountsUpgradeStandard": "שדרגו לחסין קוונטים",
+  "accountsQuantumNotReady": "בארנק הזה עדיין אין כתובות חסינות קוונטים."
 }

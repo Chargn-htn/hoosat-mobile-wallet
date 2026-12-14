@@ -95,7 +95,7 @@ void main() {
       final routes = await routeUpgrade(
         coins: [a, b, c],
         standardAccountAddresses: {acctStd},
-        mainDestination: mainQ,
+        mainDestination: () async => mainQ,
         quantumAccountFor: (addr) async {
           asked.add(addr);
           return acctQ;
@@ -107,12 +107,46 @@ void main() {
       expect(asked, [acctStd], reason: 'asked once per account, not per coin');
     });
 
+
+    test('Main\'s address is asked for AFTER the accounts are made (emulator bug)',
+        () async {
+      // the next free quantum-safe address, taken by each new account
+      var nextFree = 2;
+      String take() => _q(nextFree++);
+      final a = coin(mainStd, 100000000);
+      final c = coin(acctStd, 100000000);
+      final routes = await routeUpgrade(
+        coins: [a, c],
+        standardAccountAddresses: {acctStd},
+        // Main's address is whatever is next free when it is asked for
+        mainDestination: () async => _q(nextFree),
+        quantumAccountFor: (addr) async => take(),
+      );
+      expect(routes[coinKey(c)], _q(2), reason: 'the account took 2');
+      expect(routes[coinKey(a)], _q(3), reason: 'Main got the NEXT free one');
+      expect(routes[coinKey(a)] == routes[coinKey(c)], isFalse);
+    });
+
+    test('Main and an account can never end up on the same address', () async {
+      final a = coin(mainStd, 100000000);
+      final c = coin(acctStd, 100000000);
+      final routes = await routeUpgrade(
+        coins: [a, c],
+        standardAccountAddresses: {acctStd},
+        mainDestination: () async => acctQ, // a broken allocator
+        quantumAccountFor: (addr) async => acctQ,
+      );
+      expect(routes.containsKey(coinKey(a)), isFalse,
+          reason: 'Main coins stay put rather than land in the account');
+      expect(routes[coinKey(c)], acctQ);
+    });
+
     test('an account whose quantum-safe twin cannot be made is left alone', () async {
       final c = coin(acctStd, 100000000);
       final routes = await routeUpgrade(
         coins: [c],
         standardAccountAddresses: {acctStd},
-        mainDestination: mainQ,
+        mainDestination: () async => mainQ,
         quantumAccountFor: (addr) async => null,
       );
       expect(routes, isEmpty);

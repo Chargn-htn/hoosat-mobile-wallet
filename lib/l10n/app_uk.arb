@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Налаштування квантово-безпечних адрес…",
   "newStandardWalletAdvanced": "Додатково: створити звичайний гаманець",
   "newStandardWalletNote": "Звичайний гаманець не захищений від квантових комп'ютерів. Його можна оновити пізніше.",
-  "upgradeQuantumAccountsNote": "Гроші, відкладені в рахунках, не переміщуються.",
+  "upgradeQuantumAccountsNote": "Кожен ваш рахунок переходить в квантово-безпечний рахунок з тією самою назвою.",
   "upgradeQuantumChooseCoins": "Виберіть монети для оновлення",
-  "upgradeQuantumCoinsChosen": "Вибрано монет: {count}"
+  "upgradeQuantumCoinsChosen": "Вибрано монет: {count}",
+  "scopeMainStandard": "Основний (Стандартний)",
+  "scopeMainQuantum": "Основний (квантово-безпечний)",
+  "scopeAccountStandard": "{name} (Стандартний)",
+  "scopeAccountQuantum": "{name} (квантово-безпечний)",
+  "accountsTabQuantum": "Квантово-безпечний",
+  "accountsTabStandard": "Стандартний",
+  "accountsQuantumIntro": "Ці рахунки зберігають ваші монети на квантово-безпечних адресах.",
+  "accountsStandardIntro": "Ці рахунки використовують звичайні адреси. Вони не квантово-безпечні.",
+  "accountsUpgradeStandard": "Перейти на квантово-безпечний",
+  "accountsQuantumNotReady": "У цьому гаманці ще немає квантово-безпечних адрес."
 }

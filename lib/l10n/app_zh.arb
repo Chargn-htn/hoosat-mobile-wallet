@@ -510,7 +510,17 @@
   "walletSetupQuantum": "正在设置抗量子地址…",
   "newStandardWalletAdvanced": "高级：创建标准钱包",
   "newStandardWalletNote": "标准钱包不是抗量子的。你可以稍后升级。",
-  "upgradeQuantumAccountsNote": "你在账户中留存的资金不会被转移。",
+  "upgradeQuantumAccountsNote": "你的每个账户都会转入一个同名的抗量子账户。",
   "upgradeQuantumChooseCoins": "选择要升级的币",
-  "upgradeQuantumCoinsChosen": "已选择 {count} 枚币"
+  "upgradeQuantumCoinsChosen": "已选择 {count} 枚币",
+  "scopeMainStandard": "主账户 (标准)",
+  "scopeMainQuantum": "主账户 (抗量子)",
+  "scopeAccountStandard": "{name} (标准)",
+  "scopeAccountQuantum": "{name} (抗量子)",
+  "accountsTabQuantum": "抗量子",
+  "accountsTabStandard": "标准",
+  "accountsQuantumIntro": "这些账户把你的币存放在抗量子地址上。",
+  "accountsStandardIntro": "这些账户使用普通地址，不具备抗量子能力。",
+  "accountsUpgradeStandard": "升级为抗量子",
+  "accountsQuantumNotReady": "这个钱包还没有抗量子地址。"
 }

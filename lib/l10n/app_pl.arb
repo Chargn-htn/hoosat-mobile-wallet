@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Konfigurowanie adresów odpornych na komputery kwantowe…",
   "newStandardWalletAdvanced": "Zaawansowane: utwórz portfel standardowy",
   "newStandardWalletNote": "Portfel standardowy nie jest odporny na komputery kwantowe. Możesz go ulepszyć później.",
-  "upgradeQuantumAccountsNote": "Pieniądze odłożone na kontach nie są przenoszone.",
+  "upgradeQuantumAccountsNote": "Każde Twoje konto przechodzi na konto odporne na komputery kwantowe o tej samej nazwie.",
   "upgradeQuantumChooseCoins": "Wybierz monety do ulepszenia",
-  "upgradeQuantumCoinsChosen": "Wybrano monet: {count}"
+  "upgradeQuantumCoinsChosen": "Wybrano monet: {count}",
+  "scopeMainStandard": "Główne (Standardowe)",
+  "scopeMainQuantum": "Główne (odporne na komputery kwantowe)",
+  "scopeAccountStandard": "{name} (Standardowe)",
+  "scopeAccountQuantum": "{name} (odporne na komputery kwantowe)",
+  "accountsTabQuantum": "Odporny na komputery kwantowe",
+  "accountsTabStandard": "Standardowe",
+  "accountsQuantumIntro": "Te konta trzymają Twoje monety na adresach odpornych na komputery kwantowe.",
+  "accountsStandardIntro": "Te konta używają zwykłych adresów. Nie są odporne na komputery kwantowe.",
+  "accountsUpgradeStandard": "Przejdź na odporność kwantową",
+  "accountsQuantumNotReady": "Ten portfel nie ma jeszcze adresów odpornych na komputery kwantowe."
 }

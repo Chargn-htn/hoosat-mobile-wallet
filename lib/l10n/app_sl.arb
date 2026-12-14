@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Nastavljanje kvantno varnih naslovov…",
   "newStandardWalletAdvanced": "Napredno: ustvari standardno denarnico",
   "newStandardWalletNote": "Standardna denarnica ni kvantno varna. Nadgradite jo lahko pozneje.",
-  "upgradeQuantumAccountsNote": "Denar, ki ste ga odložili v račune, se ne premakne.",
+  "upgradeQuantumAccountsNote": "Vsak vaš račun se premakne v kvantno varen račun z enakim imenom.",
   "upgradeQuantumChooseCoins": "Izberite kovance za nadgradnjo",
-  "upgradeQuantumCoinsChosen": "Izbranih kovancev: {count}"
+  "upgradeQuantumCoinsChosen": "Izbranih kovancev: {count}",
+  "scopeMainStandard": "Glavni (Standardni)",
+  "scopeMainQuantum": "Glavni (kvantno varen)",
+  "scopeAccountStandard": "{name} (Standardni)",
+  "scopeAccountQuantum": "{name} (kvantno varen)",
+  "accountsTabQuantum": "Kvantno varno",
+  "accountsTabStandard": "Standardni",
+  "accountsQuantumIntro": "Ti računi hranijo vaše kovance na kvantno varnih naslovih.",
+  "accountsStandardIntro": "Ti računi uporabljajo navadne naslove. Niso kvantno varni.",
+  "accountsUpgradeStandard": "Nadgradite na kvantno varno",
+  "accountsQuantumNotReady": "Ta denarnica še nima kvantno varnih naslovov."
 }

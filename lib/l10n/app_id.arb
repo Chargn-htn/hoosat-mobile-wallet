@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Menyiapkan alamat aman kuantum…",
   "newStandardWalletAdvanced": "Lanjutan: buat dompet standar",
   "newStandardWalletNote": "Dompet standar tidak aman kuantum. Anda dapat meningkatkannya nanti.",
-  "upgradeQuantumAccountsNote": "Uang yang Anda sisihkan di akun tidak dipindahkan.",
+  "upgradeQuantumAccountsNote": "Setiap akun Anda dipindahkan ke akun aman kuantum dengan nama yang sama.",
   "upgradeQuantumChooseCoins": "Pilih koin yang akan ditingkatkan",
-  "upgradeQuantumCoinsChosen": "{count} koin dipilih"
+  "upgradeQuantumCoinsChosen": "{count} koin dipilih",
+  "scopeMainStandard": "Utama (Standar)",
+  "scopeMainQuantum": "Utama (aman kuantum)",
+  "scopeAccountStandard": "{name} (Standar)",
+  "scopeAccountQuantum": "{name} (aman kuantum)",
+  "accountsTabQuantum": "Aman kuantum",
+  "accountsTabStandard": "Standar",
+  "accountsQuantumIntro": "Akun-akun ini menyimpan koin Anda di alamat yang aman kuantum.",
+  "accountsStandardIntro": "Akun-akun ini memakai alamat biasa. Alamat ini tidak aman kuantum.",
+  "accountsUpgradeStandard": "Tingkatkan ke aman kuantum",
+  "accountsQuantumNotReady": "Dompet ini belum punya alamat aman kuantum."
 }

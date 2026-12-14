@@ -1709,7 +1709,7 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'ანგარიშებში განცალკევებული თანხა არ გადაიტანება.';
+      'თქვენი თითოეული ანგარიში გადადის იმავე სახელის მქონე კვანტურად დაცულ ანგარიშზე.';
 
   @override
   String get upgradeQuantumChooseCoins => 'აირჩიეთ, რომელი მონეტები განაახლოთ';
@@ -1720,39 +1720,39 @@ class AppLocalizationsKa extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'ძირითადი (სტანდარტული)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'ძირითადი (კვანტურად დაცული)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (სტანდარტული)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (კვანტურად დაცული)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => 'კვანტურად დაცული';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => 'სტანდარტული';
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'ეს ანგარიშები თქვენს მონეტებს კვანტურად დაცულ მისამართებზე ინახავს.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'ეს ანგარიშები ჩვეულებრივ მისამართებს იყენებს. ისინი კვანტურად დაცული არ არის.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => 'კვანტურად დაცულზე გადასვლა';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'ამ საფულეს ჯერ არ აქვს კვანტურად დაცული მისამართები.';
 }

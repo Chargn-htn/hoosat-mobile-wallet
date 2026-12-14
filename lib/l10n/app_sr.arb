@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Подешавање квантно безбедних адреса…",
   "newStandardWalletAdvanced": "Напредно: направи стандардни новчаник",
   "newStandardWalletNote": "Стандардни новчаник није квантно безбедан. Можете га надоградити касније.",
-  "upgradeQuantumAccountsNote": "Новац који сте издвојили на рачунима се не премешта.",
+  "upgradeQuantumAccountsNote": "Сваки ваш налог прелази у квантно безбедан налог са истим именом.",
   "upgradeQuantumChooseCoins": "Изаберите новчиће за надоградњу",
-  "upgradeQuantumCoinsChosen": "Изабрано новчића: {count}"
+  "upgradeQuantumCoinsChosen": "Изабрано новчића: {count}",
+  "scopeMainStandard": "Главни (Стандардни)",
+  "scopeMainQuantum": "Главни (квантно безбедан)",
+  "scopeAccountStandard": "{name} (Стандардни)",
+  "scopeAccountQuantum": "{name} (квантно безбедан)",
+  "accountsTabQuantum": "Квантно безбедан",
+  "accountsTabStandard": "Стандардни",
+  "accountsQuantumIntro": "Ови налози чувају ваше новчиће на квантно безбедним адресама.",
+  "accountsStandardIntro": "Ови налози користе обичне адресе. Нису квантно безбедни.",
+  "accountsUpgradeStandard": "Пређите на квантно безбедно",
+  "accountsQuantumNotReady": "Овај новчаник још нема квантно безбедне адресе."
 }

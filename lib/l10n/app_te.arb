@@ -510,7 +510,17 @@
   "walletSetupQuantum": "క్వాంటం-సురక్షిత చిరునామాలను సెటప్ చేస్తోంది…",
   "newStandardWalletAdvanced": "అధునాతనం: ప్రామాణిక వాలెట్ సృష్టించండి",
   "newStandardWalletNote": "ప్రామాణిక వాలెట్ క్వాంటం-సురక్షితం కాదు. దాన్ని తర్వాత అప్‌గ్రేడ్ చేయవచ్చు.",
-  "upgradeQuantumAccountsNote": "ఖాతాలలో పక్కన పెట్టిన డబ్బు తరలించబడదు.",
+  "upgradeQuantumAccountsNote": "మీ ప్రతి ఖాతా అదే పేరుతో ఉన్న క్వాంటం-సురక్షిత ఖాతాలోకి మారుతుంది.",
   "upgradeQuantumChooseCoins": "ఏ నాణేలను అప్‌గ్రేడ్ చేయాలో ఎంచుకోండి",
-  "upgradeQuantumCoinsChosen": "{count} నాణేలు ఎంచుకున్నారు"
+  "upgradeQuantumCoinsChosen": "{count} నాణేలు ఎంచుకున్నారు",
+  "scopeMainStandard": "ప్రధాన (స్టాండర్డ్)",
+  "scopeMainQuantum": "ప్రధాన (క్వాంటం-సురక్షితం)",
+  "scopeAccountStandard": "{name} (స్టాండర్డ్)",
+  "scopeAccountQuantum": "{name} (క్వాంటం-సురక్షితం)",
+  "accountsTabQuantum": "క్వాంటం-సురక్షితం",
+  "accountsTabStandard": "స్టాండర్డ్",
+  "accountsQuantumIntro": "ఈ ఖాతాలు మీ కాయిన్లను క్వాంటం-సురక్షిత చిరునామాలలో ఉంచుతాయి.",
+  "accountsStandardIntro": "ఈ ఖాతాలు సాధారణ చిరునామాలను ఉపయోగిస్తాయి. ఇవి క్వాంటం-సురక్షితం కావు.",
+  "accountsUpgradeStandard": "క్వాంటం-సురక్షితానికి అప్‌గ్రేడ్ చేయండి",
+  "accountsQuantumNotReady": "ఈ వాలెట్‌లో ఇంకా క్వాంటం-సురక్షిత చిరునామాలు లేవు."
 }

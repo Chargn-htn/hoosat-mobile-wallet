@@ -510,7 +510,17 @@
   "walletSetupQuantum": "क्वांटम-सुरक्षित पते सेट हो रहे हैं…",
   "newStandardWalletAdvanced": "उन्नत: मानक वॉलेट बनाएँ",
   "newStandardWalletNote": "मानक वॉलेट क्वांटम-सुरक्षित नहीं होता। आप इसे बाद में अपग्रेड कर सकते हैं।",
-  "upgradeQuantumAccountsNote": "खातों में अलग रखा गया पैसा नहीं ले जाया जाता।",
+  "upgradeQuantumAccountsNote": "आपका हर खाता उसी नाम के क्वांटम-सुरक्षित खाते में चला जाता है।",
   "upgradeQuantumChooseCoins": "चुनें कि कौन से सिक्के अपग्रेड करने हैं",
-  "upgradeQuantumCoinsChosen": "{count} सिक्के चुने गए"
+  "upgradeQuantumCoinsChosen": "{count} सिक्के चुने गए",
+  "scopeMainStandard": "मुख्य (स्टैंडर्ड)",
+  "scopeMainQuantum": "मुख्य (क्वांटम-सुरक्षित)",
+  "scopeAccountStandard": "{name} (स्टैंडर्ड)",
+  "scopeAccountQuantum": "{name} (क्वांटम-सुरक्षित)",
+  "accountsTabQuantum": "क्वांटम-सुरक्षित",
+  "accountsTabStandard": "स्टैंडर्ड",
+  "accountsQuantumIntro": "ये खाते आपके कॉइन क्वांटम-सुरक्षित पतों पर रखते हैं।",
+  "accountsStandardIntro": "ये खाते सामान्य पतों का उपयोग करते हैं। ये क्वांटम-सुरक्षित नहीं हैं।",
+  "accountsUpgradeStandard": "क्वांटम-सुरक्षित में अपग्रेड करें",
+  "accountsQuantumNotReady": "इस वॉलेट में अभी कोई क्वांटम-सुरक्षित पता नहीं है।"
 }

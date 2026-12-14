@@ -510,7 +510,17 @@
   "walletSetupQuantum": "কোয়ান্টাম-সুরক্ষিত ঠিকানা সেট আপ হচ্ছে…",
   "newStandardWalletAdvanced": "উন্নত: স্ট্যান্ডার্ড ওয়ালেট বানান",
   "newStandardWalletNote": "স্ট্যান্ডার্ড ওয়ালেট কোয়ান্টাম-সুরক্ষিত নয়। পরে আপগ্রেড করতে পারবেন।",
-  "upgradeQuantumAccountsNote": "অ্যাকাউন্টে আলাদা করে রাখা টাকা সরানো হয় না।",
+  "upgradeQuantumAccountsNote": "আপনার প্রতিটি অ্যাকাউন্ট একই নামের একটি কোয়ান্টাম-সুরক্ষিত অ্যাকাউন্টে সরে যাবে।",
   "upgradeQuantumChooseCoins": "কোন কয়েন আপগ্রেড করবেন বেছে নিন",
-  "upgradeQuantumCoinsChosen": "{count}টি কয়েন বাছাই করা হয়েছে"
+  "upgradeQuantumCoinsChosen": "{count}টি কয়েন বাছাই করা হয়েছে",
+  "scopeMainStandard": "প্রধান (স্ট্যান্ডার্ড)",
+  "scopeMainQuantum": "প্রধান (কোয়ান্টাম-সুরক্ষিত)",
+  "scopeAccountStandard": "{name} (স্ট্যান্ডার্ড)",
+  "scopeAccountQuantum": "{name} (কোয়ান্টাম-সুরক্ষিত)",
+  "accountsTabQuantum": "কোয়ান্টাম-সুরক্ষিত",
+  "accountsTabStandard": "স্ট্যান্ডার্ড",
+  "accountsQuantumIntro": "এই অ্যাকাউন্টগুলো আপনার কয়েন কোয়ান্টাম-সুরক্ষিত ঠিকানায় রাখে।",
+  "accountsStandardIntro": "এই অ্যাকাউন্টগুলো সাধারণ ঠিকানা ব্যবহার করে। এগুলো কোয়ান্টাম-সুরক্ষিত নয়।",
+  "accountsUpgradeStandard": "কোয়ান্টাম-সুরক্ষিত-এ আপগ্রেড করুন",
+  "accountsQuantumNotReady": "এই ওয়ালেটে এখনও কোনো কোয়ান্টাম-সুরক্ষিত ঠিকানা নেই।"
 }

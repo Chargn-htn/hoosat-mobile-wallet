@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Настройване на квантово защитени адреси…",
   "newStandardWalletAdvanced": "Разширени: създай обикновен портфейл",
   "newStandardWalletNote": "Обикновеният портфейл не е квантово защитен. Можете да го надградите по-късно.",
-  "upgradeQuantumAccountsNote": "Парите, отделени в сметки, не се местят.",
+  "upgradeQuantumAccountsNote": "Всеки ваш акаунт се премества в квантово защитен акаунт със същото име.",
   "upgradeQuantumChooseCoins": "Изберете монети за надграждане",
-  "upgradeQuantumCoinsChosen": "Избрани монети: {count}"
+  "upgradeQuantumCoinsChosen": "Избрани монети: {count}",
+  "scopeMainStandard": "Основен (Стандартен)",
+  "scopeMainQuantum": "Основен (квантово защитен)",
+  "scopeAccountStandard": "{name} (Стандартен)",
+  "scopeAccountQuantum": "{name} (квантово защитен)",
+  "accountsTabQuantum": "Квантово защитен",
+  "accountsTabStandard": "Стандартен",
+  "accountsQuantumIntro": "Тези акаунти пазят монетите ви на квантово защитени адреси.",
+  "accountsStandardIntro": "Тези акаунти използват обикновени адреси. Те не са квантово защитени.",
+  "accountsUpgradeStandard": "Надграждане до квантова защита",
+  "accountsQuantumNotReady": "Този портфейл още няма квантово защитени адреси."
 }

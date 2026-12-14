@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Otetaan kvanttiturvalliset osoitteet käyttöön…",
   "newStandardWalletAdvanced": "Lisäasetus: luo tavallinen lompakko",
   "newStandardWalletNote": "Tavallinen lompakko ei ole kvanttiturvallinen. Voit päivittää sen myöhemmin.",
-  "upgradeQuantumAccountsNote": "Tileille erilleen laitettuja varoja ei siirretä.",
+  "upgradeQuantumAccountsNote": "Jokainen tilisi siirtyy samannimiseen kvanttiturvalliseen tiliin.",
   "upgradeQuantumChooseCoins": "Valitse päivitettävät kolikot",
-  "upgradeQuantumCoinsChosen": "{count} kolikkoa valittu"
+  "upgradeQuantumCoinsChosen": "{count} kolikkoa valittu",
+  "scopeMainStandard": "Päätili (Tavallinen)",
+  "scopeMainQuantum": "Päätili (kvanttiturvallinen)",
+  "scopeAccountStandard": "{name} (Tavallinen)",
+  "scopeAccountQuantum": "{name} (kvanttiturvallinen)",
+  "accountsTabQuantum": "Kvanttiturvallinen",
+  "accountsTabStandard": "Tavallinen",
+  "accountsQuantumIntro": "Nämä tilit pitävät kolikkosi kvanttiturvallisissa osoitteissa.",
+  "accountsStandardIntro": "Nämä tilit käyttävät tavallisia osoitteita. Ne eivät ole kvanttiturvallisia.",
+  "accountsUpgradeStandard": "Päivitä kvanttiturvalliseksi",
+  "accountsQuantumNotReady": "Tässä lompakossa ei ole vielä kvanttiturvallisia osoitteita."
 }

@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Se configurează adresele rezistente cuantic…",
   "newStandardWalletAdvanced": "Avansat: creează un portofel standard",
   "newStandardWalletNote": "Un portofel standard nu este rezistent cuantic. Îl poți actualiza mai târziu.",
-  "upgradeQuantumAccountsNote": "Banii puși deoparte în conturi nu sunt mutați.",
+  "upgradeQuantumAccountsNote": "Fiecare dintre conturile tale se mută într-un cont rezistent cuantic cu același nume.",
   "upgradeQuantumChooseCoins": "Alege ce monede să actualizezi",
-  "upgradeQuantumCoinsChosen": "{count} monede alese"
+  "upgradeQuantumCoinsChosen": "{count} monede alese",
+  "scopeMainStandard": "Principal (Standard)",
+  "scopeMainQuantum": "Principal (rezistent cuantic)",
+  "scopeAccountStandard": "{name} (Standard)",
+  "scopeAccountQuantum": "{name} (rezistent cuantic)",
+  "accountsTabQuantum": "Rezistent cuantic",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "Aceste conturi țin monedele tale pe adrese rezistente cuantic.",
+  "accountsStandardIntro": "Aceste conturi folosesc adrese obișnuite. Nu sunt rezistente cuantic.",
+  "accountsUpgradeStandard": "Treci la rezistent cuantic",
+  "accountsQuantumNotReady": "Acest portofel nu are încă adrese rezistente cuantic."
 }

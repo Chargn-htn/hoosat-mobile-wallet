@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Đang thiết lập địa chỉ an toàn lượng tử…",
   "newStandardWalletAdvanced": "Nâng cao: tạo ví tiêu chuẩn",
   "newStandardWalletNote": "Ví tiêu chuẩn không an toàn lượng tử. Bạn có thể nâng cấp sau.",
-  "upgradeQuantumAccountsNote": "Tiền bạn để riêng trong các tài khoản sẽ không được chuyển.",
+  "upgradeQuantumAccountsNote": "Mỗi tài khoản của bạn sẽ chuyển sang một tài khoản an toàn lượng tử có cùng tên.",
   "upgradeQuantumChooseCoins": "Chọn xu cần nâng cấp",
-  "upgradeQuantumCoinsChosen": "Đã chọn {count} xu"
+  "upgradeQuantumCoinsChosen": "Đã chọn {count} xu",
+  "scopeMainStandard": "Chính (Tiêu chuẩn)",
+  "scopeMainQuantum": "Chính (an toàn lượng tử)",
+  "scopeAccountStandard": "{name} (Tiêu chuẩn)",
+  "scopeAccountQuantum": "{name} (an toàn lượng tử)",
+  "accountsTabQuantum": "An toàn lượng tử",
+  "accountsTabStandard": "Tiêu chuẩn",
+  "accountsQuantumIntro": "Các tài khoản này giữ coin của bạn trên địa chỉ an toàn lượng tử.",
+  "accountsStandardIntro": "Các tài khoản này dùng địa chỉ thông thường. Chúng không an toàn lượng tử.",
+  "accountsUpgradeStandard": "Nâng cấp lên an toàn lượng tử",
+  "accountsQuantumNotReady": "Ví này chưa có địa chỉ an toàn lượng tử."
 }

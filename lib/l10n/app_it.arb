@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Configurazione degli indirizzi resistenti ai quantistici…",
   "newStandardWalletAdvanced": "Avanzate: crea un wallet standard",
   "newStandardWalletNote": "Un wallet standard non è resistente ai quantistici. Potrai aggiornarlo più tardi.",
-  "upgradeQuantumAccountsNote": "Il denaro messo da parte nei conti non viene spostato.",
+  "upgradeQuantumAccountsNote": "Ogni tuo account passa a un account resistente ai quantistici con lo stesso nome.",
   "upgradeQuantumChooseCoins": "Scegli quali monete aggiornare",
-  "upgradeQuantumCoinsChosen": "{count} monete scelte"
+  "upgradeQuantumCoinsChosen": "{count} monete scelte",
+  "scopeMainStandard": "Principale (Standard)",
+  "scopeMainQuantum": "Principale (resistente ai quantistici)",
+  "scopeAccountStandard": "{name} (Standard)",
+  "scopeAccountQuantum": "{name} (resistente ai quantistici)",
+  "accountsTabQuantum": "Resistente ai quantistici",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "Questi account tengono le tue monete su indirizzi resistenti ai quantistici.",
+  "accountsStandardIntro": "Questi account usano indirizzi normali. Non sono resistenti ai quantistici.",
+  "accountsUpgradeStandard": "Passa alla resistenza ai quantistici",
+  "accountsQuantumNotReady": "Questo wallet non ha ancora indirizzi resistenti ai quantistici."
 }

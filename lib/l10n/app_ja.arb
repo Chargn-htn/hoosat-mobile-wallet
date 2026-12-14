@@ -510,7 +510,17 @@
   "walletSetupQuantum": "量子耐性アドレスを設定中…",
   "newStandardWalletAdvanced": "詳細設定：標準ウォレットを作成",
   "newStandardWalletNote": "標準ウォレットは量子耐性ではありません。あとでアップグレードできます。",
-  "upgradeQuantumAccountsNote": "アカウントに取り分けたお金は移されません。",
+  "upgradeQuantumAccountsNote": "各アカウントは、同じ名前の量子耐性アカウントに移行します。",
   "upgradeQuantumChooseCoins": "アップグレードするコインを選択",
-  "upgradeQuantumCoinsChosen": "{count} 枚を選択中"
+  "upgradeQuantumCoinsChosen": "{count} 枚を選択中",
+  "scopeMainStandard": "メイン (標準)",
+  "scopeMainQuantum": "メイン (量子耐性)",
+  "scopeAccountStandard": "{name} (標準)",
+  "scopeAccountQuantum": "{name} (量子耐性)",
+  "accountsTabQuantum": "量子耐性",
+  "accountsTabStandard": "標準",
+  "accountsQuantumIntro": "これらのアカウントは、コインを量子耐性のアドレスで保管します。",
+  "accountsStandardIntro": "これらのアカウントは通常のアドレスを使います。量子耐性はありません。",
+  "accountsUpgradeStandard": "量子耐性にアップグレード",
+  "accountsQuantumNotReady": "このウォレットには、まだ量子耐性のアドレスがありません。"
 }

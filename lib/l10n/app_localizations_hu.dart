@@ -1700,7 +1700,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'A számlákra félretett pénz nem kerül áthelyezésre.';
+      'Minden fiókod egy azonos nevű kvantumbiztos fiókba kerül át.';
 
   @override
   String get upgradeQuantumChooseCoins => 'Válaszd ki, mely érméket frissítsd';
@@ -1711,39 +1711,39 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'Fő (Normál)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'Fő (kvantumbiztos)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (Normál)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (kvantumbiztos)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => 'Kvantumbiztos';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => 'Normál';
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'Ezek a fiókok az érméidet kvantumbiztos címeken tartják.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'Ezek a fiókok hagyományos címeket használnak. Nem kvantumbiztosak.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => 'Frissítés kvantumbiztosra';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'Ebben a tárcában még nincsenek kvantumbiztos címek.';
 }

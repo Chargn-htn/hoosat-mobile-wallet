@@ -1700,7 +1700,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Geld wat jy in rekeninge opsy gesit het, word nie geskuif nie.';
+      'Elk van jou rekeninge skuif na \'n kwantumveilige rekening met dieselfde naam.';
 
   @override
   String get upgradeQuantumChooseCoins => 'Kies watter munte om op te gradeer';
@@ -1711,39 +1711,39 @@ class AppLocalizationsAf extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'Hoof (Standaard)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'Hoof (kwantumveilig)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (Standaard)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (kwantumveilig)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => 'Kwantumveilig';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => 'Standaard';
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'Hierdie rekeninge hou jou muntstukke op kwantumveilige adresse.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'Hierdie rekeninge gebruik gewone adresse. Hulle is nie kwantumveilig nie.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => 'Gradeer op na kwantumveilig';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'Hierdie beursie het nog geen kwantumveilige adresse nie.';
 }

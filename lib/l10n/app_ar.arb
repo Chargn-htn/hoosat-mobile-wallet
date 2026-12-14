@@ -510,7 +510,17 @@
   "walletSetupQuantum": "جارٍ إعداد العناوين الآمنة ضد الكمّ…",
   "newStandardWalletAdvanced": "متقدم: إنشاء محفظة قياسية",
   "newStandardWalletNote": "المحفظة القياسية ليست آمنة ضد الكمّ. يمكنك ترقيتها لاحقًا.",
-  "upgradeQuantumAccountsNote": "الأموال التي خصصتها في الحسابات لا تُنقل.",
+  "upgradeQuantumAccountsNote": "ينتقل كل حساب من حساباتك إلى حساب آمن ضد الكمّ بالاسم نفسه.",
   "upgradeQuantumChooseCoins": "اختر العملات المراد ترقيتها",
-  "upgradeQuantumCoinsChosen": "تم اختيار {count} عملة"
+  "upgradeQuantumCoinsChosen": "تم اختيار {count} عملة",
+  "scopeMainStandard": "الرئيسي (عادي)",
+  "scopeMainQuantum": "الرئيسي (آمن ضد الكمّ)",
+  "scopeAccountStandard": "{name} (عادي)",
+  "scopeAccountQuantum": "{name} (آمن ضد الكمّ)",
+  "accountsTabQuantum": "آمن ضد الكمّ",
+  "accountsTabStandard": "عادي",
+  "accountsQuantumIntro": "تحتفظ هذه الحسابات بعملاتك في عناوين آمنة ضد الكمّ.",
+  "accountsStandardIntro": "تستخدم هذه الحسابات عناوين عادية. وهي غير آمنة ضد الكمّ.",
+  "accountsUpgradeStandard": "الترقية إلى حماية ضد الكمّ",
+  "accountsQuantumNotReady": "لا تحتوي هذه المحفظة على عناوين آمنة ضد الكمّ بعد."
 }

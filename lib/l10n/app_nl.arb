@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Quantumveilige adressen instellen…",
   "newStandardWalletAdvanced": "Geavanceerd: maak een standaardwallet",
   "newStandardWalletNote": "Een standaardwallet is niet quantumveilig. Je kunt hem later upgraden.",
-  "upgradeQuantumAccountsNote": "Geld dat je in rekeningen hebt apart gezet, wordt niet verplaatst.",
+  "upgradeQuantumAccountsNote": "Elk van je accounts verhuist naar een quantumveilig account met dezelfde naam.",
   "upgradeQuantumChooseCoins": "Kies welke coins je wilt upgraden",
-  "upgradeQuantumCoinsChosen": "{count} coins gekozen"
+  "upgradeQuantumCoinsChosen": "{count} coins gekozen",
+  "scopeMainStandard": "Hoofd (Standaard)",
+  "scopeMainQuantum": "Hoofd (quantumveilig)",
+  "scopeAccountStandard": "{name} (Standaard)",
+  "scopeAccountQuantum": "{name} (quantumveilig)",
+  "accountsTabQuantum": "Quantumveilig",
+  "accountsTabStandard": "Standaard",
+  "accountsQuantumIntro": "Op deze accounts staan je coins op quantumveilige adressen.",
+  "accountsStandardIntro": "Deze accounts gebruiken gewone adressen. Ze zijn niet quantumveilig.",
+  "accountsUpgradeStandard": "Upgraden naar quantumveilig",
+  "accountsQuantumNotReady": "Deze wallet heeft nog geen quantumveilige adressen."
 }

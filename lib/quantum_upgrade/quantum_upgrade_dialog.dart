@@ -131,11 +131,6 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
       //    account with the same name (made the first time).
       final notifier = ref.read(addressNotifierProvider);
       final accountsNotifier = ref.read(walletAccountsProvider.notifier);
-      final mainDestination = notifier.quantumReceiveAddress?.encoded;
-      if (mainDestination == null) {
-        if (mounted) setState(() => _setupError = l10n.upgradeQuantumSetupFailed);
-        return;
-      }
       final chosen = [
         for (final u in ref.read(liveUtxosProvider))
           if (target.keys.contains(coinKey(u))) u
@@ -147,7 +142,9 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
       final destinations = await routeUpgrade(
         coins: chosen,
         standardAccountAddresses: standardAccounts.keys.toSet(),
-        mainDestination: mainDestination,
+        // asked AFTER the accounts are made (see routeUpgrade)
+        mainDestination: () async =>
+            ref.read(addressNotifierProvider).quantumReceiveAddress?.encoded,
         quantumAccountFor: (standardAddress) async {
           final label = standardAccounts[standardAddress]!;
           final existing = ref

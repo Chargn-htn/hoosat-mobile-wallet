@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Configurando direcciones resistentes a cuánticos…",
   "newStandardWalletAdvanced": "Avanzado: crear una billetera estándar",
   "newStandardWalletNote": "Una billetera estándar no es resistente a la computación cuántica. Puedes actualizarla más tarde.",
-  "upgradeQuantumAccountsNote": "El dinero que apartaste en cuentas no se mueve.",
+  "upgradeQuantumAccountsNote": "Cada una de tus cuentas pasa a una cuenta segura contra cuánticos con el mismo nombre.",
   "upgradeQuantumChooseCoins": "Elige qué monedas actualizar",
-  "upgradeQuantumCoinsChosen": "{count} monedas elegidas"
+  "upgradeQuantumCoinsChosen": "{count} monedas elegidas",
+  "scopeMainStandard": "Principal (Estándar)",
+  "scopeMainQuantum": "Principal (seguro contra cuánticos)",
+  "scopeAccountStandard": "{name} (Estándar)",
+  "scopeAccountQuantum": "{name} (seguro contra cuánticos)",
+  "accountsTabQuantum": "Seguro contra cuánticos",
+  "accountsTabStandard": "Estándar",
+  "accountsQuantumIntro": "Estas cuentas guardan tus monedas en direcciones seguras contra cuánticos.",
+  "accountsStandardIntro": "Estas cuentas usan direcciones normales. No son seguras contra cuánticos.",
+  "accountsUpgradeStandard": "Actualizar a seguro contra cuánticos",
+  "accountsQuantumNotReady": "Esta billetera aún no tiene direcciones seguras contra cuánticos."
 }

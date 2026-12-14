@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Configurant adreces resistents a quàntics…",
   "newStandardWalletAdvanced": "Avançat: crea una cartera estàndard",
   "newStandardWalletNote": "Una cartera estàndard no és resistent a quàntics. La pots actualitzar més tard.",
-  "upgradeQuantumAccountsNote": "Els diners que has apartat en comptes no es mouen.",
+  "upgradeQuantumAccountsNote": "Cada un dels teus comptes passa a un compte segur davant quàntics amb el mateix nom.",
   "upgradeQuantumChooseCoins": "Tria quines monedes actualitzar",
-  "upgradeQuantumCoinsChosen": "{count} monedes triades"
+  "upgradeQuantumCoinsChosen": "{count} monedes triades",
+  "scopeMainStandard": "Principal (Estàndard)",
+  "scopeMainQuantum": "Principal (segur davant quàntics)",
+  "scopeAccountStandard": "{name} (Estàndard)",
+  "scopeAccountQuantum": "{name} (segur davant quàntics)",
+  "accountsTabQuantum": "Segur davant quàntics",
+  "accountsTabStandard": "Estàndard",
+  "accountsQuantumIntro": "Aquests comptes guarden les teves monedes en adreces segures davant quàntics.",
+  "accountsStandardIntro": "Aquests comptes fan servir adreces normals. No són segures davant quàntics.",
+  "accountsUpgradeStandard": "Actualitza a segur davant quàntics",
+  "accountsQuantumNotReady": "Aquesta cartera encara no té adreces segures davant quàntics."
 }

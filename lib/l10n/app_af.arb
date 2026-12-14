@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Stel tans kwantumveilige adresse op…",
   "newStandardWalletAdvanced": "Gevorderd: skep 'n standaardbeursie",
   "newStandardWalletNote": "'n Standaardbeursie is nie kwantumveilig nie. Jy kan dit later opgradeer.",
-  "upgradeQuantumAccountsNote": "Geld wat jy in rekeninge opsy gesit het, word nie geskuif nie.",
+  "upgradeQuantumAccountsNote": "Elk van jou rekeninge skuif na 'n kwantumveilige rekening met dieselfde naam.",
   "upgradeQuantumChooseCoins": "Kies watter munte om op te gradeer",
-  "upgradeQuantumCoinsChosen": "{count} munte gekies"
+  "upgradeQuantumCoinsChosen": "{count} munte gekies",
+  "scopeMainStandard": "Hoof (Standaard)",
+  "scopeMainQuantum": "Hoof (kwantumveilig)",
+  "scopeAccountStandard": "{name} (Standaard)",
+  "scopeAccountQuantum": "{name} (kwantumveilig)",
+  "accountsTabQuantum": "Kwantumveilig",
+  "accountsTabStandard": "Standaard",
+  "accountsQuantumIntro": "Hierdie rekeninge hou jou muntstukke op kwantumveilige adresse.",
+  "accountsStandardIntro": "Hierdie rekeninge gebruik gewone adresse. Hulle is nie kwantumveilig nie.",
+  "accountsUpgradeStandard": "Gradeer op na kwantumveilig",
+  "accountsQuantumNotReady": "Hierdie beursie het nog geen kwantumveilige adresse nie."
 }

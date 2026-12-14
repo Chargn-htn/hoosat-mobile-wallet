@@ -1704,7 +1704,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Wang yang anda asingkan dalam akaun tidak dipindahkan.';
+      'Setiap akaun anda dipindahkan ke akaun selamat kuantum dengan nama yang sama.';
 
   @override
   String get upgradeQuantumChooseCoins => 'Pilih syiling untuk dinaik taraf';
@@ -1715,39 +1715,39 @@ class AppLocalizationsMs extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'Utama (Standard)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'Utama (selamat kuantum)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (Standard)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (selamat kuantum)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => 'Selamat kuantum';
 
   @override
   String get accountsTabStandard => 'Standard';
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'Akaun ini menyimpan syiling anda pada alamat yang selamat kuantum.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'Akaun ini menggunakan alamat biasa. Ia tidak selamat kuantum.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => 'Naik taraf kepada selamat kuantum';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'Dompet ini belum mempunyai alamat selamat kuantum.';
 }

@@ -1740,7 +1740,7 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Τα χρήματα που έχετε βάλει στην άκρη σε λογαριασμούς δεν μετακινούνται.';
+      'Κάθε λογαριασμός σας μεταφέρεται σε έναν λογαριασμό ασφαλή έναντι κβαντικών με το ίδιο όνομα.';
 
   @override
   String get upgradeQuantumChooseCoins =>
@@ -1752,39 +1752,40 @@ class AppLocalizationsEl extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'Κύριος (Τυπικός)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'Κύριος (ασφαλής έναντι κβαντικών)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (Τυπικός)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (ασφαλής έναντι κβαντικών)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => 'Ασφαλές έναντι κβαντικών';
 
   @override
-  String get accountsTabStandard => 'Standard';
+  String get accountsTabStandard => 'Τυπικός';
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'Αυτοί οι λογαριασμοί κρατούν τα νομίσματά σας σε διευθύνσεις ασφαλείς έναντι κβαντικών.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'Αυτοί οι λογαριασμοί χρησιμοποιούν συνηθισμένες διευθύνσεις. Δεν είναι ασφαλείς έναντι κβαντικών.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard =>
+      'Αναβάθμιση σε ασφάλεια έναντι κβαντικών';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'Αυτό το πορτοφόλι δεν έχει ακόμα διευθύνσεις ασφαλείς έναντι κβαντικών.';
 }

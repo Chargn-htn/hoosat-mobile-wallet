@@ -510,7 +510,17 @@
   "walletSetupQuantum": "کوانٹم سے محفوظ پتے سیٹ اپ ہو رہے ہیں…",
   "newStandardWalletAdvanced": "اعلیٰ: معیاری والٹ بنائیں",
   "newStandardWalletNote": "معیاری والٹ کوانٹم سے محفوظ نہیں ہوتا۔ آپ اسے بعد میں اپ گریڈ کر سکتے ہیں۔",
-  "upgradeQuantumAccountsNote": "اکاؤنٹس میں الگ رکھی گئی رقم منتقل نہیں کی جاتی۔",
+  "upgradeQuantumAccountsNote": "آپ کا ہر اکاؤنٹ اسی نام کے کوانٹم سے محفوظ اکاؤنٹ میں منتقل ہو جاتا ہے۔",
   "upgradeQuantumChooseCoins": "منتخب کریں کون سے سکے اپ گریڈ کرنے ہیں",
-  "upgradeQuantumCoinsChosen": "{count} سکے منتخب کیے گئے"
+  "upgradeQuantumCoinsChosen": "{count} سکے منتخب کیے گئے",
+  "scopeMainStandard": "مرکزی (معیاری)",
+  "scopeMainQuantum": "مرکزی (کوانٹم سے محفوظ)",
+  "scopeAccountStandard": "{name} (معیاری)",
+  "scopeAccountQuantum": "{name} (کوانٹم سے محفوظ)",
+  "accountsTabQuantum": "کوانٹم سے محفوظ",
+  "accountsTabStandard": "معیاری",
+  "accountsQuantumIntro": "یہ اکاؤنٹس آپ کے سکے کوانٹم سے محفوظ پتوں پر رکھتے ہیں۔",
+  "accountsStandardIntro": "یہ اکاؤنٹس عام پتے استعمال کرتے ہیں۔ یہ کوانٹم سے محفوظ نہیں ہیں۔",
+  "accountsUpgradeStandard": "کوانٹم سے محفوظ میں اپ گریڈ کریں",
+  "accountsQuantumNotReady": "اس والٹ میں ابھی کوئی کوانٹم سے محفوظ پتہ نہیں ہے۔"
 }

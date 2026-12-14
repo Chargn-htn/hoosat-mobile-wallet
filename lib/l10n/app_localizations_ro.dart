@@ -1722,7 +1722,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get upgradeQuantumAccountsNote =>
-      'Banii puși deoparte în conturi nu sunt mutați.';
+      'Fiecare dintre conturile tale se mută într-un cont rezistent cuantic cu același nume.';
 
   @override
   String get upgradeQuantumChooseCoins => 'Alege ce monede să actualizezi';
@@ -1733,39 +1733,39 @@ class AppLocalizationsRo extends AppLocalizations {
   }
 
   @override
-  String get scopeMainStandard => 'Main (standard)';
+  String get scopeMainStandard => 'Principal (Standard)';
 
   @override
-  String get scopeMainQuantum => 'Main (quantum-safe)';
+  String get scopeMainQuantum => 'Principal (rezistent cuantic)';
 
   @override
   String scopeAccountStandard(String name) {
-    return '$name (standard)';
+    return '$name (Standard)';
   }
 
   @override
   String scopeAccountQuantum(String name) {
-    return '$name (quantum-safe)';
+    return '$name (rezistent cuantic)';
   }
 
   @override
-  String get accountsTabQuantum => 'Quantum-safe';
+  String get accountsTabQuantum => 'Rezistent cuantic';
 
   @override
   String get accountsTabStandard => 'Standard';
 
   @override
   String get accountsQuantumIntro =>
-      'These accounts keep your coins on quantum-safe addresses.';
+      'Aceste conturi țin monedele tale pe adrese rezistente cuantic.';
 
   @override
   String get accountsStandardIntro =>
-      'These accounts use ordinary addresses. They are not quantum-safe.';
+      'Aceste conturi folosesc adrese obișnuite. Nu sunt rezistente cuantic.';
 
   @override
-  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+  String get accountsUpgradeStandard => 'Treci la rezistent cuantic';
 
   @override
   String get accountsQuantumNotReady =>
-      'This wallet has no quantum-safe addresses yet.';
+      'Acest portofel nu are încă adrese rezistente cuantic.';
 }

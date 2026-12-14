@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Menyediakan alamat selamat kuantum…",
   "newStandardWalletAdvanced": "Lanjutan: cipta dompet standard",
   "newStandardWalletNote": "Dompet standard tidak selamat kuantum. Anda boleh menaik tarafnya kemudian.",
-  "upgradeQuantumAccountsNote": "Wang yang anda asingkan dalam akaun tidak dipindahkan.",
+  "upgradeQuantumAccountsNote": "Setiap akaun anda dipindahkan ke akaun selamat kuantum dengan nama yang sama.",
   "upgradeQuantumChooseCoins": "Pilih syiling untuk dinaik taraf",
-  "upgradeQuantumCoinsChosen": "{count} syiling dipilih"
+  "upgradeQuantumCoinsChosen": "{count} syiling dipilih",
+  "scopeMainStandard": "Utama (Standard)",
+  "scopeMainQuantum": "Utama (selamat kuantum)",
+  "scopeAccountStandard": "{name} (Standard)",
+  "scopeAccountQuantum": "{name} (selamat kuantum)",
+  "accountsTabQuantum": "Selamat kuantum",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "Akaun ini menyimpan syiling anda pada alamat yang selamat kuantum.",
+  "accountsStandardIntro": "Akaun ini menggunakan alamat biasa. Ia tidak selamat kuantum.",
+  "accountsUpgradeStandard": "Naik taraf kepada selamat kuantum",
+  "accountsQuantumNotReady": "Dompet ini belum mempunyai alamat selamat kuantum."
 }

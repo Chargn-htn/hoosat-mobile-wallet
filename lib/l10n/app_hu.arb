@@ -510,7 +510,17 @@
   "walletSetupQuantum": "Kvantumbiztos címek beállítása…",
   "newStandardWalletAdvanced": "Haladó: szokásos tárca létrehozása",
   "newStandardWalletNote": "A szokásos tárca nem kvantumbiztos. Később frissítheted.",
-  "upgradeQuantumAccountsNote": "A számlákra félretett pénz nem kerül áthelyezésre.",
+  "upgradeQuantumAccountsNote": "Minden fiókod egy azonos nevű kvantumbiztos fiókba kerül át.",
   "upgradeQuantumChooseCoins": "Válaszd ki, mely érméket frissítsd",
-  "upgradeQuantumCoinsChosen": "{count} érme kiválasztva"
+  "upgradeQuantumCoinsChosen": "{count} érme kiválasztva",
+  "scopeMainStandard": "Fő (Normál)",
+  "scopeMainQuantum": "Fő (kvantumbiztos)",
+  "scopeAccountStandard": "{name} (Normál)",
+  "scopeAccountQuantum": "{name} (kvantumbiztos)",
+  "accountsTabQuantum": "Kvantumbiztos",
+  "accountsTabStandard": "Normál",
+  "accountsQuantumIntro": "Ezek a fiókok az érméidet kvantumbiztos címeken tartják.",
+  "accountsStandardIntro": "Ezek a fiókok hagyományos címeket használnak. Nem kvantumbiztosak.",
+  "accountsUpgradeStandard": "Frissítés kvantumbiztosra",
+  "accountsQuantumNotReady": "Ebben a tárcában még nincsenek kvantumbiztos címek."
 }
