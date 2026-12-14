@@ -11,6 +11,7 @@ import '../util/friendly_error.dart';
 import '../util/keep_awake.dart';
 import '../util/numberutil.dart';
 import '../util/ui_util.dart';
+import '../wallet_address/quantum_discovery.dart';
 import '../wallet_address/quantum_pool.dart';
 import '../widgets/app_simpledialog.dart';
 import '../widgets/hs_kit.dart';
@@ -85,11 +86,24 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
       // 1. the quantum-safe addresses (made from the seed, so it needs the
       //    unlocked wallet): create the pool if the wallet has none yet.
       try {
-        await ensureQuantumPool(
-          auth: ref.read(walletAuthProvider.notifier),
-          addresses: ref.read(addressNotifierProvider),
-          network: ref.read(networkProvider),
-        );
+        final notifier = ref.read(addressNotifierProvider);
+        if (notifier.hasQuantum) {
+          await ensureQuantumPool(
+            auth: ref.read(walletAuthProvider.notifier),
+            addresses: notifier,
+            network: ref.read(networkProvider),
+          );
+        } else {
+          // First time (or setup could not reach the node): make the pool and
+          // look for funds already on it, so nothing is missed.
+          await enableQuantumWithDiscovery(
+            auth: ref.read(walletAuthProvider.notifier),
+            addresses: notifier,
+            network: ref.read(networkProvider),
+            client: ref.read(hoosatClientProvider),
+            api: ref.read(HoosatApiServiceProvider),
+          );
+        }
       } catch (e, st) {
         log.e('Quantum pool setup failed', error: e, stackTrace: st);
         if (mounted) setState(() => _setupError = l10n.upgradeQuantumSetupFailed);

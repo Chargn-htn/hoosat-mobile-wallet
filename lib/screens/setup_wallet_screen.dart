@@ -1,7 +1,6 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:fixnum/fixnum.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
@@ -14,6 +13,7 @@ import '../wallet/wallet_types.dart';
 import '../wallet_address/address_discovery.dart';
 import '../quantum_upgrade/quantum_new_wallet.dart';
 import '../wallet_address/discovery_incomplete.dart';
+import '../wallet_address/quantum_discovery.dart';
 import '../wallet_address/quantum_pool.dart';
 import '../wallet_address/wallet_address.dart';
 import 'setup_failed_page.dart';
@@ -184,31 +184,25 @@ class SetupWalletScreen extends HookConsumerWidget {
         if (wantQuantum) {
           try {
             message.value = l10n.walletSetupQuantum;
-            Future<Set<String>> usedAmong(List<String> addresses) async {
-              final used = <String>{};
-              final entries = await client.getBalancesByAddresses(addresses);
-              for (final e in entries) {
-                if (e.balance > Int64.ZERO) used.add(e.address);
+            // A connection can drop for a moment while the wallet is being
+            // set up: try a few times before giving up.
+            for (var attempt = 0; quantumPool.isEmpty; attempt++) {
+              try {
+                quantumPool = await buildQuantumPoolForSetup(
+                  auth: auth,
+                  network: network,
+                  usedAmong: introData.generated
+                      ? null
+                      : (a) => quantumUsedAmong(client, api, a),
+                  onProgress: (n) {
+                    details.value = 'Quantum-safe addresses: $n checked';
+                  },
+                );
+              } catch (e) {
+                if (attempt >= 2) rethrow;
+                await Future<void>.delayed(const Duration(seconds: 3));
               }
-              // Spent-from addresses are empty: the explorer's history shows
-              // them (best effort; a testnet has no explorer).
-              for (final a in addresses) {
-                if (used.contains(a)) continue;
-                try {
-                  if (await api.getTxCountForAddress(a, retryCount: 1) > 0) used.add(a);
-                } catch (_) {}
-              }
-              return used;
             }
-
-            quantumPool = await buildQuantumPoolForSetup(
-              auth: auth,
-              network: network,
-              usedAmong: introData.generated ? null : usedAmong,
-              onProgress: (n) {
-                details.value = 'Quantum-safe addresses: $n checked';
-              },
-            );
           } catch (e, st) {
             ref
                 .read(loggerProvider)
