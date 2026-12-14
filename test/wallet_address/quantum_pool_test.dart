@@ -268,8 +268,13 @@ void main() {
         auth: auth, addresses: notifier, network: HoosatNetwork.mainnet);
     final main = await notifier.changeAddressFor(ChangeAddressMode.keepPerAddress);
     expect(main.type, AddressType.quantumChange);
+    // the main address object itself (what the Send screen passes for "Main")
+    final viaMainObject = await notifier.changeAddressFor(
+        ChangeAddressMode.keepPerAddress,
+        fromAddress: notifier.defaultReceiveAddress);
+    expect(viaMainObject.type, AddressType.quantumChange);
     // a specific (account) address keeps its own change, as before
-    final acct = notifier.receiveAddress;
+    final acct = notifier.getReceiveAddressWithIndex(5)!;
     final kept = await notifier.changeAddressFor(
         ChangeAddressMode.keepPerAddress, fromAddress: acct);
     expect(kept.encoded, acct.encoded);

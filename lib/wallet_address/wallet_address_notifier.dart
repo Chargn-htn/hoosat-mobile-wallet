@@ -175,11 +175,14 @@ class WalletAddressNotifier extends SafeChangeNotifier
     WalletAddress? fromAddress,
   }) async {
     if (mode == ChangeAddressMode.keepPerAddress) {
-      if (fromAddress != null) return fromAddress;
-      // "Main": in a wallet with a quantum-safe pool its change goes to the
-      // quantum-safe change address (Main's coins may include quantum-safe
-      // ones, whose change must never land on a standard address).
-      return quantumChangeAddress ?? defaultReceiveAddress;
+      // "Main" (the main address, or "Any" = null): in a wallet with a
+      // quantum-safe pool its change goes to the quantum-safe change address,
+      // because Main's coins may include quantum-safe ones whose change must
+      // never land on a standard address. A named account keeps its own change.
+      final isMain =
+          fromAddress == null || fromAddress.encoded == defaultReceiveAddress.encoded;
+      if (!isMain) return fromAddress;
+      return quantumChangeAddress ?? fromAddress ?? defaultReceiveAddress;
     }
     // A wallet with a quantum-safe pool hands change back to its quantum-safe
     // change address: spending a quantum-safe coin must never leave the change
