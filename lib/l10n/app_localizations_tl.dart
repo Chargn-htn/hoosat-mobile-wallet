@@ -1753,5 +1753,5 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get upgradeQuantumReadyNothing =>
-      'Your quantum-safe addresses are ready. There was nothing to move.';
+      'Handa na ang mga quantum-safe mong address. Walang kailangang ilipat.';
 }

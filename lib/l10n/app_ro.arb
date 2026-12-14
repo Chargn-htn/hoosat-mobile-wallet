@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Aceste conturi țin monedele tale pe adrese rezistente cuantic.",
   "accountsStandardIntro": "Aceste conturi folosesc adrese obișnuite. Nu sunt rezistente cuantic.",
   "accountsUpgradeStandard": "Treci la rezistent cuantic",
-  "accountsQuantumNotReady": "Acest portofel nu are încă adrese rezistente cuantic."
+  "accountsQuantumNotReady": "Acest portofel nu are încă adrese rezistente cuantic.",
+  "upgradeQuantumReadyNothing": "Adresele tale rezistente cuantic sunt gata. Nu era nimic de mutat."
 }

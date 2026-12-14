@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Ezek a fiókok az érméidet kvantumbiztos címeken tartják.",
   "accountsStandardIntro": "Ezek a fiókok hagyományos címeket használnak. Nem kvantumbiztosak.",
   "accountsUpgradeStandard": "Frissítés kvantumbiztosra",
-  "accountsQuantumNotReady": "Ebben a tárcában még nincsenek kvantumbiztos címek."
+  "accountsQuantumNotReady": "Ebben a tárcában még nincsenek kvantumbiztos címek.",
+  "upgradeQuantumReadyNothing": "A kvantumbiztos címeid készen állnak. Nem volt mit átmozgatni."
 }

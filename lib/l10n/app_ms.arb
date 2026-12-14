@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Akaun ini menyimpan syiling anda pada alamat yang selamat kuantum.",
   "accountsStandardIntro": "Akaun ini menggunakan alamat biasa. Ia tidak selamat kuantum.",
   "accountsUpgradeStandard": "Naik taraf kepada selamat kuantum",
-  "accountsQuantumNotReady": "Dompet ini belum mempunyai alamat selamat kuantum."
+  "accountsQuantumNotReady": "Dompet ini belum mempunyai alamat selamat kuantum.",
+  "upgradeQuantumReadyNothing": "Alamat selamat kuantum anda sudah sedia. Tiada apa-apa untuk dipindahkan."
 }

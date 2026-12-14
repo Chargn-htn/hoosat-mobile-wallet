@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "이 계정들은 코인을 양자 안전 주소에 보관합니다.",
   "accountsStandardIntro": "이 계정들은 일반 주소를 사용합니다. 양자 안전하지 않습니다.",
   "accountsUpgradeStandard": "양자 안전으로 업그레이드",
-  "accountsQuantumNotReady": "이 지갑에는 아직 양자 안전 주소가 없습니다."
+  "accountsQuantumNotReady": "이 지갑에는 아직 양자 안전 주소가 없습니다.",
+  "upgradeQuantumReadyNothing": "양자 안전 주소가 준비되었습니다. 옮길 항목이 없었습니다."
 }

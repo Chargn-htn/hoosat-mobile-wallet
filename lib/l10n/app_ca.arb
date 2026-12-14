@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Aquests comptes guarden les teves monedes en adreces segures davant quàntics.",
   "accountsStandardIntro": "Aquests comptes fan servir adreces normals. No són segures davant quàntics.",
   "accountsUpgradeStandard": "Actualitza a segur davant quàntics",
-  "accountsQuantumNotReady": "Aquesta cartera encara no té adreces segures davant quàntics."
+  "accountsQuantumNotReady": "Aquesta cartera encara no té adreces segures davant quàntics.",
+  "upgradeQuantumReadyNothing": "Les teves adreces resistents a quàntics són a punt. No hi havia res a moure."
 }

@@ -1712,6 +1712,5 @@ class AppLocalizationsKo extends AppLocalizations {
   String get accountsQuantumNotReady => '이 지갑에는 아직 양자 안전 주소가 없습니다.';
 
   @override
-  String get upgradeQuantumReadyNothing =>
-      'Your quantum-safe addresses are ready. There was nothing to move.';
+  String get upgradeQuantumReadyNothing => '양자 안전 주소가 준비되었습니다. 옮길 항목이 없었습니다.';
 }

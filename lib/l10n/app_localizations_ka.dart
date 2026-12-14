@@ -1758,5 +1758,5 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get upgradeQuantumReadyNothing =>
-      'Your quantum-safe addresses are ready. There was nothing to move.';
+      'თქვენი კვანტურად დაცული მისამართები მზადაა. გადასატანი არაფერი იყო.';
 }

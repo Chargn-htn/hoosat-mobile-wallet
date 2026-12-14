@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Hierdie rekeninge hou jou muntstukke op kwantumveilige adresse.",
   "accountsStandardIntro": "Hierdie rekeninge gebruik gewone adresse. Hulle is nie kwantumveilig nie.",
   "accountsUpgradeStandard": "Gradeer op na kwantumveilig",
-  "accountsQuantumNotReady": "Hierdie beursie het nog geen kwantumveilige adresse nie."
+  "accountsQuantumNotReady": "Hierdie beursie het nog geen kwantumveilige adresse nie.",
+  "upgradeQuantumReadyNothing": "Jou kwantumveilige adresse is gereed. Daar was niks om te skuif nie."
 }

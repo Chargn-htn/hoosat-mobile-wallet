@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "تحتفظ هذه الحسابات بعملاتك في عناوين آمنة ضد الكمّ.",
   "accountsStandardIntro": "تستخدم هذه الحسابات عناوين عادية. وهي غير آمنة ضد الكمّ.",
   "accountsUpgradeStandard": "الترقية إلى حماية ضد الكمّ",
-  "accountsQuantumNotReady": "لا تحتوي هذه المحفظة على عناوين آمنة ضد الكمّ بعد."
+  "accountsQuantumNotReady": "لا تحتوي هذه المحفظة على عناوين آمنة ضد الكمّ بعد.",
+  "upgradeQuantumReadyNothing": "عناوينك الآمنة ضد الكمّ جاهزة. لم يكن هناك ما يلزم نقله."
 }

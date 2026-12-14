@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Kontu hauek zure txanponak kuantikoen aurkako helbideetan gordetzen dituzte.",
   "accountsStandardIntro": "Kontu hauek ohiko helbideak erabiltzen dituzte. Ez dira kuantikoen aurkakoak.",
   "accountsUpgradeStandard": "Eguneratu kuantikoen aurkakora",
-  "accountsQuantumNotReady": "Zorro honek ez du oraindik kuantikoen aurkako helbiderik."
+  "accountsQuantumNotReady": "Zorro honek ez du oraindik kuantikoen aurkako helbiderik.",
+  "upgradeQuantumReadyNothing": "Zure helbide kuantiko-seguruak prest daude. Ez zegoen ezer mugitzeko."
 }

@@ -1741,5 +1741,5 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get upgradeQuantumReadyNothing =>
-      'Your quantum-safe addresses are ready. There was nothing to move.';
+      'Các địa chỉ an toàn lượng tử của bạn đã sẵn sàng. Không có gì để chuyển.';
 }

@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Nasa quantum-safe na address ang mga coin mo sa mga account na ito.",
   "accountsStandardIntro": "Karaniwang address ang gamit ng mga account na ito. Hindi sila quantum-safe.",
   "accountsUpgradeStandard": "Mag-upgrade sa quantum-safe",
-  "accountsQuantumNotReady": "Wala pang quantum-safe na address ang wallet na ito."
+  "accountsQuantumNotReady": "Wala pang quantum-safe na address ang wallet na ito.",
+  "upgradeQuantumReadyNothing": "Handa na ang mga quantum-safe mong address. Walang kailangang ilipat."
 }

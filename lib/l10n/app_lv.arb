@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Šie konti glabā jūsu monētas kvantu drošās adresēs.",
   "accountsStandardIntro": "Šie konti izmanto parastas adreses. Tās nav kvantu drošas.",
   "accountsUpgradeStandard": "Jaunināt uz kvantu drošu",
-  "accountsQuantumNotReady": "Šajā maciņā vēl nav kvantu drošu adrešu."
+  "accountsQuantumNotReady": "Šajā maciņā vēl nav kvantu drošu adrešu.",
+  "upgradeQuantumReadyNothing": "Jūsu kvantu drošās adreses ir gatavas. Nebija ko pārvietot."
 }

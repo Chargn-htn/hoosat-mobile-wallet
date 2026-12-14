@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Op deze accounts staan je coins op quantumveilige adressen.",
   "accountsStandardIntro": "Deze accounts gebruiken gewone adressen. Ze zijn niet quantumveilig.",
   "accountsUpgradeStandard": "Upgraden naar quantumveilig",
-  "accountsQuantumNotReady": "Deze wallet heeft nog geen quantumveilige adressen."
+  "accountsQuantumNotReady": "Deze wallet heeft nog geen quantumveilige adressen.",
+  "upgradeQuantumReadyNothing": "Je quantumveilige adressen zijn klaar. Er was niets om te verplaatsen."
 }

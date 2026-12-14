@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "החשבונות האלה שומרים את המטבעות שלכם בכתובות חסינות קוונטים.",
   "accountsStandardIntro": "החשבונות האלה משתמשים בכתובות רגילות. הם אינם חסינים קוונטים.",
   "accountsUpgradeStandard": "שדרגו לחסין קוונטים",
-  "accountsQuantumNotReady": "בארנק הזה עדיין אין כתובות חסינות קוונטים."
+  "accountsQuantumNotReady": "בארנק הזה עדיין אין כתובות חסינות קוונטים.",
+  "upgradeQuantumReadyNothing": "הכתובות החסינות לקוונטים שלכם מוכנות. לא היה מה להעביר."
 }

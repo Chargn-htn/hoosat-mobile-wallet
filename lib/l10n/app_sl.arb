@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Ti računi hranijo vaše kovance na kvantno varnih naslovih.",
   "accountsStandardIntro": "Ti računi uporabljajo navadne naslove. Niso kvantno varni.",
   "accountsUpgradeStandard": "Nadgradite na kvantno varno",
-  "accountsQuantumNotReady": "Ta denarnica še nima kvantno varnih naslovov."
+  "accountsQuantumNotReady": "Ta denarnica še nima kvantno varnih naslovov.",
+  "upgradeQuantumReadyNothing": "Vaši kvantno varni naslovi so pripravljeni. Ni bilo ničesar za prenesti."
 }

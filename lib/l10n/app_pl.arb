@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Te konta trzymają Twoje monety na adresach odpornych na komputery kwantowe.",
   "accountsStandardIntro": "Te konta używają zwykłych adresów. Nie są odporne na komputery kwantowe.",
   "accountsUpgradeStandard": "Przejdź na odporność kwantową",
-  "accountsQuantumNotReady": "Ten portfel nie ma jeszcze adresów odpornych na komputery kwantowe."
+  "accountsQuantumNotReady": "Ten portfel nie ma jeszcze adresów odpornych na komputery kwantowe.",
+  "upgradeQuantumReadyNothing": "Twoje adresy odporne na komputery kwantowe są gotowe. Nie było nic do przeniesienia."
 }

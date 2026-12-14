@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Diese Konten halten deine Coins auf quantensicheren Adressen.",
   "accountsStandardIntro": "Diese Konten nutzen normale Adressen. Sie sind nicht quantensicher.",
   "accountsUpgradeStandard": "Auf quantensicher upgraden",
-  "accountsQuantumNotReady": "Dieses Wallet hat noch keine quantensicheren Adressen."
+  "accountsQuantumNotReady": "Dieses Wallet hat noch keine quantensicheren Adressen.",
+  "upgradeQuantumReadyNothing": "Deine quantensicheren Adressen sind bereit. Es gab nichts zu verschieben."
 }

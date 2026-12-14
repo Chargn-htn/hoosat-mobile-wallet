@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Nämä tilit pitävät kolikkosi kvanttiturvallisissa osoitteissa.",
   "accountsStandardIntro": "Nämä tilit käyttävät tavallisia osoitteita. Ne eivät ole kvanttiturvallisia.",
   "accountsUpgradeStandard": "Päivitä kvanttiturvalliseksi",
-  "accountsQuantumNotReady": "Tässä lompakossa ei ole vielä kvanttiturvallisia osoitteita."
+  "accountsQuantumNotReady": "Tässä lompakossa ei ole vielä kvanttiturvallisia osoitteita.",
+  "upgradeQuantumReadyNothing": "Kvanttiturvalliset osoitteesi ovat valmiina. Siirrettävää ei ollut."
 }

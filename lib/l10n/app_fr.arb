@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Ces comptes gardent vos pièces sur des adresses résistantes au quantique.",
   "accountsStandardIntro": "Ces comptes utilisent des adresses ordinaires. Elles ne sont pas résistantes au quantique.",
   "accountsUpgradeStandard": "Passer à la résistance quantique",
-  "accountsQuantumNotReady": "Ce portefeuille n'a pas encore d'adresses résistantes au quantique."
+  "accountsQuantumNotReady": "Ce portefeuille n'a pas encore d'adresses résistantes au quantique.",
+  "upgradeQuantumReadyNothing": "Vos adresses résistantes au quantique sont prêtes. Il n'y avait rien à déplacer."
 }

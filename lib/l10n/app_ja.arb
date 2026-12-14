@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "これらのアカウントは、コインを量子耐性のアドレスで保管します。",
   "accountsStandardIntro": "これらのアカウントは通常のアドレスを使います。量子耐性はありません。",
   "accountsUpgradeStandard": "量子耐性にアップグレード",
-  "accountsQuantumNotReady": "このウォレットには、まだ量子耐性のアドレスがありません。"
+  "accountsQuantumNotReady": "このウォレットには、まだ量子耐性のアドレスがありません。",
+  "upgradeQuantumReadyNothing": "量子耐性アドレスの準備ができました。移すものはありませんでした。"
 }

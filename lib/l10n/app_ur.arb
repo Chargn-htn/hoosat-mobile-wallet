@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "یہ اکاؤنٹس آپ کے سکے کوانٹم سے محفوظ پتوں پر رکھتے ہیں۔",
   "accountsStandardIntro": "یہ اکاؤنٹس عام پتے استعمال کرتے ہیں۔ یہ کوانٹم سے محفوظ نہیں ہیں۔",
   "accountsUpgradeStandard": "کوانٹم سے محفوظ میں اپ گریڈ کریں",
-  "accountsQuantumNotReady": "اس والٹ میں ابھی کوئی کوانٹم سے محفوظ پتہ نہیں ہے۔"
+  "accountsQuantumNotReady": "اس والٹ میں ابھی کوئی کوانٹم سے محفوظ پتہ نہیں ہے۔",
+  "upgradeQuantumReadyNothing": "آپ کے کوانٹم سے محفوظ پتے تیار ہیں۔ منتقل کرنے کے لیے کچھ نہیں تھا۔"
 }

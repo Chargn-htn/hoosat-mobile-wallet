@@ -1745,5 +1745,5 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get upgradeQuantumReadyNothing =>
-      'Your quantum-safe addresses are ready. There was nothing to move.';
+      'आपके क्वांटम-सुरक्षित पते तैयार हैं। ले जाने के लिए कुछ नहीं था।';
 }

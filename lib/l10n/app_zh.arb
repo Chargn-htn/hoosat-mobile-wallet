@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "这些账户把你的币存放在抗量子地址上。",
   "accountsStandardIntro": "这些账户使用普通地址，不具备抗量子能力。",
   "accountsUpgradeStandard": "升级为抗量子",
-  "accountsQuantumNotReady": "这个钱包还没有抗量子地址。"
+  "accountsQuantumNotReady": "这个钱包还没有抗量子地址。",
+  "upgradeQuantumReadyNothing": "你的抗量子地址已就绪。没有需要转移的内容。"
 }

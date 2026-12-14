@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Disse kontoene holder myntene dine på kvantesikre adresser.",
   "accountsStandardIntro": "Disse kontoene bruker vanlige adresser. De er ikke kvantesikre.",
   "accountsUpgradeStandard": "Oppgrader til kvantesikker",
-  "accountsQuantumNotReady": "Denne lommeboken har ingen kvantesikre adresser ennå."
+  "accountsQuantumNotReady": "Denne lommeboken har ingen kvantesikre adresser ennå.",
+  "upgradeQuantumReadyNothing": "De kvantesikre adressene dine er klare. Det var ingenting å flytte."
 }

@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Estas cuentas guardan tus monedas en direcciones seguras contra cuánticos.",
   "accountsStandardIntro": "Estas cuentas usan direcciones normales. No son seguras contra cuánticos.",
   "accountsUpgradeStandard": "Actualizar a seguro contra cuánticos",
-  "accountsQuantumNotReady": "Esta billetera aún no tiene direcciones seguras contra cuánticos."
+  "accountsQuantumNotReady": "Esta billetera aún no tiene direcciones seguras contra cuánticos.",
+  "upgradeQuantumReadyNothing": "Tus direcciones resistentes a cuánticos están listas. No había nada que mover."
 }

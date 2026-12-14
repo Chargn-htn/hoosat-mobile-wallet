@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Estas contas guardam suas moedas em endereços resistentes a quântico.",
   "accountsStandardIntro": "Estas contas usam endereços comuns. Elas não são resistentes a quântico.",
   "accountsUpgradeStandard": "Atualizar para resistente a quântico",
-  "accountsQuantumNotReady": "Esta carteira ainda não tem endereços resistentes a quântico."
+  "accountsQuantumNotReady": "Esta carteira ainda não tem endereços resistentes a quântico.",
+  "upgradeQuantumReadyNothing": "Seus endereços resistentes a quântico estão prontos. Não havia nada para mover."
 }

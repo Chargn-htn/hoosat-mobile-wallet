@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Questi account tengono le tue monete su indirizzi resistenti ai quantistici.",
   "accountsStandardIntro": "Questi account usano indirizzi normali. Non sono resistenti ai quantistici.",
   "accountsUpgradeStandard": "Passa alla resistenza ai quantistici",
-  "accountsQuantumNotReady": "Questo wallet non ha ancora indirizzi resistenti ai quantistici."
+  "accountsQuantumNotReady": "Questo wallet non ha ancora indirizzi resistenti ai quantistici.",
+  "upgradeQuantumReadyNothing": "I tuoi indirizzi resistenti ai quantistici sono pronti. Non c'era nulla da spostare."
 }

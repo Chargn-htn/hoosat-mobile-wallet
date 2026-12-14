@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Bu hesaplar paralarınızı kuantum güvenli adreslerde tutar.",
   "accountsStandardIntro": "Bu hesaplar sıradan adresler kullanır. Kuantum güvenli değildirler.",
   "accountsUpgradeStandard": "Kuantum güvenliye yükseltin",
-  "accountsQuantumNotReady": "Bu cüzdanda henüz kuantum güvenli adres yok."
+  "accountsQuantumNotReady": "Bu cüzdanda henüz kuantum güvenli adres yok.",
+  "upgradeQuantumReadyNothing": "Kuantum güvenli adresleriniz hazır. Taşınacak bir şey yoktu."
 }

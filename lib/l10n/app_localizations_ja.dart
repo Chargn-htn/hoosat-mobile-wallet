@@ -1708,6 +1708,5 @@ class AppLocalizationsJa extends AppLocalizations {
   String get accountsQuantumNotReady => 'このウォレットには、まだ量子耐性のアドレスがありません。';
 
   @override
-  String get upgradeQuantumReadyNothing =>
-      'Your quantum-safe addresses are ready. There was nothing to move.';
+  String get upgradeQuantumReadyNothing => '量子耐性アドレスの準備ができました。移すものはありませんでした。';
 }

@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Akun-akun ini menyimpan koin Anda di alamat yang aman kuantum.",
   "accountsStandardIntro": "Akun-akun ini memakai alamat biasa. Alamat ini tidak aman kuantum.",
   "accountsUpgradeStandard": "Tingkatkan ke aman kuantum",
-  "accountsQuantumNotReady": "Dompet ini belum punya alamat aman kuantum."
+  "accountsQuantumNotReady": "Dompet ini belum punya alamat aman kuantum.",
+  "upgradeQuantumReadyNothing": "Alamat aman kuantum Anda sudah siap. Tidak ada yang perlu dipindahkan."
 }

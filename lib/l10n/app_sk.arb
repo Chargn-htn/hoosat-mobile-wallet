@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "Tieto účty držia vaše mince na kvantovo bezpečných adresách.",
   "accountsStandardIntro": "Tieto účty používajú bežné adresy. Nie sú kvantovo bezpečné.",
   "accountsUpgradeStandard": "Prejsť na kvantovo bezpečné",
-  "accountsQuantumNotReady": "Táto peňaženka zatiaľ nemá žiadne kvantovo bezpečné adresy."
+  "accountsQuantumNotReady": "Táto peňaženka zatiaľ nemá žiadne kvantovo bezpečné adresy.",
+  "upgradeQuantumReadyNothing": "Vaše kvantovo bezpečné adresy sú pripravené. Nebolo čo presúvať."
 }

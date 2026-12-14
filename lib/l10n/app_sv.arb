@@ -522,5 +522,6 @@
   "accountsQuantumIntro": "De här kontona håller dina mynt på kvantsäkra adresser.",
   "accountsStandardIntro": "De här kontona använder vanliga adresser. De är inte kvantsäkra.",
   "accountsUpgradeStandard": "Uppgradera till kvantsäker",
-  "accountsQuantumNotReady": "Den här plånboken har inga kvantsäkra adresser än."
+  "accountsQuantumNotReady": "Den här plånboken har inga kvantsäkra adresser än.",
+  "upgradeQuantumReadyNothing": "Dina kvantsäkra adresser är klara. Det fanns inget att flytta."
 }
