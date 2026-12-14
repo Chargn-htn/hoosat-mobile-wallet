@@ -13,6 +13,11 @@ class WalletAddressNotifier extends SafeChangeNotifier
   late final WalletAddressManager _receive;
   late final WalletAddressManager _change;
 
+  /// Quantum-safe (ML-DSA-44) pool: public data only (addresses), created while
+  /// the wallet is unlocked because ML-DSA keys cannot be derived from a kpub.
+  late final WalletAddressManager _quantumReceive;
+  late final WalletAddressManager _quantumChange;
+
   final TypedBox<WalletAddress> _walletAddressBox;
   final HdAddressGenerator addressGenerator;
   final AddressNameCallback addressNameCallback;
@@ -44,8 +49,10 @@ class WalletAddressNotifier extends SafeChangeNotifier
   int get lastUsedChangeIndex => _change.lastUsedIndex;
 
   IList<String> get allAddresses {
-    final addresses =
-        IList(_receive.allAddresses.followedBy(_change.allAddresses));
+    final addresses = IList(_receive.allAddresses
+        .followedBy(_change.allAddresses)
+        .followedBy(_quantumReceive.allAddresses)
+        .followedBy(_quantumChange.allAddresses));
     if (addresses.isEmpty) {
       return IList([defaultReceiveAddress.encoded]);
     }
@@ -55,8 +62,76 @@ class WalletAddressNotifier extends SafeChangeNotifier
   IList<String> get activeAddresses => IList(
         _receive.activeAddresses
             .followedBy(_change.activeAddresses)
+            .followedBy(_quantumReceive.activeAddresses)
+            .followedBy(_quantumChange.activeAddresses)
             .map((e) => e.encoded),
       );
+
+  // ---------------------------------------------------------------- quantum
+
+  /// True once the quantum-safe pool exists (the wallet is quantum-enabled).
+  bool get hasQuantum => _quantumReceive.allAddresses.isNotEmpty;
+
+  int get quantumReceivePoolSize => _quantumReceive.allAddresses.length;
+  int get quantumChangePoolSize => _quantumChange.allAddresses.length;
+
+  /// The quantum-safe address to receive on: the first one not yet used (a
+  /// quantum-safe address reveals its public key when spent, so a used one is
+  /// never handed out again). Null when there is no pool.
+  WalletAddress? get quantumReceiveAddress =>
+      _quantumReceive.nextUnusedAddress ?? _quantumReceive.lastUsedAddress;
+
+  /// The quantum-safe address change goes to: the first unused change address.
+  WalletAddress? get quantumChangeAddress =>
+      _quantumChange.nextUnusedAddress ?? _quantumChange.lastUsedAddress;
+
+  /// How many pool addresses are left unused on each chain (to know when to
+  /// top the pool up the next time the wallet is unlocked).
+  int get quantumReceiveUnused =>
+      _quantumReceive.allAddresses.length - (_quantumReceive.lastUsedIndex + 1);
+  int get quantumChangeUnused =>
+      _quantumChange.allAddresses.length - (_quantumChange.lastUsedIndex + 1);
+
+  /// Where an address sits in the key tree for the quantum-safe keys:
+  /// (chain, index) = m/<chain>/<index>, or null when it is not a pool address.
+  (int, int)? quantumPathOf(String address) {
+    final r = _quantumReceive.indexOfAddress(address);
+    if (r != null) return (0, r);
+    final c = _quantumChange.indexOfAddress(address);
+    if (c != null) return (1, c);
+    return null;
+  }
+
+  WalletAddress? quantumReceiveAddressAt(int index) =>
+      _quantumReceive.addressAtIndex(index);
+  WalletAddress? quantumChangeAddressAt(int index) =>
+      _quantumChange.addressAtIndex(index);
+
+  IList<WalletAddress> get quantumReceiveAddresses =>
+      _quantumReceive.activeAddresses;
+  IList<WalletAddress> get quantumChangeAddresses =>
+      _quantumChange.activeAddresses;
+
+  bool containsQuantumAddress(String address) =>
+      quantumPathOf(address) != null;
+
+  /// Adds pool addresses (public data). Existing ones keep their used flag.
+  Future<void> addQuantumPool(Iterable<WalletAddress> addresses) async {
+    for (final a in addresses) {
+      if (!a.type.isQuantum) {
+        throw ArgumentError('Not a quantum-safe address type: ${a.type}');
+      }
+      final existing = a.type == AddressType.quantumReceive
+          ? _quantumReceive.addressAtIndex(a.index)
+          : _quantumChange.addressAtIndex(a.index);
+      if (existing != null && existing.encoded == a.encoded) continue;
+      if (existing != null) {
+        throw StateError('Pool address ${a.type} #${a.index} would change');
+      }
+      await _addAddress(a);
+    }
+    notifyListeners();
+  }
 
   Future<WalletAddress> get nextChangeAddress async {
     final index = _change.nextUnusedIndex;
@@ -92,9 +167,13 @@ class WalletAddressNotifier extends SafeChangeNotifier
     required int index,
     required AddressType type,
   }) async {
+    if (type.isQuantum) {
+      throw StateError('Quantum-safe addresses come from the pool only');
+    }
     final cached = switch (type) {
       AddressType.receive => _receive.addressAtIndex(index),
       AddressType.change => _change.addressAtIndex(index),
+      _ => null,
     };
     if (cached != null) {
       return cached;
@@ -136,12 +215,25 @@ class WalletAddressNotifier extends SafeChangeNotifier
       bufferSize: bufferSize,
       addresses: addresses.values,
     );
+    // No look-ahead buffer: pool addresses cannot be made on demand.
+    _quantumReceive = WalletAddressManager(
+      type: AddressType.quantumReceive,
+      bufferSize: 0,
+      addresses: addresses.values,
+    );
+    _quantumChange = WalletAddressManager(
+      type: AddressType.quantumChange,
+      bufferSize: 0,
+      addresses: addresses.values,
+    );
 
     fillMissingAddresses();
   }
 
   bool containsAddress(String address) {
-    return containsReceiveAddress(address) || containsChangeAddress(address);
+    return containsReceiveAddress(address) ||
+        containsChangeAddress(address) ||
+        containsQuantumAddress(address);
   }
 
   bool containsReceiveAddress(String address) {
@@ -163,7 +255,10 @@ class WalletAddressNotifier extends SafeChangeNotifier
   }
 
   String? nameForAddress(String address) {
-    return _receive.nameForAddress(address) ?? _change.nameForAddress(address);
+    return _receive.nameForAddress(address) ??
+        _change.nameForAddress(address) ??
+        _quantumReceive.nameForAddress(address) ??
+        _quantumChange.nameForAddress(address);
   }
 
   Future<void> _addAddress(WalletAddress address) async {
@@ -173,6 +268,12 @@ class WalletAddressNotifier extends SafeChangeNotifier
         break;
       case AddressType.change:
         _change.updateAddress(address);
+        break;
+      case AddressType.quantumReceive:
+        _quantumReceive.updateAddress(address);
+        break;
+      case AddressType.quantumChange:
+        _quantumChange.updateAddress(address);
         break;
     }
 
@@ -231,6 +332,12 @@ class WalletAddressNotifier extends SafeChangeNotifier
       case AddressType.change:
         _change.updateAddress(address);
         break;
+      case AddressType.quantumReceive:
+        _quantumReceive.updateAddress(address);
+        break;
+      case AddressType.quantumChange:
+        _quantumChange.updateAddress(address);
+        break;
     }
 
     await _walletAddressBox.set(address.key, address);
@@ -266,7 +373,10 @@ class WalletAddressNotifier extends SafeChangeNotifier
   }
 
   WalletAddress? getAddress(String address) =>
-      _receive.getAddress(address) ?? _change.getAddress(address);
+      _receive.getAddress(address) ??
+      _change.getAddress(address) ??
+      _quantumReceive.getAddress(address) ??
+      _quantumChange.getAddress(address);
 
   Future<void> markUsed(Iterable<String> addresses) async {
     if (addresses.isEmpty) {

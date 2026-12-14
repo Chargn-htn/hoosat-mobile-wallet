@@ -73,6 +73,14 @@ class WalletAddressesSheet extends HookConsumerWidget {
             addressNotifier.changeAddresses,
             l10n.change,
           ),
+        AddressType.quantumReceive => (
+            addressNotifier.quantumReceiveAddresses,
+            l10n.receive,
+          ),
+        AddressType.quantumChange => (
+            addressNotifier.quantumChangeAddresses,
+            l10n.change,
+          ),
         null => (
             addressNotifier.receiveAddresses.followedBy(
               addressNotifier.changeAddresses,

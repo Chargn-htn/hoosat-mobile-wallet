@@ -39,11 +39,14 @@ class WalletSigner implements SignerBase, QuantumSignerBase {
     return _walletAuth.signMany(data, typeIndex: typeIndex, index: index);
   }
 
-  /// Quantum-safe signing arrives with the wallet model step (the app does not
-  /// hold quantum keys yet); until then this refuses clearly.
+  /// Quantum-safe (ML-DSA-44): finds the pool address's place in the key tree
+  /// (m/<chain>/<index>) and signs with that key.
   @override
   Future<({List<Uint8List> signatures, Uint8List publicKey})> signManyQuantum(
-      List<Uint8List> messages, Address address) {
-    throw UnsupportedError('This wallet cannot sign quantum-safe coins yet');
+      List<Uint8List> messages, Address address) async {
+    final path = _wallet.quantumPathOf(address.encoded);
+    if (path == null) throw Exception('Address not found');
+    return _walletAuth.signManyQuantum(messages,
+        chain: path.$1, index: path.$2);
   }
 }

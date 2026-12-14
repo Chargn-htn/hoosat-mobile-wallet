@@ -27,4 +27,6 @@ Map<String, dynamic> _$$WalletAddressImplToJson(_$WalletAddressImpl instance) =>
 const _$AddressTypeEnumMap = {
   AddressType.receive: 0,
   AddressType.change: 1,
+  AddressType.quantumReceive: 2,
+  AddressType.quantumChange: 3,
 };

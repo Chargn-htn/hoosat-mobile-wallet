@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../hoosat/hoosat.dart';
+import '../hoosat/quantum/quantum_keys.dart';
 import '../util/encryption_util.dart';
 import '../wallet/wallet_vault.dart';
 import 'wallet_auth_types.dart';
@@ -18,6 +19,17 @@ List<Uint8List> _computeSignManySchnorr(List<Uint8List> params) {
     for (final hash in params.skip(1))
       signSchnorr(hash: hash, privateKey: privateKey),
   ];
+}
+
+/// params: (bip39SeedHex, chain, index, messages) -> one ML-DSA-44 signature
+/// per message plus the public key, in a single background isolate.
+({List<Uint8List> signatures, Uint8List publicKey}) _computeSignManyQuantum(
+    (String, int, int, List<Uint8List>) a) {
+  final kp = deriveQuantumKeyPair(hexToBytes(a.$1), a.$2, a.$3);
+  return (
+    signatures: [for (final m in a.$4) signMlDsa44(kp.secretKey, m)],
+    publicKey: kp.publicKey,
+  );
 }
 
 class WalletAuthNotifier extends StateNotifier<WalletAuth> {
@@ -105,6 +117,64 @@ class WalletAuthNotifier extends StateNotifier<WalletAuth> {
     final wallet = HdWallet.forSeedHex(seed, type: state.wallet.kind.type);
     final keyPair = wallet.deriveKeyPair(typeIndex: typeIndex, index: index);
     return keyPair.publicKey;
+  }
+
+  /// Can this wallet hold quantum-safe (ML-DSA-44) coins? Only a seed-based
+  /// wallet whose seed is the plain (empty-passphrase) BIP39 seed can: the chain
+  /// and the other wallets (Node Manager, htnwallet) derive quantum-safe keys
+  /// from that seed only, so a passphrase wallet would get different keys than
+  /// they would and could not be restored there. View-only and legacy (KDX)
+  /// wallets have no such seed.
+  bool get canUseQuantum {
+    final w = state.wallet;
+    return !w.isViewOnly && !w.isLegacy && !w.usesBip39Passphrase;
+  }
+
+  /// Why [canUseQuantum] is false, in words for the screen (null when it is true).
+  String? get quantumBlockedReason {
+    final w = state.wallet;
+    if (w.usesBip39Passphrase) {
+      return 'passphrase';
+    }
+    if (w.isLegacy) return 'legacy';
+    if (w.isViewOnly) return 'viewOnly';
+    return null;
+  }
+
+  /// Public-key hashes of the quantum-safe keys m/<chain>/<start ..< start+count>.
+  /// Needs the wallet unlocked (the keys come from the seed, not the kpub); only
+  /// the hashes (public data) leave the background workers.
+  Future<List<Uint8List>> quantumPublicKeyHashes({
+    required int chain,
+    required int startIndex,
+    required int count,
+  }) async {
+    if (!canUseQuantum) {
+      throw StateError('This wallet cannot hold quantum-safe coins');
+    }
+    final seed = await _getSeed();
+    return deriveQuantumPublicKeyHashes(
+      bip39SeedHex: seed,
+      chain: chain,
+      startIndex: startIndex,
+      count: count,
+    );
+  }
+
+  /// Signs each 32-byte quantum message with the key m/<chain>/<index>.
+  Future<({List<Uint8List> signatures, Uint8List publicKey})> signManyQuantum(
+    List<Uint8List> messages, {
+    required int chain,
+    required int index,
+  }) async {
+    if (!canUseQuantum) {
+      throw StateError('This wallet cannot hold quantum-safe coins');
+    }
+    if (messages.isEmpty) {
+      throw ArgumentError('Nothing to sign');
+    }
+    final seed = await _getSeed();
+    return compute(_computeSignManyQuantum, (seed, chain, index, messages));
   }
 
   Future<bool> hasMnemonic() => walletVault.hasMnemonic();

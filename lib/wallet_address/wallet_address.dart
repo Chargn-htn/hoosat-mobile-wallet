@@ -11,7 +11,19 @@ enum AddressType {
   @JsonValue(0)
   receive,
   @JsonValue(1)
-  change;
+  change,
+
+  /// Quantum-safe (ML-DSA-44) addresses. They come from a pre-computed pool
+  /// (there is no public derivation), never from the classic address generator.
+  @JsonValue(2)
+  quantumReceive,
+  @JsonValue(3)
+  quantumChange;
+
+  bool get isQuantum => this == quantumReceive || this == quantumChange;
+
+  /// The chain number in the key tree (m/<chain>/<index>): 0 receive, 1 change.
+  int get chain => (this == receive || this == quantumReceive) ? 0 : 1;
 }
 
 @freezed
