@@ -5,7 +5,7 @@ import '../hoosat/hoosat.dart';
 import '../wallet_address/wallet_address_notifier.dart';
 import '../wallet_auth/wallet_auth_notifier.dart';
 
-class WalletSigner implements SignerBase {
+class WalletSigner implements SignerBase, QuantumSignerBase {
   final WalletAddressNotifier _wallet;
   final WalletAuthNotifier _walletAuth;
 
@@ -37,5 +37,13 @@ class WalletSigner implements SignerBase {
       List<Uint8List> data, Address address) async {
     final (typeIndex, index) = _pathOf(address);
     return _walletAuth.signMany(data, typeIndex: typeIndex, index: index);
+  }
+
+  /// Quantum-safe signing arrives with the wallet model step (the app does not
+  /// hold quantum keys yet); until then this refuses clearly.
+  @override
+  Future<({List<Uint8List> signatures, Uint8List publicKey})> signManyQuantum(
+      List<Uint8List> messages, Address address) {
+    throw UnsupportedError('This wallet cannot sign quantum-safe coins yet');
   }
 }

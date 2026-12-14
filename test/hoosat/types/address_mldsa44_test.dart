@@ -9,8 +9,6 @@ import 'package:hoosat_mobile/hoosat/hoosat.dart';
 import 'package:hoosat_mobile/hoosat/transaction/mass_calculator.dart';
 import 'package:hoosat_mobile/hoosat/transaction/txscript.dart';
 
-Uint8List _hex(String s) => Uint8List.fromList(
-    [for (var i = 0; i < s.length; i += 2) int.parse(s.substring(i, i + 2), radix: 16)]);
 
 String _hexOf(Uint8List b) =>
     b.map((x) => x.toRadixString(16).padLeft(2, '0')).join();

@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:fixnum/fixnum.dart';
 
 import '../hoosat.dart';
+import '../quantum/quantum_signing.dart';
 import 'mass_calculator.dart';
 import 'txscript.dart';
 
@@ -104,6 +105,8 @@ class TransactionBuilder {
           )
         : _selectUtxos(spendAmount: amountRaw);
 
+    _checkQuantumRules(_selectedUtxos, changeAddress);
+
     final changeAmount = _getChangeAmountRaw(
       selectedUtxos: _selectedUtxos,
       spendAmount: amountRaw,
@@ -177,7 +180,11 @@ class TransactionBuilder {
       return TxInput(
         address: Address.decodeAddress(utxo.address),
         previousOutpoint: utxo.outpoint,
-        signatureScript: Uint8List(64 + 2),
+        signatureScript: Uint8List(
+          isQuantumAddress(Address.decodeAddress(utxo.address))
+              ? kQuantumSignatureScriptSize
+              : 64 + 2,
+        ),
         sequence: Int64.ZERO,
         sigOpCount: 1,
         utxoEntry: utxo.utxoEntry.copyWith(
@@ -206,6 +213,25 @@ class TransactionBuilder {
       gas: Int64.ZERO,
       payload: null,
     );
+  }
+
+  /// Two rules for quantum-safe coins:
+  ///  * one standard transaction holds at most [kMaxQuantumInputsPerTransaction]
+  ///    of them (each input carries a 3.7 KB script);
+  ///  * spending ANY quantum-safe coin must hand the change back to a
+  ///    quantum-safe address, never to a classic one (that would quietly move
+  ///    protected money back to an exposed address: the HTND 2.19.1 trap).
+  void _checkQuantumRules(List<Utxo> selected, Address changeAddress) {
+    final quantumInputs = selected
+        .where((u) => isQuantumAddress(Address.decodeAddress(u.address)))
+        .length;
+    if (quantumInputs == 0) return;
+    if (selected.length > kMaxQuantumInputsPerTransaction) {
+      throw TooManyQuantumInputsException(selected.length);
+    }
+    if (!isQuantumAddress(changeAddress)) {
+      throw const ChangeNotQuantumSafeException();
+    }
   }
 
   List<Utxo> _userSelectedUtxos({
@@ -313,4 +339,19 @@ int planChangePieces({
   var pieces = wanted < room ? wanted : room;
   if (pieces > maxPieces) pieces = maxPieces;
   return pieces < 1 ? 1 : pieces;
+}
+
+class TooManyQuantumInputsException implements Exception {
+  final int inputs;
+  const TooManyQuantumInputsException(this.inputs);
+  @override
+  String toString() => 'Too many quantum-safe coins in one payment '
+      '($inputs; the limit is $kMaxQuantumInputsPerTransaction). Merge coins first.';
+}
+
+class ChangeNotQuantumSafeException implements Exception {
+  const ChangeNotQuantumSafeException();
+  @override
+  String toString() => 'Change from a quantum-safe coin must go to a '
+      'quantum-safe address.';
 }

@@ -1,0 +1,95 @@
+// Cross-check: runs a transaction signed by the Dart wallet through the REAL
+// HTND script engine (ScriptEnableMLDSA44), input by input.
+// Lives in an HTND clone as cmd/qwverify/main.go. Testnet/throwaway data only.
+package main
+
+import (
+	"encoding/hex"
+	"encoding/json"
+	"fmt"
+	"os"
+
+	"github.com/HoosatNetwork/HTND/v2/domain/consensus/model/externalapi"
+	"github.com/HoosatNetwork/HTND/v2/domain/consensus/utils/consensushashing"
+	"github.com/HoosatNetwork/HTND/v2/domain/consensus/utils/txscript"
+	"github.com/HoosatNetwork/HTND/v2/domain/consensus/utils/utxo"
+)
+
+type jin struct {
+	TxID      string `json:"txId"`
+	Index     uint32 `json:"index"`
+	Amount    uint64 `json:"amount"`
+	SPK       string `json:"spk"`
+	SPKVer    uint16 `json:"spkVersion"`
+	Sequence  uint64 `json:"sequence"`
+	SigOps    byte   `json:"sigOpCount"`
+	SigScript string `json:"sigScript"`
+}
+type jout struct {
+	Value uint64 `json:"value"`
+	SPK   string `json:"spk"`
+	Ver   uint16 `json:"spkVersion"`
+}
+type jtx struct {
+	Version  uint16 `json:"version"`
+	Inputs   []jin  `json:"inputs"`
+	Outputs  []jout `json:"outputs"`
+	LockTime uint64 `json:"lockTime"`
+	Subnet   string `json:"subnetworkId"`
+	Gas      uint64 `json:"gas"`
+}
+
+func must[T any](v T, err error) T {
+	if err != nil {
+		panic(err)
+	}
+	return v
+}
+
+func main() {
+	raw := must(os.ReadFile(os.Args[1]))
+	var j jtx
+	if err := json.Unmarshal(raw, &j); err != nil {
+		panic(err)
+	}
+	var sub externalapi.DomainSubnetworkID
+	copy(sub[:], must(hex.DecodeString(j.Subnet)))
+	tx := &externalapi.DomainTransaction{Version: j.Version, LockTime: j.LockTime, SubnetworkID: sub, Gas: j.Gas}
+	spks := []*externalapi.ScriptPublicKey{}
+	for _, in := range j.Inputs {
+		id := must(externalapi.NewDomainTransactionIDFromString(in.TxID))
+		spk := &externalapi.ScriptPublicKey{Script: must(hex.DecodeString(in.SPK)), Version: in.SPKVer}
+		spks = append(spks, spk)
+		tx.Inputs = append(tx.Inputs, &externalapi.DomainTransactionInput{
+			PreviousOutpoint: externalapi.DomainOutpoint{TransactionID: *id, Index: in.Index},
+			SignatureScript:  must(hex.DecodeString(in.SigScript)),
+			Sequence:         in.Sequence,
+			SigOpCount:       in.SigOps,
+			UTXOEntry:        utxo.NewUTXOEntry(in.Amount, spk, false, 1000),
+		})
+	}
+	for _, o := range j.Outputs {
+		tx.Outputs = append(tx.Outputs, &externalapi.DomainTransactionOutput{
+			Value:           o.Value,
+			ScriptPublicKey: &externalapi.ScriptPublicKey{Script: must(hex.DecodeString(o.SPK)), Version: o.Ver},
+		})
+	}
+	reused := &consensushashing.SighashReusedValues{}
+	bad := 0
+	for i := range tx.Inputs {
+		vm, err := txscript.NewEngine(spks[i], tx, i, txscript.ScriptEnableMLDSA44, nil, nil, nil, reused)
+		if err == nil {
+			err = vm.Execute()
+		}
+		if err != nil {
+			bad++
+			fmt.Printf("input %d: REJECTED by the HTND script engine: %v\n", i, err)
+		} else {
+			fmt.Printf("input %d: accepted by the HTND script engine\n", i)
+		}
+	}
+	if bad > 0 {
+		os.Exit(1)
+	}
+	fmt.Printf("ALL %d INPUTS ACCEPTED\n", len(tx.Inputs))
+}

@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:flutter/foundation.dart' show visibleForTesting;
 
 import '../hoosat_client.dart';
+import '../quantum/quantum_signing.dart';
 import '../transaction.dart';
 import '../transaction/mass_calculator.dart';
 import '../types.dart';
@@ -172,9 +173,34 @@ class WalletService {
 
     final scripts = <int, List<int>>{};
     for (final indexes in byAddress.values) {
+      final address = tx.inputs[indexes.first].address;
+      if (isQuantumAddress(address)) {
+        // Quantum-safe (ML-DSA-44): sign the sighash re-hashed under its own
+        // domain; the script carries the signature AND the public key.
+        final Object quantumSigner = signer;
+        if (quantumSigner is! QuantumSignerBase) {
+          throw UnsupportedError('This wallet cannot sign quantum-safe coins');
+        }
+        final result = await quantumSigner.signManyQuantum(
+          [for (final i in indexes) quantumSigningMessage(hashes[i])],
+          address,
+        );
+        if (result.signatures.length != indexes.length) {
+          throw StateError('The signer returned ${result.signatures.length} '
+              'signatures for ${indexes.length} inputs');
+        }
+        for (var n = 0; n < indexes.length; ++n) {
+          scripts[indexes[n]] = quantumSignatureScript(
+            signature: result.signatures[n],
+            sigHashType: hashType.raw,
+            publicKey: result.publicKey,
+          );
+        }
+        continue;
+      }
       final signatures = await signer.signMany(
         [for (final i in indexes) hashes[i]],
-        tx.inputs[indexes.first].address,
+        address,
       );
       if (signatures.length != indexes.length) {
         throw StateError('The signer returned ${signatures.length} '

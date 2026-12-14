@@ -145,7 +145,11 @@ class MassCalculator {
     int size = 0;
     size += outpointEstimatedSerializedSize(); // previous outpoint
     size += 8; // signature script length
-    size += kSignatureSize; // input.signatureScript.length; // signature script
+    // A classic input signs with 66 bytes; a quantum-safe (ML-DSA-44) one carries
+    // a 3,739-byte script, which the builder puts in as its placeholder.
+    size += input.signatureScript.length > kSignatureSize
+        ? input.signatureScript.length
+        : kSignatureSize; // signature script
     size += 8; // sequence (uint64)
     return size;
   }
