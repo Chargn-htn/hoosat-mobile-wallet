@@ -1750,4 +1750,8 @@ class AppLocalizationsMs extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Dompet ini belum mempunyai alamat selamat kuantum.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

@@ -735,5 +735,6 @@
   "accountsQuantumIntro": "These accounts keep your coins on quantum-safe addresses.",
   "accountsStandardIntro": "These accounts use ordinary addresses. They are not quantum-safe.",
   "accountsUpgradeStandard": "Upgrade to quantum-safe",
-  "accountsQuantumNotReady": "This wallet has no quantum-safe addresses yet."
+  "accountsQuantumNotReady": "This wallet has no quantum-safe addresses yet.",
+  "upgradeQuantumReadyNothing": "Your quantum-safe addresses are ready. There was nothing to move."
 }

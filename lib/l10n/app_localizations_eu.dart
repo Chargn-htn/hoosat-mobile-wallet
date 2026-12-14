@@ -1754,4 +1754,8 @@ class AppLocalizationsEu extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Zorro honek ez du oraindik kuantikoen aurkako helbiderik.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

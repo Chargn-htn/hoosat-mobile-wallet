@@ -1750,4 +1750,8 @@ class AppLocalizationsCs extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Tato peněženka zatím nemá žádné kvantově bezpečné adresy.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

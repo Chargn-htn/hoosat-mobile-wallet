@@ -1750,4 +1750,8 @@ class AppLocalizationsTl extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Wala pang quantum-safe na address ang wallet na ito.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

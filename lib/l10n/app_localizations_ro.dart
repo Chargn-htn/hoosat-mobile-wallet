@@ -1768,4 +1768,8 @@ class AppLocalizationsRo extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Acest portofel nu are încă adrese rezistente cuantic.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

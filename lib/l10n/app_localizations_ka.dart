@@ -1755,4 +1755,8 @@ class AppLocalizationsKa extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'ამ საფულეს ჯერ არ აქვს კვანტურად დაცული მისამართები.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

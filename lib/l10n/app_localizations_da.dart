@@ -1753,4 +1753,8 @@ class AppLocalizationsDa extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Denne tegnebog har endnu ingen kvantesikre adresser.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

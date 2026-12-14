@@ -1710,4 +1710,8 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get accountsQuantumNotReady => '이 지갑에는 아직 양자 안전 주소가 없습니다.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

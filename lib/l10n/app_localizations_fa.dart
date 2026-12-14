@@ -1746,4 +1746,8 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'این کیف‌پول هنوز آدرس ایمن در برابر کوانتوم ندارد.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

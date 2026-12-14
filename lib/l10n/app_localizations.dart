@@ -3313,6 +3313,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This wallet has no quantum-safe addresses yet.'**
   String get accountsQuantumNotReady;
+
+  /// No description provided for @upgradeQuantumReadyNothing.
+  ///
+  /// In en, this message translates to:
+  /// **'Your quantum-safe addresses are ready. There was nothing to move.'**
+  String get upgradeQuantumReadyNothing;
 }
 
 class _AppLocalizationsDelegate

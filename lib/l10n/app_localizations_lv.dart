@@ -1742,4 +1742,8 @@ class AppLocalizationsLv extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Šajā maciņā vēl nav kvantu drošu adrešu.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

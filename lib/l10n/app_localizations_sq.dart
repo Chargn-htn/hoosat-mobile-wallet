@@ -1752,4 +1752,8 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Ky portofol nuk ka ende adresa të sigurta kuantike.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

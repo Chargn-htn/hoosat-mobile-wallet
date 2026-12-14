@@ -1755,4 +1755,8 @@ class AppLocalizationsUk extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'У цьому гаманці ще немає квантово-безпечних адрес.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

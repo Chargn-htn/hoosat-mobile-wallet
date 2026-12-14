@@ -1747,4 +1747,8 @@ class AppLocalizationsFi extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Tässä lompakossa ei ole vielä kvanttiturvallisia osoitteita.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

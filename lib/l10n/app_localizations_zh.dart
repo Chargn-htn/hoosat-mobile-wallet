@@ -1676,4 +1676,8 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get accountsQuantumNotReady => '这个钱包还没有抗量子地址。';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

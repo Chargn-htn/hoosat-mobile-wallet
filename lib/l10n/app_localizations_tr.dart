@@ -1758,4 +1758,8 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Bu cüzdanda henüz kuantum güvenli adres yok.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

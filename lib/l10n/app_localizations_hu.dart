@@ -1746,4 +1746,8 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Ebben a tárcában még nincsenek kvantumbiztos címek.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

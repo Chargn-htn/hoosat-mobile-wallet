@@ -1736,4 +1736,8 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'لا تحتوي هذه المحفظة على عناوين آمنة ضد الكمّ بعد.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

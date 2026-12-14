@@ -1753,4 +1753,8 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Dompet ini belum punya alamat aman kuantum.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

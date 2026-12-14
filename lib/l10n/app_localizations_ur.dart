@@ -1743,4 +1743,8 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'اس والٹ میں ابھی کوئی کوانٹم سے محفوظ پتہ نہیں ہے۔';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

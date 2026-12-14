@@ -1752,4 +1752,8 @@ class AppLocalizationsCa extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Aquesta cartera encara no té adreces segures davant quàntics.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

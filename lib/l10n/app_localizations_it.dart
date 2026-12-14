@@ -1766,4 +1766,8 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Questo wallet non ha ancora indirizzi resistenti ai quantistici.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

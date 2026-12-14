@@ -128,6 +128,22 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
         target = chooseUpgradeTarget(ref.read(liveUtxosProvider), selection);
         _target = target;
       }
+      // Nothing to move (an empty wallet, or only quantum-safe coins): the
+      // addresses are ready, which is all that was needed.
+      if (target.isEmpty) {
+        if (mounted) {
+          setState(() => _progress = UpgradeProgress(
+                phase: UpgradePhase.done,
+                round: 0,
+                coinsAtStart: 0,
+                coinsLeft: 0,
+                sent: 0,
+                total: 0,
+                message: l10n.upgradeQuantumReadyNothing,
+              ));
+        }
+        return;
+      }
 
       // 3. work out where each chosen coin goes: Main's coins to Main
       //    (quantum-safe), a standard account's coins to the quantum-safe

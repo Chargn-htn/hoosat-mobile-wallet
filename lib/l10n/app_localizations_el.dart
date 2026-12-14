@@ -1788,4 +1788,8 @@ class AppLocalizationsEl extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Αυτό το πορτοφόλι δεν έχει ακόμα διευθύνσεις ασφαλείς έναντι κβαντικών.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

@@ -1738,4 +1738,8 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Ví này chưa có địa chỉ an toàn lượng tử.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

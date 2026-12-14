@@ -1765,4 +1765,8 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'Esta carteira ainda não tem endereços resistentes a quântico.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }

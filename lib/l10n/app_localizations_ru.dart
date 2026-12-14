@@ -1758,4 +1758,8 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get accountsQuantumNotReady =>
       'В этом кошельке пока нет квантово-безопасных адресов.';
+
+  @override
+  String get upgradeQuantumReadyNothing =>
+      'Your quantum-safe addresses are ready. There was nothing to move.';
 }
