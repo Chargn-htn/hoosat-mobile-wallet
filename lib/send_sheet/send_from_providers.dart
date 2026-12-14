@@ -10,9 +10,19 @@ import '../hoosat/transaction/input_limits.dart';
 /// not set aside in a named account. Money in an account is only spent when the
 /// user picks that account (or picks "Any", which is null and means every
 /// address, accounts included). Set by the picker on the Send screen (13d).
-final sendFromAddressProvider = StateProvider.autoDispose<WalletAddress?>(
-  (ref) => ref.read(addressNotifierProvider).defaultReceiveAddress,
-);
+///
+/// A wallet with quantum-safe addresses starts on Main (quantum-safe), unless
+/// only its standard Main holds money.
+final sendFromAddressProvider = StateProvider.autoDispose<WalletAddress?>((ref) {
+  final notifier = ref.read(addressNotifierProvider);
+  final quantumMain = notifier.quantumReceiveAddressAt(0);
+  if (quantumMain != null) {
+    final standard = ref.read(mainBalanceProvider).raw;
+    final quantum = ref.read(mainQuantumBalanceProvider).raw;
+    if (quantum > BigInt.zero || standard == BigInt.zero) return quantumMain;
+  }
+  return notifier.defaultReceiveAddress;
+});
 
 /// spendableUtxosProvider filtered down to [address]'s own utxos, or the
 /// full wallet-wide pool when [address] is null.
