@@ -187,7 +187,7 @@ class QuantumUpgradeRunner {
     // quantum-safe addresses, and nowhere else.
     if (destinations.values.any((d) => !env.isOwnQuantumAddress(d))) {
       out.add(_p(UpgradePhase.failed,
-          'The wallet has no quantum-safe address to move the coins to yet.'));
+          'The quantum-safe addresses are not ready yet. Your coins are safe. Please try again in a moment.'));
       return;
     }
     _coinsAtStart = _remaining().length;
@@ -219,7 +219,7 @@ class QuantumUpgradeRunner {
       _coinsLeft = remaining.length;
       if (remaining.isEmpty) {
         out.add(_p(UpgradePhase.done,
-            'Done. Your coins are now on your quantum-safe address.'));
+            'Done. Your coins now have the extra layer of security.'));
         return;
       }
 

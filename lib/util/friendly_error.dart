@@ -55,12 +55,13 @@ String friendlyError(Object error) {
 
 String _plain(Object e) {
   if (_has(e, ['too many quantum-safe coins'])) {
-    return 'This payment needs more quantum-safe coins than one transaction '
-        'can hold (20). Merge your coins first, or send a smaller amount.';
+    return 'This payment is made of more coins than fit in one transaction. '
+        'Merge your coins first (the Merge coins button on Home), or send a '
+        'smaller amount.';
   }
   if (_has(e, ['change from a quantum-safe coin'])) {
-    return 'Nothing was sent. The change from a quantum-safe coin must go to a '
-        'quantum-safe address, and this wallet has none to use.';
+    return 'Nothing was sent. The change from this payment had no '
+        'quantum-safe address to go to. Please try again in a moment.';
   }
   if (isWalletLockedError(e)) {
     return 'The wallet locked itself while it was working (for example the '

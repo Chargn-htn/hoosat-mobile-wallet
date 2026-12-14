@@ -1606,7 +1606,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Denne adresse er kvantesikker. Nogle tegnebøger og børser kan ikke betale til den endnu. Hvis en betaling ikke går igennem, så brug en standardadresse i stedet.';
+      'Denne adresse har det ekstra lag sikkerhed. Nogle få tegnebøger og børser kan endnu ikke sende til den. Hvis en betaling ikke går igennem, så brug en standardadresse i stedet.';
 
   @override
   String get receiveUseStandard => 'Brug en standardadresse i stedet';
@@ -1616,14 +1616,14 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'En standardadresse er ikke kvantesikker. Mønter sendt hertil forbliver udsatte, indtil du flytter dem til din kvantesikre adresse.';
+      'En standardadresse virker overalt, men har ikke det ekstra lag sikkerhed. Mønter, du modtager her, bliver på en standardadresse, indtil du opgraderer dem.';
 
   @override
-  String get upgradeQuantumTitle => 'Gør din tegnebog kvantesikker';
+  String get upgradeQuantumTitle => 'Tilføj ekstra sikkerhed til din tegnebog';
 
   @override
   String get upgradeQuantumCardText =>
-      'Flyt dine mønter til en kvantesikker adresse. Et tryk, så klarer appen resten.';
+      'Giv dine mønter et ekstra lag sikkerhed. Et enkelt tryk, så klarer appen resten.';
 
   @override
   String get upgradeQuantumButton => 'Opgrader';
@@ -1636,7 +1636,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'En dag kan kvantecomputere knække de nøgler, der beskytter standardadresser. Kvantesikre adresser bruger en ny slags nøgle, som de ikke kan knække. Opgraderingen flytter dine mønter fra dine standardadresser til din egen kvantesikre adresse.';
+      'Kvantesikre adresser tilføjer et ekstra lag sikkerhed til dine mønter. Opgraderingen flytter dine mønter fra dine standardadresser til din egen kvantesikre adresse. Det er valgfrit, og du har hele tiden kontrol over dine mønter.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1659,11 +1659,12 @@ class AppLocalizationsDa extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Alle dine mønter er kvantesikre.';
+  String get upgradeQuantumAllSafe =>
+      'Alle dine mønter har det ekstra lag sikkerhed.';
 
   @override
   String get upgradeQuantumDone =>
-      'Færdig. Dine mønter ligger nu på din kvantesikre adresse.';
+      'Færdig. Dine mønter har nu det ekstra lag sikkerhed.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Flere valgmuligheder';
@@ -1674,19 +1675,19 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Denne tegnebog bruger et ekstra hemmeligt ord (en adgangssætning). Andre Hoosat-tegnebøger kan ikke åbne kvantesikre mønter fra sådan en tegnebog, så opgraderingen er ikke tilgængelig. Dine mønter er sikre, og tegnebogen virker som før. Opret en ny tegnebog og send dine mønter dertil for at blive kvantesikker.';
+      'Denne tegnebog bruger et ekstra hemmeligt ord (en adgangsfrase), så den kvantesikre opgradering er ikke tilgængelig for den: andre Hoosat-tegnebøger ville ikke kunne åbne de mønter. Dine mønter er i sikkerhed, og tegnebogen virker som før. For at tilføje den ekstra sikkerhed skal du oprette en ny tegnebog og sende dine mønter dertil.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Dette er en tegnebog til visning. Den kan ikke indeholde kvantesikre mønter.';
+      'Det er en tegnebog til kun visning, så den kan ikke opgraderes.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Denne ældre type tegnebog kan ikke indeholde kvantesikre mønter. Opret en ny tegnebog og send dine mønter dertil.';
+      'Denne ældre type tegnebog kan ikke opgraderes. For at tilføje den ekstra sikkerhed skal du oprette en ny tegnebog og sende dine mønter dertil.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'De kvantesikre adresser kunne ikke oprettes. Dine mønter er sikre. Prøv igen.';
+      'Adresserne til den ekstra sikkerhed kunne ikke oprettes. Dine mønter er i sikkerhed. Prøv igen.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1702,7 +1703,7 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'En standardtegnebog er ikke kvantesikker. Du kan opgradere den senere.';
+      'En standardtegnebog har ikke det ekstra lag sikkerhed. Du kan opgradere den når som helst.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1741,18 +1742,18 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Disse konti opbevarer dine mønter på kvantesikre adresser.';
+      'Disse konti har det ekstra lag sikkerhed (kvantesikre adresser).';
 
   @override
   String get accountsStandardIntro =>
-      'Disse konti bruger almindelige adresser. De er ikke kvantesikre.';
+      'Disse konti bruger standardadresser. Du kan opgradere dem for at få et ekstra lag sikkerhed.';
 
   @override
   String get accountsUpgradeStandard => 'Opgrader til kvantesikker';
 
   @override
   String get accountsQuantumNotReady =>
-      'Denne tegnebog har endnu ingen kvantesikre adresser.';
+      'Denne tegnebog har endnu ikke sine kvantesikre adresser.';
 
   @override
   String get upgradeQuantumReadyNothing =>

@@ -1600,7 +1600,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Hierdie adres is kwantumveilig. Sommige beursies en uitruilers kan dit nog nie betaal nie. As \'n betaling nie deurgaan nie, gebruik eerder \'n standaardadres.';
+      'Hierdie adres het die ekstra laag veiligheid. \'n Paar beursies en uitruilings kan nog nie daarheen stuur nie. As \'n betaling nie deurgaan nie, gebruik eerder \'n standaardadres.';
 
   @override
   String get receiveUseStandard => 'Gebruik eerder \'n standaardadres';
@@ -1610,14 +1610,14 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      '\'n Standaardadres is nie kwantumveilig nie. Munte wat hierheen gestuur word, bly blootgestel totdat jy hulle na jou kwantumveilige adres skuif.';
+      '\'n Standaardadres werk oral, maar het nie die ekstra laag veiligheid nie. Muntstukke wat jy hier ontvang, bly op \'n standaardadres totdat jy dit opgradeer.';
 
   @override
-  String get upgradeQuantumTitle => 'Maak jou beursie kwantumveilig';
+  String get upgradeQuantumTitle => 'Voeg ekstra veiligheid by jou beursie';
 
   @override
   String get upgradeQuantumCardText =>
-      'Skuif jou munte na \'n kwantumveilige adres. Een tik, en die app doen die res.';
+      'Gee jou muntstukke \'n ekstra laag veiligheid. Een tik, en die toep doen die res.';
 
   @override
   String get upgradeQuantumButton => 'Gradeer op';
@@ -1630,7 +1630,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Eendag kan kwantumrekenaars die sleutels breek wat standaardadresse beskerm. Kwantumveilige adresse gebruik \'n nuwe soort sleutel wat hulle nie kan breek nie. Opgradering skuif jou munte van jou standaardadresse na jou eie kwantumveilige adres.';
+      'Kwantumveilige adresse voeg \'n ekstra laag veiligheid by jou muntstukke. Met die opgradering skuif jou muntstukke van jou standaardadresse na jou eie kwantumveilige adres. Dit is opsioneel, en jy bly heeltyd in beheer van jou muntstukke.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1653,11 +1653,12 @@ class AppLocalizationsAf extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Al jou munte is kwantumveilig.';
+  String get upgradeQuantumAllSafe =>
+      'Al jou muntstukke het die ekstra laag veiligheid.';
 
   @override
   String get upgradeQuantumDone =>
-      'Klaar. Jou munte is nou op jou kwantumveilige adres.';
+      'Klaar. Jou muntstukke het nou die ekstra laag veiligheid.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Meer opsies';
@@ -1668,19 +1669,19 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Hierdie beursie gebruik \'n ekstra geheime woord (\'n wagfrase). Ander Hoosat-beursies kan nie kwantumveilige munte van so \'n beursie oopmaak nie, so opgradering is nie beskikbaar nie. Jou munte is veilig en die beursie werk soos voorheen. Skep \'n nuwe beursie en stuur jou munte daarheen om kwantumveilig te word.';
+      'Hierdie beursie gebruik \'n ekstra geheime woord (\'n wagfrase), so die kwantumveilige opgradering is nie daarvoor beskikbaar nie: ander Hoosat-beursies sou nie daardie muntstukke kon oopmaak nie. Jou muntstukke is veilig en die beursie werk soos voorheen. Om die ekstra veiligheid by te voeg, skep \'n nuwe beursie en stuur jou muntstukke daarheen.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Dit is \'n kyk-alleen-beursie. Dit kan nie kwantumveilige munte hou nie.';
+      'Dit is \'n kyk-alleen-beursie, so dit kan nie opgradeer word nie.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Hierdie ouer tipe beursie kan nie kwantumveilige munte hou nie. Skep \'n nuwe beursie en stuur jou munte daarheen.';
+      'Hierdie ouer tipe beursie kan nie opgradeer word nie. Om die ekstra veiligheid by te voeg, skep \'n nuwe beursie en stuur jou muntstukke daarheen.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Kon nie die kwantumveilige adresse opstel nie. Jou munte is veilig. Probeer asseblief weer.';
+      'Kon nie die adresse vir die ekstra veiligheid opstel nie. Jou muntstukke is veilig. Probeer asseblief weer.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1696,7 +1697,7 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      '\'n Standaardbeursie is nie kwantumveilig nie. Jy kan dit later opgradeer.';
+      '\'n Standaardbeursie het nie die ekstra laag veiligheid nie. Jy kan dit enige tyd opgradeer.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1734,18 +1735,18 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Hierdie rekeninge hou jou muntstukke op kwantumveilige adresse.';
+      'Hierdie rekeninge het die ekstra laag veiligheid (kwantumveilige adresse).';
 
   @override
   String get accountsStandardIntro =>
-      'Hierdie rekeninge gebruik gewone adresse. Hulle is nie kwantumveilig nie.';
+      'Hierdie rekeninge gebruik standaardadresse. Jy kan hulle opgradeer vir \'n ekstra laag veiligheid.';
 
   @override
   String get accountsUpgradeStandard => 'Gradeer op na kwantumveilig';
 
   @override
   String get accountsQuantumNotReady =>
-      'Hierdie beursie het nog geen kwantumveilige adresse nie.';
+      'Hierdie beursie het nog nie sy kwantumveilige adresse nie.';
 
   @override
   String get upgradeQuantumReadyNothing =>

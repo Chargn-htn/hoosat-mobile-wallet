@@ -1601,7 +1601,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Ez a cím kvantumbiztos. Néhány tárca és tőzsde még nem tud fizetni rá. Ha egy fizetés nem megy át, használj inkább szokásos címet.';
+      'Ez a cím rendelkezik a további biztonsági réteggel. Néhány tárca és tőzsde még nem tud ide küldeni. Ha egy fizetés nem megy át, használj helyette normál címet.';
 
   @override
   String get receiveUseStandard => 'Inkább szokásos címet használok';
@@ -1611,14 +1611,14 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'A szokásos cím nem kvantumbiztos. Az ide küldött érmék addig ki vannak téve, amíg át nem helyezed őket a kvantumbiztos címedre.';
+      'A normál cím mindenhol működik, de nincs további biztonsági rétege. Az ide érkező érmék normál címen maradnak, amíg frissíted őket.';
 
   @override
-  String get upgradeQuantumTitle => 'Tedd kvantumbiztossá a tárcádat';
+  String get upgradeQuantumTitle => 'Adj további biztonságot a tárcádhoz';
 
   @override
   String get upgradeQuantumCardText =>
-      'Helyezd át az érméidet kvantumbiztos címre. Egy koppintás, a többit az app elvégzi.';
+      'Adj az érméidnek egy további biztonsági réteget. Egy koppintás, a többit az app elintézi.';
 
   @override
   String get upgradeQuantumButton => 'Frissítés';
@@ -1631,7 +1631,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Egy napon a kvantumszámítógépek feltörhetik a szokásos címeket védő kulcsokat. A kvantumbiztos címek új fajta kulcsot használnak, amelyet nem tudnak feltörni. A frissítés a szokásos címeidről a saját kvantumbiztos címedre helyezi át az érméidet.';
+      'A kvantumbiztos címek további biztonsági réteget adnak az érméidhez. A frissítés a normál címeidről a saját kvantumbiztos címedre helyezi át az érméidet. Ez nem kötelező, és végig te irányítod az érméidet.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1654,11 +1654,12 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Minden érméd kvantumbiztos.';
+  String get upgradeQuantumAllSafe =>
+      'Minden érmédnek megvan a további biztonsági rétege.';
 
   @override
   String get upgradeQuantumDone =>
-      'Kész. Az érméid mostantól a kvantumbiztos címeden vannak.';
+      'Kész. Az érméidnek most már megvan a további biztonsági rétege.';
 
   @override
   String get upgradeQuantumMoreOptions => 'További lehetőségek';
@@ -1669,19 +1670,19 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Ez a tárca egy extra titkos szót (jelmondatot) használ. A többi Hoosat-tárca nem tudja megnyitni az ilyen tárcából készült kvantumbiztos érméket, ezért a frissítés nem érhető el. Az érméid biztonságban vannak, a tárca a megszokott módon működik. A kvantumbiztossághoz hozz létre új tárcát, és küldd oda az érméidet.';
+      'Ez a tárca egy extra titkos szót (jelmondatot) használ, ezért a kvantumbiztos frissítés nem érhető el hozzá: más Hoosat-tárcák nem tudnák megnyitni ezeket az érméket. Az érméid biztonságban vannak, a tárca pedig a megszokott módon működik. A további biztonság hozzáadásához hozz létre új tárcát, és küldd át oda az érméidet.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Ez egy csak megtekintésre szolgáló tárca. Nem tarthat kvantumbiztos érméket.';
+      'Ez egy csak megtekintésre szolgáló tárca, ezért nem frissíthető.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Ez a régebbi típusú tárca nem tarthat kvantumbiztos érméket. Hozz létre új tárcát, és küldd oda az érméidet.';
+      'Ez a régebbi típusú tárca nem frissíthető. A további biztonság hozzáadásához hozz létre új tárcát, és küldd át oda az érméidet.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'A kvantumbiztos címeket nem sikerült beállítani. Az érméid biztonságban vannak. Próbáld újra.';
+      'A további biztonsághoz tartozó címeket nem sikerült beállítani. Az érméid biztonságban vannak. Kérjük, próbáld újra.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1696,7 +1697,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'A szokásos tárca nem kvantumbiztos. Később frissítheted.';
+      'A normál tárcának nincs további biztonsági rétege. Bármikor frissítheted.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1734,18 +1735,18 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Ezek a fiókok az érméidet kvantumbiztos címeken tartják.';
+      'Ezeknek a fiókoknak megvan a további biztonsági rétege (kvantumbiztos címek).';
 
   @override
   String get accountsStandardIntro =>
-      'Ezek a fiókok hagyományos címeket használnak. Nem kvantumbiztosak.';
+      'Ezek a fiókok normál címeket használnak. Frissítheted őket, hogy további biztonsági réteget kapjanak.';
 
   @override
   String get accountsUpgradeStandard => 'Frissítés kvantumbiztosra';
 
   @override
   String get accountsQuantumNotReady =>
-      'Ebben a tárcában még nincsenek kvantumbiztos címek.';
+      'Ennek a tárcának még nincsenek kvantumbiztos címei.';
 
   @override
   String get upgradeQuantumReadyNothing =>

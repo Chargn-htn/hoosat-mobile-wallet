@@ -1636,7 +1636,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Cette adresse est résistante au quantique. Certains portefeuilles et plateformes ne peuvent pas encore la payer. Si un paiement échoue, utilisez plutôt une adresse standard.';
+      'Cette adresse bénéficie de la couche de sécurité supplémentaire. Quelques portefeuilles et plateformes ne peuvent pas encore lui envoyer de fonds. Si un paiement n\'aboutit pas, utilisez plutôt une adresse standard.';
 
   @override
   String get receiveUseStandard => 'Utiliser plutôt une adresse standard';
@@ -1646,15 +1646,15 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Une adresse standard n\'est pas résistante au quantique. Les pièces envoyées ici restent exposées jusqu\'à ce que vous les déplaciez vers votre adresse résistante au quantique.';
+      'Une adresse standard fonctionne partout, mais elle n\'a pas la couche de sécurité supplémentaire. Les pièces reçues ici restent sur une adresse standard tant que vous ne les avez pas mises à niveau.';
 
   @override
   String get upgradeQuantumTitle =>
-      'Rendez votre portefeuille résistant au quantique';
+      'Ajoutez de la sécurité à votre portefeuille';
 
   @override
   String get upgradeQuantumCardText =>
-      'Déplacez vos pièces vers une adresse résistante au quantique. Un seul geste, l\'application fait le reste.';
+      'Offrez à vos pièces une couche de sécurité supplémentaire. Un seul appui, l\'appli fait le reste.';
 
   @override
   String get upgradeQuantumButton => 'Mettre à niveau';
@@ -1667,7 +1667,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Un jour, les ordinateurs quantiques pourraient casser les clés qui protègent les adresses standard. Les adresses résistantes au quantique utilisent un nouveau type de clé qu\'ils ne peuvent pas casser. La mise à niveau déplace vos pièces de vos adresses standard vers votre propre adresse résistante au quantique.';
+      'Les adresses résistantes au quantique ajoutent une couche de sécurité supplémentaire à vos pièces. La mise à niveau déplace vos pièces de vos adresses standard vers votre propre adresse résistante au quantique. C\'est facultatif, et vous gardez le contrôle de vos pièces en permanence.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1691,11 +1691,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Toutes vos pièces sont résistantes au quantique.';
+      'Toutes vos pièces ont la couche de sécurité supplémentaire.';
 
   @override
   String get upgradeQuantumDone =>
-      'Terminé. Vos pièces sont maintenant sur votre adresse résistante au quantique.';
+      'Terminé. Vos pièces ont maintenant la couche de sécurité supplémentaire.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Plus d\'options';
@@ -1706,19 +1706,19 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Ce portefeuille utilise un mot secret supplémentaire (une phrase secrète). Les autres portefeuilles Hoosat ne peuvent pas ouvrir les pièces résistantes au quantique créées depuis un tel portefeuille, la mise à niveau n\'est donc pas disponible. Vos pièces sont en sécurité et le portefeuille fonctionne comme avant. Pour devenir résistant au quantique, créez un nouveau portefeuille et envoyez-y vos pièces.';
+      'Ce portefeuille utilise un mot secret supplémentaire (une phrase secrète), la mise à niveau résistante au quantique n\'est donc pas disponible : les autres portefeuilles Hoosat ne pourraient pas ouvrir ces pièces. Vos pièces sont en sécurité et le portefeuille fonctionne comme avant. Pour ajouter cette sécurité, créez un nouveau portefeuille et envoyez-y vos pièces.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Ce portefeuille est en lecture seule. Il ne peut pas contenir de pièces résistantes au quantique.';
+      'Ce portefeuille est en lecture seule, il ne peut donc pas être mis à niveau.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Ce type de portefeuille ancien ne peut pas contenir de pièces résistantes au quantique. Créez un nouveau portefeuille et envoyez-y vos pièces.';
+      'Ce type de portefeuille plus ancien ne peut pas être mis à niveau. Pour ajouter cette sécurité, créez un nouveau portefeuille et envoyez-y vos pièces.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Impossible de configurer les adresses résistantes au quantique. Vos pièces sont en sécurité. Veuillez réessayer.';
+      'Impossible de configurer les adresses de sécurité supplémentaire. Vos pièces sont en sécurité. Veuillez réessayer.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1735,7 +1735,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Un portefeuille standard n\'est pas résistant au quantique. Vous pourrez le mettre à niveau plus tard.';
+      'Un portefeuille standard n\'a pas la couche de sécurité supplémentaire. Vous pouvez le mettre à niveau à tout moment.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1774,18 +1774,18 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Ces comptes gardent vos pièces sur des adresses résistantes au quantique.';
+      'Ces comptes ont la couche de sécurité supplémentaire (adresses résistantes au quantique).';
 
   @override
   String get accountsStandardIntro =>
-      'Ces comptes utilisent des adresses ordinaires. Elles ne sont pas résistantes au quantique.';
+      'Ces comptes utilisent des adresses standard. Vous pouvez les mettre à niveau pour bénéficier d\'une couche de sécurité supplémentaire.';
 
   @override
   String get accountsUpgradeStandard => 'Passer à la résistance quantique';
 
   @override
   String get accountsQuantumNotReady =>
-      'Ce portefeuille n\'a pas encore d\'adresses résistantes au quantique.';
+      'Ce portefeuille n\'a pas encore ses adresses résistantes au quantique.';
 
   @override
   String get upgradeQuantumReadyNothing =>

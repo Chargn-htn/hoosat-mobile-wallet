@@ -1597,7 +1597,7 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'یہ پتہ کوانٹم کمپیوٹرز سے محفوظ ہے۔ کچھ والٹس اور ایکسچینجز ابھی اس پر ادائیگی نہیں کر سکتے۔ اگر ادائیگی نہ ہو تو معیاری پتہ استعمال کریں۔';
+      'اس پتے میں سیکیورٹی کی اضافی تہہ ہے۔ کچھ والٹس اور ایکسچینجز ابھی اس پر نہیں بھیج سکتے۔ اگر کوئی ادائیگی نہ جائے تو اس کی جگہ معیاری پتہ استعمال کریں۔';
 
   @override
   String get receiveUseStandard => 'اس کی جگہ معیاری پتہ استعمال کریں';
@@ -1607,14 +1607,14 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'معیاری پتہ کوانٹم کمپیوٹرز سے محفوظ نہیں ہے۔ یہاں بھیجے گئے سکے اس وقت تک غیر محفوظ رہتے ہیں جب تک آپ انہیں اپنے کوانٹم سے محفوظ پتے پر منتقل نہ کر دیں۔';
+      'معیاری پتہ ہر جگہ کام کرتا ہے، لیکن اس میں سیکیورٹی کی اضافی تہہ نہیں ہوتی۔ یہاں موصول ہونے والے سکے آپ کے اپ گریڈ کرنے تک معیاری پتے پر ہی رہتے ہیں۔';
 
   @override
-  String get upgradeQuantumTitle => 'اپنے والٹ کو کوانٹم سے محفوظ بنائیں';
+  String get upgradeQuantumTitle => 'اپنے والٹ میں اضافی سیکیورٹی شامل کریں';
 
   @override
   String get upgradeQuantumCardText =>
-      'اپنے سکے کوانٹم سے محفوظ پتے پر منتقل کریں۔ ایک ٹیپ، باقی کام ایپ کر دے گی۔';
+      'اپنے سکوں کو سیکیورٹی کی اضافی تہہ دیں۔ بس ایک ٹیپ، باقی کام ایپ کر دے گی۔';
 
   @override
   String get upgradeQuantumButton => 'اپ گریڈ';
@@ -1627,7 +1627,7 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'کسی دن کوانٹم کمپیوٹرز ان چابیوں کو توڑ سکتے ہیں جو معیاری پتوں کی حفاظت کرتی ہیں۔ کوانٹم سے محفوظ پتے ایک نئی قسم کی چابی استعمال کرتے ہیں جسے وہ نہیں توڑ سکتے۔ اپ گریڈ آپ کے سکے آپ کے معیاری پتوں سے آپ کے اپنے کوانٹم سے محفوظ پتے پر منتقل کرتا ہے۔';
+      'کوانٹم سے محفوظ پتے آپ کے سکوں میں سیکیورٹی کی اضافی تہہ شامل کرتے ہیں۔ اپ گریڈ کرنے سے آپ کے سکے آپ کے معیاری پتوں سے آپ کے اپنے کوانٹم سے محفوظ پتے پر منتقل ہو جاتے ہیں۔ یہ اختیاری ہے، اور پورے وقت آپ کے سکوں پر کنٹرول آپ ہی کا رہتا ہے۔';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1650,11 +1650,12 @@ class AppLocalizationsUr extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'آپ کے تمام سکے کوانٹم سے محفوظ ہیں۔';
+  String get upgradeQuantumAllSafe =>
+      'آپ کے تمام سکوں میں سیکیورٹی کی اضافی تہہ ہے۔';
 
   @override
   String get upgradeQuantumDone =>
-      'مکمل۔ آپ کے سکے اب آپ کے کوانٹم سے محفوظ پتے پر ہیں۔';
+      'ہو گیا۔ اب آپ کے سکوں میں سیکیورٹی کی اضافی تہہ ہے۔';
 
   @override
   String get upgradeQuantumMoreOptions => 'مزید اختیارات';
@@ -1665,19 +1666,19 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'یہ والٹ ایک اضافی خفیہ لفظ (پاس فریز) استعمال کرتا ہے۔ دوسرے Hoosat والٹس ایسے والٹ سے بنے کوانٹم سے محفوظ سکے نہیں کھول سکتے، اس لیے اپ گریڈ دستیاب نہیں۔ آپ کے سکے محفوظ ہیں اور والٹ پہلے کی طرح کام کرتا ہے۔ کوانٹم سے محفوظ ہونے کے لیے نیا والٹ بنائیں اور اپنے سکے اس میں بھیجیں۔';
+      'یہ والٹ ایک اضافی خفیہ لفظ (پاس فریز) استعمال کرتا ہے، اس لیے اس کے لیے کوانٹم سے محفوظ اپ گریڈ دستیاب نہیں: دوسرے Hoosat والٹس ان سکوں کو نہیں کھول سکیں گے۔ آپ کے سکے محفوظ ہیں اور والٹ پہلے کی طرح کام کرتا ہے۔ اضافی سیکیورٹی شامل کرنے کے لیے نیا والٹ بنائیں اور اپنے سکے اس میں بھیجیں۔';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'یہ صرف دیکھنے والا والٹ ہے۔ اس میں کوانٹم سے محفوظ سکے نہیں رکھے جا سکتے۔';
+      'یہ صرف دیکھنے والا والٹ ہے، اس لیے اسے اپ گریڈ نہیں کیا جا سکتا۔';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'اس پرانی قسم کے والٹ میں کوانٹم سے محفوظ سکے نہیں رکھے جا سکتے۔ نیا والٹ بنائیں اور اپنے سکے اس میں بھیجیں۔';
+      'اس پرانی قسم کے والٹ کو اپ گریڈ نہیں کیا جا سکتا۔ اضافی سیکیورٹی شامل کرنے کے لیے نیا والٹ بنائیں اور اپنے سکے اس میں بھیجیں۔';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'کوانٹم سے محفوظ پتے سیٹ اپ نہیں ہو سکے۔ آپ کے سکے محفوظ ہیں۔ دوبارہ کوشش کریں۔';
+      'اضافی سیکیورٹی کے پتے سیٹ اپ نہیں ہو سکے۔ آپ کے سکے محفوظ ہیں۔ براہ کرم دوبارہ کوشش کریں۔';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1692,7 +1693,7 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'معیاری والٹ کوانٹم سے محفوظ نہیں ہوتا۔ آپ اسے بعد میں اپ گریڈ کر سکتے ہیں۔';
+      'معیاری والٹ میں سیکیورٹی کی اضافی تہہ نہیں ہوتی۔ آپ اسے کسی بھی وقت اپ گریڈ کر سکتے ہیں۔';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1731,18 +1732,18 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'یہ اکاؤنٹس آپ کے سکے کوانٹم سے محفوظ پتوں پر رکھتے ہیں۔';
+      'ان اکاؤنٹس میں سیکیورٹی کی اضافی تہہ ہے (کوانٹم سے محفوظ پتے)۔';
 
   @override
   String get accountsStandardIntro =>
-      'یہ اکاؤنٹس عام پتے استعمال کرتے ہیں۔ یہ کوانٹم سے محفوظ نہیں ہیں۔';
+      'یہ اکاؤنٹس معیاری پتے استعمال کرتے ہیں۔ سیکیورٹی کی اضافی تہہ کے لیے آپ انہیں اپ گریڈ کر سکتے ہیں۔';
 
   @override
   String get accountsUpgradeStandard => 'کوانٹم سے محفوظ میں اپ گریڈ کریں';
 
   @override
   String get accountsQuantumNotReady =>
-      'اس والٹ میں ابھی کوئی کوانٹم سے محفوظ پتہ نہیں ہے۔';
+      'اس والٹ میں ابھی کوانٹم سے محفوظ پتے نہیں ہیں۔';
 
   @override
   String get upgradeQuantumReadyNothing =>

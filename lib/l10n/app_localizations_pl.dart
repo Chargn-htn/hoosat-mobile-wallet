@@ -1608,7 +1608,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Ten adres jest odporny na komputery kwantowe. Niektóre portfele i giełdy nie mogą jeszcze na niego płacić. Jeśli płatność nie przejdzie, użyj zamiast tego adresu standardowego.';
+      'Ten adres ma dodatkową warstwę bezpieczeństwa. Niektóre portfele i giełdy nie mogą jeszcze na niego wysyłać. Jeśli płatność nie przejdzie, użyj zamiast tego adresu standardowego.';
 
   @override
   String get receiveUseStandard => 'Użyj zamiast tego adresu standardowego';
@@ -1618,15 +1618,15 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Adres standardowy nie jest odporny na komputery kwantowe. Monety wysłane tutaj pozostają narażone, dopóki nie przeniesiesz ich na swój adres odporny na komputery kwantowe.';
+      'Adres standardowy działa wszędzie, ale nie ma dodatkowej warstwy bezpieczeństwa. Monety otrzymane tutaj zostają na adresie standardowym, dopóki ich nie ulepszysz.';
 
   @override
   String get upgradeQuantumTitle =>
-      'Spraw, by portfel był odporny na komputery kwantowe';
+      'Dodaj do portfela dodatkowe bezpieczeństwo';
 
   @override
   String get upgradeQuantumCardText =>
-      'Przenieś monety na adres odporny na komputery kwantowe. Jedno dotknięcie, resztę zrobi aplikacja.';
+      'Daj swoim monetom dodatkową warstwę bezpieczeństwa. Jedno dotknięcie, a resztę zrobi aplikacja.';
 
   @override
   String get upgradeQuantumButton => 'Ulepsz';
@@ -1639,7 +1639,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Pewnego dnia komputery kwantowe mogą złamać klucze chroniące adresy standardowe. Adresy odporne na komputery kwantowe używają nowego rodzaju klucza, którego nie mogą złamać. Ulepszenie przenosi monety z Twoich adresów standardowych na Twój własny adres odporny na komputery kwantowe.';
+      'Adresy odporne na komputery kwantowe dodają do Twoich monet dodatkową warstwę bezpieczeństwa. Ulepszenie przenosi Twoje monety z adresów standardowych na Twój własny adres odporny na komputery kwantowe. Jest opcjonalne, a Ty przez cały czas masz kontrolę nad swoimi monetami.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1663,11 +1663,11 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Wszystkie Twoje monety są odporne na komputery kwantowe.';
+      'Wszystkie Twoje monety mają dodatkową warstwę bezpieczeństwa.';
 
   @override
   String get upgradeQuantumDone =>
-      'Gotowe. Twoje monety są teraz na adresie odpornym na komputery kwantowe.';
+      'Gotowe. Twoje monety mają teraz dodatkową warstwę bezpieczeństwa.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Więcej opcji';
@@ -1678,19 +1678,19 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Ten portfel używa dodatkowego tajnego słowa (hasła). Inne portfele Hoosat nie mogą otworzyć monet odpornych na komputery kwantowe utworzonych z takiego portfela, więc ulepszenie jest niedostępne. Twoje monety są bezpieczne, a portfel działa jak dotąd. Aby uzyskać odporność, utwórz nowy portfel i wyślij do niego monety.';
+      'Ten portfel używa dodatkowego tajnego słowa (frazy hasła), więc ulepszenie odporne na komputery kwantowe nie jest dla niego dostępne: inne portfele Hoosat nie mogłyby otworzyć tych monet. Twoje monety są bezpieczne, a portfel działa jak dotychczas. Aby dodać dodatkowe bezpieczeństwo, utwórz nowy portfel i wyślij do niego swoje monety.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'To portfel tylko do podglądu. Nie może przechowywać monet odpornych na komputery kwantowe.';
+      'To portfel tylko do podglądu, więc nie można go ulepszyć.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Ten starszy typ portfela nie może przechowywać monet odpornych na komputery kwantowe. Utwórz nowy portfel i wyślij do niego monety.';
+      'Tego starszego typu portfela nie można ulepszyć. Aby dodać dodatkowe bezpieczeństwo, utwórz nowy portfel i wyślij do niego swoje monety.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Nie udało się skonfigurować adresów odpornych na komputery kwantowe. Twoje monety są bezpieczne. Spróbuj ponownie.';
+      'Nie udało się skonfigurować adresów dla dodatkowego bezpieczeństwa. Twoje monety są bezpieczne. Spróbuj ponownie.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1707,7 +1707,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Portfel standardowy nie jest odporny na komputery kwantowe. Możesz go ulepszyć później.';
+      'Portfel standardowy nie ma dodatkowej warstwy bezpieczeństwa. Możesz go ulepszyć w dowolnej chwili.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1745,18 +1745,18 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Te konta trzymają Twoje monety na adresach odpornych na komputery kwantowe.';
+      'Te konta mają dodatkową warstwę bezpieczeństwa (adresy odporne na komputery kwantowe).';
 
   @override
   String get accountsStandardIntro =>
-      'Te konta używają zwykłych adresów. Nie są odporne na komputery kwantowe.';
+      'Te konta używają adresów standardowych. Możesz je ulepszyć, aby dodać dodatkową warstwę bezpieczeństwa.';
 
   @override
   String get accountsUpgradeStandard => 'Przejdź na odporność kwantową';
 
   @override
   String get accountsQuantumNotReady =>
-      'Ten portfel nie ma jeszcze adresów odpornych na komputery kwantowe.';
+      'Ten portfel nie ma jeszcze swoich adresów odpornych na komputery kwantowe.';
 
   @override
   String get upgradeQuantumReadyNothing =>

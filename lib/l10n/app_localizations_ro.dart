@@ -1620,7 +1620,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Această adresă este rezistentă la calculatoarele cuantice. Unele portofele și burse nu pot plăti încă către ea. Dacă o plată nu trece, folosește o adresă standard.';
+      'Această adresă are stratul suplimentar de securitate. Câteva portofele și burse nu pot trimite încă la ea. Dacă o plată nu trece, folosește în schimb o adresă standard.';
 
   @override
   String get receiveUseStandard => 'Folosește în schimb o adresă standard';
@@ -1630,14 +1630,15 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'O adresă standard nu este rezistentă la calculatoarele cuantice. Monedele trimise aici rămân expuse până le muți la adresa ta rezistentă cuantic.';
+      'O adresă standard funcționează peste tot, dar nu are stratul suplimentar de securitate. Monedele primite aici rămân pe o adresă standard până când le actualizezi.';
 
   @override
-  String get upgradeQuantumTitle => 'Fă-ți portofelul rezistent cuantic';
+  String get upgradeQuantumTitle =>
+      'Adaugă securitate suplimentară portofelului tău';
 
   @override
   String get upgradeQuantumCardText =>
-      'Mută-ți monedele la o adresă rezistentă cuantic. O atingere, iar aplicația face restul.';
+      'Oferă monedelor tale un strat suplimentar de securitate. O atingere, iar aplicația face restul.';
 
   @override
   String get upgradeQuantumButton => 'Actualizează';
@@ -1650,7 +1651,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Într-o zi, calculatoarele cuantice ar putea sparge cheile care protejează adresele standard. Adresele rezistente cuantic folosesc un nou tip de cheie pe care nu o pot sparge. Actualizarea îți mută monedele de la adresele standard la propria adresă rezistentă cuantic.';
+      'Adresele rezistente cuantic adaugă un strat suplimentar de securitate monedelor tale. Actualizarea îți mută monedele de pe adresele standard pe propria ta adresă rezistentă cuantic. Este opțională, iar tu ai controlul asupra monedelor tale tot timpul.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1674,11 +1675,11 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Toate monedele tale sunt rezistente cuantic.';
+      'Toate monedele tale au stratul suplimentar de securitate.';
 
   @override
   String get upgradeQuantumDone =>
-      'Gata. Monedele tale sunt acum la adresa ta rezistentă cuantic.';
+      'Gata. Monedele tale au acum stratul suplimentar de securitate.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Mai multe opțiuni';
@@ -1689,19 +1690,19 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Acest portofel folosește un cuvânt secret în plus (o frază de acces). Alte portofele Hoosat nu pot deschide monedele rezistente cuantic create dintr-un astfel de portofel, deci actualizarea nu este disponibilă. Monedele tale sunt în siguranță, iar portofelul funcționează ca înainte. Pentru a deveni rezistent cuantic, creează un portofel nou și trimite-i monedele.';
+      'Acest portofel folosește un cuvânt secret suplimentar (o frază de acces), așa că actualizarea rezistentă cuantic nu este disponibilă pentru el: alte portofele Hoosat nu ar putea deschide aceste monede. Monedele tale sunt în siguranță, iar portofelul funcționează ca înainte. Pentru a adăuga securitatea suplimentară, creează un portofel nou și trimite-i monedele tale.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Acesta este un portofel doar pentru vizualizare. Nu poate deține monede rezistente cuantic.';
+      'Acesta este un portofel doar pentru vizualizare, deci nu poate fi actualizat.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Acest tip mai vechi de portofel nu poate deține monede rezistente cuantic. Creează un portofel nou și trimite-i monedele.';
+      'Acest tip mai vechi de portofel nu poate fi actualizat. Pentru a adăuga securitatea suplimentară, creează un portofel nou și trimite-i monedele tale.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Adresele rezistente cuantic nu au putut fi configurate. Monedele tale sunt în siguranță. Încearcă din nou.';
+      'Nu s-au putut configura adresele pentru securitatea suplimentară. Monedele tale sunt în siguranță. Te rugăm să încerci din nou.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1718,7 +1719,7 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Un portofel standard nu este rezistent cuantic. Îl poți actualiza mai târziu.';
+      'Un portofel standard nu are stratul suplimentar de securitate. Îl poți actualiza oricând.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1756,18 +1757,18 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Aceste conturi țin monedele tale pe adrese rezistente cuantic.';
+      'Aceste conturi au stratul suplimentar de securitate (adrese rezistente cuantic).';
 
   @override
   String get accountsStandardIntro =>
-      'Aceste conturi folosesc adrese obișnuite. Nu sunt rezistente cuantic.';
+      'Aceste conturi folosesc adrese standard. Le poți actualiza pentru un strat suplimentar de securitate.';
 
   @override
   String get accountsUpgradeStandard => 'Treci la rezistent cuantic';
 
   @override
   String get accountsQuantumNotReady =>
-      'Acest portofel nu are încă adrese rezistente cuantic.';
+      'Acest portofel nu are încă adresele sale rezistente cuantic.';
 
   @override
   String get upgradeQuantumReadyNothing =>

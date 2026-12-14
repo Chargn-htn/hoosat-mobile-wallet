@@ -1597,7 +1597,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Šī adrese ir droša pret kvantu datoriem. Dažas maciņu un biržu sistēmas tai vēl nevar maksāt. Ja maksājums neizdodas, izmantojiet standarta adresi.';
+      'Šai adresei ir papildu drošības slānis. Dažas maciņu lietotnes un biržas tai vēl nevar sūtīt. Ja maksājums neizdodas, izmantojiet standarta adresi.';
 
   @override
   String get receiveUseStandard => 'Tā vietā izmantot standarta adresi';
@@ -1607,14 +1607,15 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Standarta adrese nav droša pret kvantu datoriem. Šeit nosūtītās monētas paliek neaizsargātas, līdz pārvietojat tās uz savu kvantu drošo adresi.';
+      'Standarta adrese darbojas visur, bet tai nav papildu drošības slāņa. Šeit saņemtās monētas paliek standarta adresē, līdz tās jauninājat.';
 
   @override
-  String get upgradeQuantumTitle => 'Padariet maciņu kvantu drošu';
+  String get upgradeQuantumTitle =>
+      'Pievienojiet savam maciņam papildu drošību';
 
   @override
   String get upgradeQuantumCardText =>
-      'Pārvietojiet monētas uz kvantu drošu adresi. Viens pieskāriens, pārējo izdara lietotne.';
+      'Dodiet savām monētām papildu drošības slāni. Viens pieskāriens, un pārējo izdara lietotne.';
 
   @override
   String get upgradeQuantumButton => 'Jaunināt';
@@ -1627,7 +1628,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Kādu dienu kvantu datori varētu uzlauzt atslēgas, kas aizsargā standarta adreses. Kvantu drošās adreses izmanto jauna veida atslēgu, ko tie nevar uzlauzt. Jaunināšana pārvieto jūsu monētas no standarta adresēm uz jūsu pašu kvantu drošo adresi.';
+      'Kvantu drošas adreses pievieno jūsu monētām papildu drošības slāni. Jaunināšana pārvieto jūsu monētas no standarta adresēm uz jūsu pašu kvantu drošo adresi. Tas nav obligāti, un jūs visu laiku kontrolējat savas monētas.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1650,11 +1651,12 @@ class AppLocalizationsLv extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Visas jūsu monētas ir kvantu drošas.';
+  String get upgradeQuantumAllSafe =>
+      'Visām jūsu monētām ir papildu drošības slānis.';
 
   @override
   String get upgradeQuantumDone =>
-      'Gatavs. Jūsu monētas tagad ir kvantu drošajā adresē.';
+      'Gatavs. Jūsu monētām tagad ir papildu drošības slānis.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Citas iespējas';
@@ -1665,19 +1667,19 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Šis maciņš izmanto papildu slepeno vārdu (paroles frāzi). Citi Hoosat maciņi nevar atvērt kvantu drošas monētas, kas izveidotas no šāda maciņa, tāpēc jaunināšana nav pieejama. Jūsu monētas ir drošībā, un maciņš darbojas kā iepriekš. Lai kļūtu kvantu drošs, izveidojiet jaunu maciņu un nosūtiet tajā monētas.';
+      'Šis maciņš izmanto papildu slepeno vārdu (paroles frāzi), tāpēc kvantu drošā jaunināšana tam nav pieejama: citi Hoosat maciņi nevarētu atvērt šīs monētas. Jūsu monētas ir drošībā, un maciņš darbojas kā iepriekš. Lai pievienotu papildu drošību, izveidojiet jaunu maciņu un nosūtiet tajā savas monētas.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Šis ir maciņš tikai skatīšanai. Tajā nevar glabāt kvantu drošas monētas.';
+      'Šis ir tikai skatīšanās maciņš, tāpēc to nevar jaunināt.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Šāda veca veida maciņš nevar glabāt kvantu drošas monētas. Izveidojiet jaunu maciņu un nosūtiet tajā monētas.';
+      'Šo vecāko maciņa veidu nevar jaunināt. Lai pievienotu papildu drošību, izveidojiet jaunu maciņu un nosūtiet tajā savas monētas.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Neizdevās iestatīt kvantu drošās adreses. Jūsu monētas ir drošībā. Lūdzu, mēģiniet vēlreiz.';
+      'Neizdevās iestatīt papildu drošības adreses. Jūsu monētas ir drošībā. Lūdzu, mēģiniet vēlreiz.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1692,7 +1694,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Standarta maciņš nav kvantu drošs. Varat to jaunināt vēlāk.';
+      'Standarta maciņam nav papildu drošības slāņa. Jūs to varat jaunināt jebkurā laikā.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1730,18 +1732,18 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Šie konti glabā jūsu monētas kvantu drošās adresēs.';
+      'Šiem kontiem ir papildu drošības slānis (kvantu drošas adreses).';
 
   @override
   String get accountsStandardIntro =>
-      'Šie konti izmanto parastas adreses. Tās nav kvantu drošas.';
+      'Šie konti izmanto standarta adreses. Jūs tos varat jaunināt, lai iegūtu papildu drošības slāni.';
 
   @override
   String get accountsUpgradeStandard => 'Jaunināt uz kvantu drošu';
 
   @override
   String get accountsQuantumNotReady =>
-      'Šajā maciņā vēl nav kvantu drošu adrešu.';
+      'Šim maciņam vēl nav savu kvantu drošo adrešu.';
 
   @override
   String get upgradeQuantumReadyNothing =>

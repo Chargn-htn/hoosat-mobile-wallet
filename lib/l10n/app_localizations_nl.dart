@@ -1606,7 +1606,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Dit adres is quantumveilig. Een paar wallets en beurzen kunnen er nog niet naar betalen. Lukt een betaling niet, gebruik dan een standaardadres.';
+      'Dit adres heeft de extra beveiligingslaag. Een paar wallets en beurzen kunnen er nog niet naar versturen. Als een betaling niet doorgaat, gebruik dan een standaardadres.';
 
   @override
   String get receiveUseStandard =>
@@ -1617,14 +1617,14 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Een standaardadres is niet quantumveilig. Coins die hierheen worden gestuurd blijven kwetsbaar tot je ze naar je quantumveilige adres verplaatst.';
+      'Een standaardadres werkt overal, maar heeft niet de extra beveiligingslaag. Coins die je hier ontvangt, blijven op een standaardadres staan tot je ze upgradet.';
 
   @override
-  String get upgradeQuantumTitle => 'Maak je wallet quantumveilig';
+  String get upgradeQuantumTitle => 'Voeg extra beveiliging toe aan je wallet';
 
   @override
   String get upgradeQuantumCardText =>
-      'Verplaats je coins naar een quantumveilig adres. Eén tik, de app doet de rest.';
+      'Geef je coins een extra beveiligingslaag. Eén tik en de app doet de rest.';
 
   @override
   String get upgradeQuantumButton => 'Upgraden';
@@ -1637,7 +1637,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Op een dag kunnen quantumcomputers de sleutels breken die standaardadressen beschermen. Quantumveilige adressen gebruiken een nieuw soort sleutel die ze niet kunnen breken. Bij het upgraden verplaats je je coins van je standaardadressen naar je eigen quantumveilige adres.';
+      'Quantumveilige adressen voegen een extra beveiligingslaag toe aan je coins. Bij het upgraden gaan je coins van je standaardadressen naar je eigen quantumveilige adres. Het is optioneel en je houdt de hele tijd zelf de controle over je coins.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1660,11 +1660,12 @@ class AppLocalizationsNl extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Al je coins zijn quantumveilig.';
+  String get upgradeQuantumAllSafe =>
+      'Al je coins hebben de extra beveiligingslaag.';
 
   @override
   String get upgradeQuantumDone =>
-      'Klaar. Je coins staan nu op je quantumveilige adres.';
+      'Klaar. Je coins hebben nu de extra beveiligingslaag.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Meer opties';
@@ -1675,19 +1676,19 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Deze wallet gebruikt een extra geheim woord (een wachtzin). Andere Hoosat-wallets kunnen quantumveilige coins uit zo\'n wallet niet openen, dus upgraden is niet mogelijk. Je coins zijn veilig en de wallet werkt zoals voorheen. Maak een nieuwe wallet en stuur je coins daarheen om quantumveilig te worden.';
+      'Deze wallet gebruikt een extra geheim woord (een passphrase), dus de quantumveilige upgrade is hiervoor niet beschikbaar: andere Hoosat-wallets zouden deze coins niet kunnen openen. Je coins zijn veilig en de wallet werkt zoals voorheen. Maak voor de extra beveiliging een nieuwe wallet en stuur je coins daarheen.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Dit is een alleen-lezen wallet. Hij kan geen quantumveilige coins bevatten.';
+      'Dit is een alleen-lezen wallet, dus hij kan niet worden geüpgraded.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Dit oudere type wallet kan geen quantumveilige coins bevatten. Maak een nieuwe wallet en stuur je coins daarheen.';
+      'Dit oudere type wallet kan niet worden geüpgraded. Maak voor de extra beveiliging een nieuwe wallet en stuur je coins daarheen.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'De quantumveilige adressen konden niet worden ingesteld. Je coins zijn veilig. Probeer het opnieuw.';
+      'De adressen voor de extra beveiliging konden niet worden ingesteld. Je coins zijn veilig. Probeer het opnieuw.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1703,7 +1704,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Een standaardwallet is niet quantumveilig. Je kunt hem later upgraden.';
+      'Een standaardwallet heeft niet de extra beveiligingslaag. Je kunt hem op elk moment upgraden.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1741,11 +1742,11 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Op deze accounts staan je coins op quantumveilige adressen.';
+      'Deze accounts hebben de extra beveiligingslaag (quantumveilige adressen).';
 
   @override
   String get accountsStandardIntro =>
-      'Deze accounts gebruiken gewone adressen. Ze zijn niet quantumveilig.';
+      'Deze accounts gebruiken standaardadressen. Je kunt ze upgraden voor een extra beveiligingslaag.';
 
   @override
   String get accountsUpgradeStandard => 'Upgraden naar quantumveilig';

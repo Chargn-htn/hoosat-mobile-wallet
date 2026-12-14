@@ -1603,7 +1603,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Kjo adresë është e sigurt nga kompjuterët kuantikë. Disa portofola dhe këmbime ende nuk mund të paguajnë në të. Nëse një pagesë nuk kalon, përdor një adresë standarde.';
+      'Kjo adresë ka shtresën shtesë sigurie. Disa portofola dhe këmbyes nuk mund të dërgojnë ende te ajo. Nëse një pagesë nuk kalon, përdor në vend të saj një adresë standarde.';
 
   @override
   String get receiveUseStandard => 'Përdor në vend të saj adresë standarde';
@@ -1613,14 +1613,14 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Një adresë standarde nuk është e sigurt nga kompjuterët kuantikë. Monedhat e dërguara këtu mbeten të ekspozuara derisa t\'i zhvendosësh te adresa jote e sigurt kuantike.';
+      'Një adresë standarde funksionon kudo, por nuk ka shtresën shtesë sigurie. Monedhat që merr këtu mbeten në një adresë standarde derisa t\'i përmirësosh.';
 
   @override
-  String get upgradeQuantumTitle => 'Bëje portofolin tënd të sigurt kuantik';
+  String get upgradeQuantumTitle => 'Shto siguri shtesë te portofoli yt';
 
   @override
   String get upgradeQuantumCardText =>
-      'Zhvendosi monedhat te një adresë e sigurt kuantike. Një prekje dhe aplikacioni bën pjesën tjetër.';
+      'Jepu monedhave të tua një shtresë shtesë sigurie. Një prekje dhe aplikacioni bën pjesën tjetër.';
 
   @override
   String get upgradeQuantumButton => 'Përmirëso';
@@ -1633,7 +1633,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Një ditë kompjuterët kuantikë mund t\'i thyejnë çelësat që mbrojnë adresat standarde. Adresat e sigurta kuantike përdorin një lloj të ri çelësi që nuk mund ta thyejnë. Përmirësimi i zhvendos monedhat nga adresat standarde te adresa jote e sigurt kuantike.';
+      'Adresat e sigurta ndaj kuantikëve u shtojnë monedhave të tua një shtresë shtesë sigurie. Përmirësimi i zhvendos monedhat e tua nga adresat standarde te adresa jote e sigurt ndaj kuantikëve. Është opsional dhe ti e mban kontrollin e monedhave të tua gjatë gjithë kohës.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1657,11 +1657,11 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Të gjitha monedhat e tua janë të sigurta kuantike.';
+      'Të gjitha monedhat e tua kanë shtresën shtesë sigurie.';
 
   @override
   String get upgradeQuantumDone =>
-      'U krye. Monedhat e tua tani janë te adresa jote e sigurt kuantike.';
+      'U krye. Monedhat e tua tani kanë shtresën shtesë sigurie.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Më shumë opsione';
@@ -1672,19 +1672,19 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Ky portofol përdor një fjalë sekrete shtesë (frazë kalimi). Portofolat e tjerë Hoosat nuk mund t\'i hapin monedhat e sigurta kuantike të krijuara nga një portofol i tillë, prandaj përmirësimi nuk është i mundur. Monedhat e tua janë të sigurta dhe portofoli punon si më parë. Për t\'u bërë i sigurt kuantik, krijo një portofol të ri dhe dërgo monedhat atje.';
+      'Ky portofol përdor një fjalë sekrete shtesë (një frazë kalimi), ndaj përmirësimi i sigurt ndaj kuantikëve nuk është i disponueshëm për të: portofolat e tjerë Hoosat nuk do t\'i hapnin dot ato monedha. Monedhat e tua janë të sigurta dhe portofoli funksionon si më parë. Për të shtuar sigurinë shtesë, krijo një portofol të ri dhe dërgo monedhat e tua në të.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Ky është portofol vetëm për shikim. Nuk mund të mbajë monedha të sigurta kuantike.';
+      'Ky është një portofol vetëm për shikim, prandaj nuk mund të përmirësohet.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Ky lloj më i vjetër portofoli nuk mund të mbajë monedha të sigurta kuantike. Krijo një portofol të ri dhe dërgo monedhat atje.';
+      'Ky lloj më i vjetër portofoli nuk mund të përmirësohet. Për të shtuar sigurinë shtesë, krijo një portofol të ri dhe dërgo monedhat e tua në të.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Adresat e sigurta kuantike nuk u konfiguruan dot. Monedhat e tua janë të sigurta. Provo përsëri.';
+      'Adresat për sigurinë shtesë nuk u konfiguruan dot. Monedhat e tua janë të sigurta. Provo përsëri.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1701,7 +1701,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Një portofol standard nuk është i sigurt kuantik. Mund ta përmirësosh më vonë.';
+      'Një portofol standard nuk ka shtresën shtesë sigurie. Mund ta përmirësosh kurdo.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1740,18 +1740,18 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Këto llogari i mbajnë monedhat e tua në adresa të sigurta kuantike.';
+      'Këto llogari kanë shtresën shtesë sigurie (adresa të sigurta ndaj kuantikëve).';
 
   @override
   String get accountsStandardIntro =>
-      'Këto llogari përdorin adresa të zakonshme. Nuk janë të sigurta kuantike.';
+      'Këto llogari përdorin adresa standarde. Mund t\'i përmirësosh për një shtresë shtesë sigurie.';
 
   @override
   String get accountsUpgradeStandard => 'Përmirësoje në të sigurt kuantik';
 
   @override
   String get accountsQuantumNotReady =>
-      'Ky portofol nuk ka ende adresa të sigurta kuantike.';
+      'Ky portofol nuk i ka ende adresat e veta të sigurta ndaj kuantikëve.';
 
   @override
   String get upgradeQuantumReadyNothing =>

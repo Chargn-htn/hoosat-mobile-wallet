@@ -1630,7 +1630,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Esta dirección es resistente a la computación cuántica. Algunas billeteras y exchanges aún no pueden pagarla. Si un pago no se realiza, usa una dirección estándar.';
+      'Esta dirección tiene la capa extra de seguridad. Algunas billeteras y casas de cambio todavía no pueden enviarle fondos. Si un pago no se realiza, usa una dirección estándar.';
 
   @override
   String get receiveUseStandard => 'Usar una dirección estándar';
@@ -1640,14 +1640,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Una dirección estándar no es resistente a la computación cuántica. Las monedas enviadas aquí quedan expuestas hasta que las muevas a tu dirección resistente a cuánticos.';
+      'Una dirección estándar funciona en todas partes, pero no tiene la capa extra de seguridad. Las monedas que recibas aquí se quedan en una dirección estándar hasta que las actualices.';
 
   @override
-  String get upgradeQuantumTitle => 'Haz tu billetera resistente a cuánticos';
+  String get upgradeQuantumTitle => 'Añade seguridad extra a tu billetera';
 
   @override
   String get upgradeQuantumCardText =>
-      'Mueve tus monedas a una dirección resistente a cuánticos. Un toque, y la app hace el resto.';
+      'Dale a tus monedas una capa extra de seguridad. Un toque y la app hace el resto.';
 
   @override
   String get upgradeQuantumButton => 'Actualizar';
@@ -1660,7 +1660,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Algún día, los ordenadores cuánticos podrían romper las claves que protegen las direcciones estándar. Las direcciones resistentes a cuánticos usan un nuevo tipo de clave que no pueden romper. Al actualizar, tus monedas pasan de tus direcciones estándar a tu propia dirección resistente a cuánticos.';
+      'Las direcciones seguras contra cuánticos añaden una capa extra de seguridad a tus monedas. Al actualizar, tus monedas pasan de tus direcciones estándar a tu propia dirección segura contra cuánticos. Es opcional y mantienes el control de tus monedas en todo momento.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1684,11 +1684,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Todas tus monedas son resistentes a cuánticos.';
+      'Todas tus monedas tienen la capa extra de seguridad.';
 
   @override
   String get upgradeQuantumDone =>
-      'Listo. Tus monedas ya están en tu dirección resistente a cuánticos.';
+      'Listo. Ahora tus monedas tienen la capa extra de seguridad.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Más opciones';
@@ -1699,19 +1699,19 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Esta billetera usa una palabra secreta extra (una frase de contraseña). Otras billeteras Hoosat no pueden abrir monedas resistentes a cuánticos creadas desde una billetera así, por lo que la actualización no está disponible. Tus monedas están seguras y la billetera funciona como antes. Para ser resistente a cuánticos, crea una billetera nueva y envíale tus monedas.';
+      'Esta billetera usa una palabra secreta adicional (una frase de contraseña), así que la actualización segura contra cuánticos no está disponible: otras billeteras Hoosat no podrían abrir esas monedas. Tus monedas están a salvo y la billetera funciona como siempre. Para añadir la seguridad extra, crea una billetera nueva y envía tus monedas a ella.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Esta es una billetera de solo lectura. No puede guardar monedas resistentes a cuánticos.';
+      'Esta es una billetera de solo lectura, así que no se puede actualizar.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Este tipo de billetera antiguo no puede guardar monedas resistentes a cuánticos. Crea una billetera nueva y envíale tus monedas.';
+      'Este tipo de billetera más antiguo no se puede actualizar. Para añadir la seguridad extra, crea una billetera nueva y envía tus monedas a ella.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'No se pudieron configurar las direcciones resistentes a cuánticos. Tus monedas están seguras. Inténtalo de nuevo.';
+      'No se pudieron configurar las direcciones de seguridad extra. Tus monedas están a salvo. Inténtalo de nuevo.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1728,7 +1728,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Una billetera estándar no es resistente a la computación cuántica. Puedes actualizarla más tarde.';
+      'Una billetera estándar no tiene la capa extra de seguridad. Puedes actualizarla cuando quieras.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1766,18 +1766,18 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Estas cuentas guardan tus monedas en direcciones seguras contra cuánticos.';
+      'Estas cuentas tienen la capa extra de seguridad (direcciones seguras contra cuánticos).';
 
   @override
   String get accountsStandardIntro =>
-      'Estas cuentas usan direcciones normales. No son seguras contra cuánticos.';
+      'Estas cuentas usan direcciones estándar. Puedes actualizarlas para tener una capa extra de seguridad.';
 
   @override
   String get accountsUpgradeStandard => 'Actualizar a seguro contra cuánticos';
 
   @override
   String get accountsQuantumNotReady =>
-      'Esta billetera aún no tiene direcciones seguras contra cuánticos.';
+      'Esta billetera todavía no tiene sus direcciones seguras contra cuánticos.';
 
   @override
   String get upgradeQuantumReadyNothing =>

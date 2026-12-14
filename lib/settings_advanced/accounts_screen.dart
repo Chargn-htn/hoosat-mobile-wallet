@@ -102,7 +102,8 @@ class AccountsScreen extends ConsumerWidget {
           // a quantum-safe account takes the next free quantum-safe address
           final fresh = await addressNotifier.takeQuantumAccountAddress();
           if (fresh == null) {
-            throw Exception('No quantum-safe address is free right now.');
+            throw Exception(
+                'Could not make another quantum-safe account right now. Please try again in a moment.');
           }
           newAddress = fresh.encoded;
         } else {
@@ -259,6 +260,8 @@ class AccountsScreen extends ConsumerWidget {
               onChanged: (q) =>
                   ref.read(accountsKindProvider.notifier).state = q,
             ),
+          if (qStatus.kind == QuantumStatusKind.unavailable)
+            HsNote(quantumBlockedText(l10n, qStatus.blockedReason)),
           if (hasQuantum)
             HsNote(quantumTab
                 ? l10n.accountsQuantumIntro

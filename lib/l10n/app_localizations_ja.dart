@@ -1571,7 +1571,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'このアドレスは量子コンピューターに耐性があります。一部のウォレットや取引所はまだ送金できません。送金できない場合は、標準アドレスを使ってください。';
+      'このアドレスには追加のセキュリティ層があります。一部のウォレットや取引所はまだこのアドレスに送金できません。支払いが通らない場合は、代わりに標準アドレスをお使いください。';
 
   @override
   String get receiveUseStandard => '代わりに標準アドレスを使う';
@@ -1581,13 +1581,14 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      '標準アドレスは量子コンピューターに耐性がありません。ここに送られたコインは、量子耐性アドレスに移すまで危険にさらされたままです。';
+      '標準アドレスはどこでも使えますが、追加のセキュリティ層はありません。ここで受け取ったコインは、アップグレードするまで標準アドレスに残ります。';
 
   @override
-  String get upgradeQuantumTitle => 'ウォレットを量子耐性にしましょう';
+  String get upgradeQuantumTitle => 'ウォレットのセキュリティを強化しましょう';
 
   @override
-  String get upgradeQuantumCardText => 'コインを量子耐性アドレスに移します。ワンタップで、あとはアプリにおまかせ。';
+  String get upgradeQuantumCardText =>
+      'コインに追加のセキュリティ層を。1回タップするだけで、あとはアプリにおまかせください。';
 
   @override
   String get upgradeQuantumButton => 'アップグレード';
@@ -1600,7 +1601,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'いつか量子コンピューターが、標準アドレスを守る鍵を破るかもしれません。量子耐性アドレスは、破られない新しい種類の鍵を使います。アップグレードすると、コインが標準アドレスからあなた自身の量子耐性アドレスに移されます。';
+      '量子耐性アドレスは、コインに追加のセキュリティ層を加えます。アップグレードすると、コインは標準アドレスからあなた自身の量子耐性アドレスに移されます。これは任意で、その間もコインはずっとあなたの管理下にあります。';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1622,10 +1623,10 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'すべてのコインが量子耐性です。';
+  String get upgradeQuantumAllSafe => 'すべてのコインに追加のセキュリティ層があります。';
 
   @override
-  String get upgradeQuantumDone => '完了しました。コインは量子耐性アドレスに移りました。';
+  String get upgradeQuantumDone => '完了しました。コインに追加のセキュリティ層が加わりました。';
 
   @override
   String get upgradeQuantumMoreOptions => 'その他のオプション';
@@ -1635,18 +1636,18 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'このウォレットは追加の秘密の言葉（パスフレーズ）を使っています。このようなウォレットから作った量子耐性コインは、他の Hoosat ウォレットでは開けないため、アップグレードはできません。コインは安全で、ウォレットはこれまでどおり使えます。量子耐性にするには、新しいウォレットを作ってコインを送ってください。';
+      'このウォレットは追加の秘密の言葉（パスフレーズ）を使っているため、量子耐性アップグレードは利用できません。ほかのHoosatウォレットではそのコインを開けなくなるためです。コインは安全で、ウォレットはこれまでどおり使えます。追加のセキュリティを加えるには、新しいウォレットを作成してコインをそちらに送ってください。';
 
   @override
-  String get upgradeQuantumBlockedViewOnly => 'これは閲覧専用ウォレットです。量子耐性コインは保有できません。';
+  String get upgradeQuantumBlockedViewOnly => 'これは閲覧専用のウォレットなので、アップグレードできません。';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'この古いタイプのウォレットは量子耐性コインを保有できません。新しいウォレットを作ってコインを送ってください。';
+      'この古いタイプのウォレットはアップグレードできません。追加のセキュリティを加えるには、新しいウォレットを作成してコインをそちらに送ってください。';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      '量子耐性アドレスを設定できませんでした。コインは安全です。もう一度お試しください。';
+      '追加のセキュリティ用アドレスを設定できませんでした。コインは安全です。もう一度お試しください。';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1660,7 +1661,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get newStandardWalletAdvanced => '詳細設定：標準ウォレットを作成';
 
   @override
-  String get newStandardWalletNote => '標準ウォレットは量子耐性ではありません。あとでアップグレードできます。';
+  String get newStandardWalletNote =>
+      '標準ウォレットには追加のセキュリティ層がありません。いつでもアップグレードできます。';
 
   @override
   String get upgradeQuantumAccountsNote => '各アカウントは、同じ名前の量子耐性アカウントに移行します。';
@@ -1696,16 +1698,17 @@ class AppLocalizationsJa extends AppLocalizations {
   String get accountsTabStandard => '標準';
 
   @override
-  String get accountsQuantumIntro => 'これらのアカウントは、コインを量子耐性のアドレスで保管します。';
+  String get accountsQuantumIntro => 'これらのアカウントには追加のセキュリティ層があります（量子耐性アドレス）。';
 
   @override
-  String get accountsStandardIntro => 'これらのアカウントは通常のアドレスを使います。量子耐性はありません。';
+  String get accountsStandardIntro =>
+      'これらのアカウントは標準アドレスを使っています。アップグレードすると、追加のセキュリティ層を加えられます。';
 
   @override
   String get accountsUpgradeStandard => '量子耐性にアップグレード';
 
   @override
-  String get accountsQuantumNotReady => 'このウォレットには、まだ量子耐性のアドレスがありません。';
+  String get accountsQuantumNotReady => 'このウォレットには、まだ量子耐性アドレスがありません。';
 
   @override
   String get upgradeQuantumReadyNothing => '量子耐性アドレスの準備ができました。移すものはありませんでした。';

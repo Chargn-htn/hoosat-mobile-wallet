@@ -1595,7 +1595,7 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Ta naslov je kvantno varen. Nekatere denarnice in borze ga še ne morejo plačati. Če plačilo ne uspe, uporabite standardni naslov.';
+      'Ta naslov ima dodatno plast varnosti. Nekatere denarnice in menjalnice nanj še ne morejo pošiljati. Če plačilo ne gre skozi, namesto tega uporabite standardni naslov.';
 
   @override
   String get receiveUseStandard => 'Namesto tega uporabi standardni naslov';
@@ -1605,14 +1605,14 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Standardni naslov ni kvantno varen. Kovanci, poslani sem, ostanejo izpostavljeni, dokler jih ne premaknete na svoj kvantno varen naslov.';
+      'Standardni naslov deluje povsod, vendar nima dodatne plasti varnosti. Kovanci, prejeti tukaj, ostanejo na standardnem naslovu, dokler jih ne nadgradite.';
 
   @override
-  String get upgradeQuantumTitle => 'Naredite denarnico kvantno varno';
+  String get upgradeQuantumTitle => 'Svoji denarnici dodajte dodatno varnost';
 
   @override
   String get upgradeQuantumCardText =>
-      'Premaknite kovance na kvantno varen naslov. En dotik, ostalo opravi aplikacija.';
+      'Svojim kovancem dajte dodatno plast varnosti. En dotik, ostalo opravi aplikacija.';
 
   @override
   String get upgradeQuantumButton => 'Nadgradi';
@@ -1625,7 +1625,7 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Nekega dne bi kvantni računalniki lahko zlomili ključe, ki ščitijo standardne naslove. Kvantno varni naslovi uporabljajo novo vrsto ključa, ki ga ne morejo zlomiti. Nadgradnja premakne vaše kovance s standardnih naslovov na vaš lastni kvantno varen naslov.';
+      'Kvantno varni naslovi vašim kovancem dodajo dodatno plast varnosti. Z nadgradnjo se vaši kovanci premaknejo s standardnih naslovov na vaš lastni kvantno varni naslov. To je izbirno, ves čas pa ohranite nadzor nad svojimi kovanci.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1648,11 +1648,12 @@ class AppLocalizationsSl extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Vsi vaši kovanci so kvantno varni.';
+  String get upgradeQuantumAllSafe =>
+      'Vsi vaši kovanci imajo dodatno plast varnosti.';
 
   @override
   String get upgradeQuantumDone =>
-      'Končano. Vaši kovanci so zdaj na kvantno varnem naslovu.';
+      'Končano. Vaši kovanci imajo zdaj dodatno plast varnosti.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Več možnosti';
@@ -1663,19 +1664,19 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Ta denarnica uporablja dodatno skrivno besedo (geslo). Druge denarnice Hoosat ne morejo odpreti kvantno varnih kovancev iz take denarnice, zato nadgradnja ni na voljo. Vaši kovanci so varni in denarnica deluje kot prej. Če želite biti kvantno varni, ustvarite novo denarnico in vanjo pošljite kovance.';
+      'Ta denarnica uporablja dodatno skrivno besedo (geslo), zato kvantno varna nadgradnja zanjo ni na voljo: druge denarnice Hoosat teh kovancev ne bi mogle odpreti. Vaši kovanci so na varnem, denarnica pa deluje kot prej. Če želite dodati dodatno varnost, ustvarite novo denarnico in vanjo pošljite svoje kovance.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'To je denarnica samo za ogled. Ne more hraniti kvantno varnih kovancev.';
+      'To je denarnica samo za ogled, zato je ni mogoče nadgraditi.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Ta starejša vrsta denarnice ne more hraniti kvantno varnih kovancev. Ustvarite novo denarnico in vanjo pošljite kovance.';
+      'Te starejše vrste denarnice ni mogoče nadgraditi. Če želite dodati dodatno varnost, ustvarite novo denarnico in vanjo pošljite svoje kovance.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Kvantno varnih naslovov ni bilo mogoče nastaviti. Vaši kovanci so varni. Poskusite znova.';
+      'Naslovov za dodatno varnost ni bilo mogoče nastaviti. Vaši kovanci so na varnem. Poskusite znova.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1691,7 +1692,7 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Standardna denarnica ni kvantno varna. Nadgradite jo lahko pozneje.';
+      'Standardna denarnica nima dodatne plasti varnosti. Nadgradite jo lahko kadar koli.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1729,18 +1730,18 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Ti računi hranijo vaše kovance na kvantno varnih naslovih.';
+      'Ti računi imajo dodatno plast varnosti (kvantno varni naslovi).';
 
   @override
   String get accountsStandardIntro =>
-      'Ti računi uporabljajo navadne naslove. Niso kvantno varni.';
+      'Ti računi uporabljajo standardne naslove. Nadgradite jih lahko za dodatno plast varnosti.';
 
   @override
   String get accountsUpgradeStandard => 'Nadgradite na kvantno varno';
 
   @override
   String get accountsQuantumNotReady =>
-      'Ta denarnica še nima kvantno varnih naslovov.';
+      'Ta denarnica še nima svojih kvantno varnih naslovov.';
 
   @override
   String get upgradeQuantumReadyNothing =>

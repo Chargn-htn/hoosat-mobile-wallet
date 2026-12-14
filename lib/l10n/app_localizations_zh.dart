@@ -1543,7 +1543,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      '此地址可抵御量子计算机。部分钱包和交易所暂时还无法向它付款。如果付款不成功，请改用标准地址。';
+      '这个地址带有额外的安全保护。少数钱包和交易所暂时还不能向它转账。如果付款没能成功，请改用标准地址。';
 
   @override
   String get receiveUseStandard => '改用标准地址';
@@ -1553,13 +1553,13 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      '标准地址无法抵御量子计算机。发送到这里的币会一直处于风险中，直到你把它们转到你的抗量子地址。';
+      '标准地址在任何地方都能使用，但没有额外的安全保护。在这里收到的币会一直留在标准地址上，直到你升级它们。';
 
   @override
-  String get upgradeQuantumTitle => '让你的钱包抗量子';
+  String get upgradeQuantumTitle => '为你的钱包增加额外安全保护';
 
   @override
-  String get upgradeQuantumCardText => '把你的币转到抗量子地址。点一下，其余交给应用。';
+  String get upgradeQuantumCardText => '给你的币加上一层额外的安全保护。点一下就行，其余交给应用。';
 
   @override
   String get upgradeQuantumButton => '升级';
@@ -1572,7 +1572,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      '总有一天，量子计算机可能会破解保护标准地址的密钥。抗量子地址使用一种它们无法破解的新型密钥。升级会把你的币从标准地址转到你自己的抗量子地址。';
+      '抗量子地址会为你的币增加一层额外的安全保护。升级会把你的币从标准地址转移到你自己的抗量子地址。升级是可选的，而且整个过程中你始终掌控自己的币。';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1594,10 +1594,10 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => '你所有的币都是抗量子的。';
+  String get upgradeQuantumAllSafe => '你所有的币都有额外的安全保护。';
 
   @override
-  String get upgradeQuantumDone => '完成。你的币现在在你的抗量子地址上。';
+  String get upgradeQuantumDone => '完成。你的币现在有额外的安全保护了。';
 
   @override
   String get upgradeQuantumMoreOptions => '更多选项';
@@ -1607,16 +1607,17 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      '此钱包使用了额外的秘密词（密码短语）。其他 Hoosat 钱包无法打开由这种钱包生成的抗量子币，所以无法升级。你的币是安全的，钱包照常使用。要实现抗量子，请创建新钱包并把币转过去。';
+      '这个钱包使用了额外的秘密词（密码短语），因此无法使用抗量子升级：其他 Hoosat 钱包将无法打开这些币。你的币是安全的，钱包照常使用。想要增加额外的安全保护，请创建一个新钱包，并把你的币转到里面。';
 
   @override
-  String get upgradeQuantumBlockedViewOnly => '这是仅查看钱包，无法持有抗量子币。';
+  String get upgradeQuantumBlockedViewOnly => '这是仅查看钱包，所以无法升级。';
 
   @override
-  String get upgradeQuantumBlockedLegacy => '这种较旧类型的钱包无法持有抗量子币。请创建新钱包并把币转过去。';
+  String get upgradeQuantumBlockedLegacy =>
+      '这种较旧的钱包类型无法升级。想要增加额外的安全保护，请创建一个新钱包，并把你的币转到里面。';
 
   @override
-  String get upgradeQuantumSetupFailed => '无法设置抗量子地址。你的币是安全的。请重试。';
+  String get upgradeQuantumSetupFailed => '无法设置额外安全保护所需的地址。你的币是安全的。请再试一次。';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1630,7 +1631,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get newStandardWalletAdvanced => '高级：创建标准钱包';
 
   @override
-  String get newStandardWalletNote => '标准钱包不是抗量子的。你可以稍后升级。';
+  String get newStandardWalletNote => '标准钱包没有额外的安全保护。你可以随时升级。';
 
   @override
   String get upgradeQuantumAccountsNote => '你的每个账户都会转入一个同名的抗量子账户。';
@@ -1666,10 +1667,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get accountsTabStandard => '标准';
 
   @override
-  String get accountsQuantumIntro => '这些账户把你的币存放在抗量子地址上。';
+  String get accountsQuantumIntro => '这些账户带有额外的安全保护（抗量子地址）。';
 
   @override
-  String get accountsStandardIntro => '这些账户使用普通地址，不具备抗量子能力。';
+  String get accountsStandardIntro => '这些账户使用标准地址。你可以升级它们，获得额外的安全保护。';
 
   @override
   String get accountsUpgradeStandard => '升级为抗量子';

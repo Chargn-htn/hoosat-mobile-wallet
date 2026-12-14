@@ -130,7 +130,9 @@ void main() {
 
   test('the two quantum rules read in plain words', () {
     final tooMany = friendlyError(const TooManyQuantumInputsExceptionStub());
-    expect(tooMany.contains('20'), isTrue);
+    expect(tooMany.contains('Merge your coins'), isTrue);
+    expect(tooMany.toLowerCase().contains('quantum'), isFalse,
+        reason: 'plain words, no jargon');
   });
 
   test('mass of 20 quantum inputs is under the node limit by the real calculator', () {

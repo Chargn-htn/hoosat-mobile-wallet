@@ -1596,7 +1596,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'यह पता क्वांटम कंप्यूटरों से सुरक्षित है। कुछ वॉलेट और एक्सचेंज अभी इस पर भुगतान नहीं कर सकते। अगर भुगतान न हो, तो इसके बजाय मानक पता इस्तेमाल करें।';
+      'इस पते में सुरक्षा की अतिरिक्त परत है। कुछ वॉलेट और एक्सचेंज अभी इस पर नहीं भेज सकते। अगर कोई भुगतान नहीं जाता, तो इसकी जगह स्टैंडर्ड पते का उपयोग करें।';
 
   @override
   String get receiveUseStandard => 'इसके बजाय मानक पता इस्तेमाल करें';
@@ -1606,14 +1606,14 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'मानक पता क्वांटम कंप्यूटरों से सुरक्षित नहीं है। यहाँ भेजे गए सिक्के तब तक जोखिम में रहते हैं जब तक आप उन्हें अपने क्वांटम-सुरक्षित पते पर नहीं ले जाते।';
+      'स्टैंडर्ड पता हर जगह काम करता है, लेकिन उसमें सुरक्षा की अतिरिक्त परत नहीं होती। यहाँ मिले कॉइन आपके अपग्रेड करने तक स्टैंडर्ड पते पर ही रहते हैं।';
 
   @override
-  String get upgradeQuantumTitle => 'अपने वॉलेट को क्वांटम-सुरक्षित बनाएँ';
+  String get upgradeQuantumTitle => 'अपने वॉलेट में अतिरिक्त सुरक्षा जोड़ें';
 
   @override
   String get upgradeQuantumCardText =>
-      'अपने सिक्के क्वांटम-सुरक्षित पते पर ले जाएँ। बस एक टैप, बाकी ऐप कर देगा।';
+      'अपने कॉइन को सुरक्षा की अतिरिक्त परत दें। बस एक टैप, बाकी ऐप कर देगा।';
 
   @override
   String get upgradeQuantumButton => 'अपग्रेड';
@@ -1626,7 +1626,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'किसी दिन क्वांटम कंप्यूटर उन कुंजियों को तोड़ सकते हैं जो मानक पतों की रक्षा करती हैं। क्वांटम-सुरक्षित पते नई तरह की कुंजी इस्तेमाल करते हैं जिसे वे नहीं तोड़ सकते। अपग्रेड आपके सिक्के आपके मानक पतों से आपके अपने क्वांटम-सुरक्षित पते पर ले जाता है।';
+      'क्वांटम-सुरक्षित पते आपके कॉइन में सुरक्षा की अतिरिक्त परत जोड़ते हैं। अपग्रेड करने पर आपके कॉइन आपके स्टैंडर्ड पतों से आपके अपने क्वांटम-सुरक्षित पते पर चले जाते हैं। यह वैकल्पिक है, और पूरे समय आपके कॉइन आपके ही नियंत्रण में रहते हैं।';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1649,11 +1649,12 @@ class AppLocalizationsHi extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'आपके सभी सिक्के क्वांटम-सुरक्षित हैं।';
+  String get upgradeQuantumAllSafe =>
+      'आपके सभी कॉइन में सुरक्षा की अतिरिक्त परत है।';
 
   @override
   String get upgradeQuantumDone =>
-      'हो गया। आपके सिक्के अब आपके क्वांटम-सुरक्षित पते पर हैं।';
+      'हो गया। अब आपके कॉइन में सुरक्षा की अतिरिक्त परत है।';
 
   @override
   String get upgradeQuantumMoreOptions => 'और विकल्प';
@@ -1664,19 +1665,19 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'यह वॉलेट एक अतिरिक्त गुप्त शब्द (पासफ़्रेज़) इस्तेमाल करता है। दूसरे Hoosat वॉलेट ऐसे वॉलेट से बने क्वांटम-सुरक्षित सिक्के नहीं खोल सकते, इसलिए अपग्रेड उपलब्ध नहीं है। आपके सिक्के सुरक्षित हैं और वॉलेट पहले की तरह काम करता है। क्वांटम-सुरक्षित होने के लिए नया वॉलेट बनाएँ और अपने सिक्के उसमें भेजें।';
+      'यह वॉलेट एक अतिरिक्त गुप्त शब्द (पासफ़्रेज़) का उपयोग करता है, इसलिए इसके लिए क्वांटम-सुरक्षित अपग्रेड उपलब्ध नहीं है: दूसरे Hoosat वॉलेट उन कॉइन को खोल नहीं पाएँगे। आपके कॉइन सुरक्षित हैं और वॉलेट पहले की तरह काम करता है। अतिरिक्त सुरक्षा जोड़ने के लिए नया वॉलेट बनाएँ और अपने कॉइन उसमें भेजें।';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'यह सिर्फ़ देखने वाला वॉलेट है। इसमें क्वांटम-सुरक्षित सिक्के नहीं रखे जा सकते।';
+      'यह केवल-देखने वाला वॉलेट है, इसलिए इसे अपग्रेड नहीं किया जा सकता।';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'इस पुराने प्रकार के वॉलेट में क्वांटम-सुरक्षित सिक्के नहीं रखे जा सकते। नया वॉलेट बनाएँ और अपने सिक्के उसमें भेजें।';
+      'इस पुराने प्रकार के वॉलेट को अपग्रेड नहीं किया जा सकता। अतिरिक्त सुरक्षा जोड़ने के लिए नया वॉलेट बनाएँ और अपने कॉइन उसमें भेजें।';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'क्वांटम-सुरक्षित पते सेट नहीं हो सके। आपके सिक्के सुरक्षित हैं। कृपया फिर कोशिश करें।';
+      'अतिरिक्त सुरक्षा के पते सेट अप नहीं हो सके। आपके कॉइन सुरक्षित हैं। कृपया फिर से कोशिश करें।';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1691,7 +1692,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'मानक वॉलेट क्वांटम-सुरक्षित नहीं होता। आप इसे बाद में अपग्रेड कर सकते हैं।';
+      'स्टैंडर्ड वॉलेट में सुरक्षा की अतिरिक्त परत नहीं होती। आप इसे कभी भी अपग्रेड कर सकते हैं।';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1730,18 +1731,18 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'ये खाते आपके कॉइन क्वांटम-सुरक्षित पतों पर रखते हैं।';
+      'इन खातों में सुरक्षा की अतिरिक्त परत है (क्वांटम-सुरक्षित पते)।';
 
   @override
   String get accountsStandardIntro =>
-      'ये खाते सामान्य पतों का उपयोग करते हैं। ये क्वांटम-सुरक्षित नहीं हैं।';
+      'ये खाते स्टैंडर्ड पतों का उपयोग करते हैं। सुरक्षा की अतिरिक्त परत के लिए आप इन्हें अपग्रेड कर सकते हैं।';
 
   @override
   String get accountsUpgradeStandard => 'क्वांटम-सुरक्षित में अपग्रेड करें';
 
   @override
   String get accountsQuantumNotReady =>
-      'इस वॉलेट में अभी कोई क्वांटम-सुरक्षित पता नहीं है।';
+      'इस वॉलेट में अभी तक इसके क्वांटम-सुरक्षित पते नहीं हैं।';
 
   @override
   String get upgradeQuantumReadyNothing =>

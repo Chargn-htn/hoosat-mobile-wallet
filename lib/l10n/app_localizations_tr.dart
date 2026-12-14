@@ -1613,7 +1613,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Bu adres kuantum güvenlidir. Bazı cüzdanlar ve borsalar henüz bu adrese ödeme yapamıyor. Bir ödeme geçmezse standart bir adres kullanın.';
+      'Bu adreste ek bir güvenlik katmanı var. Bazı cüzdanlar ve borsalar henüz bu adrese gönderemiyor. Bir ödeme gitmezse bunun yerine standart bir adres kullanın.';
 
   @override
   String get receiveUseStandard => 'Bunun yerine standart adres kullan';
@@ -1623,14 +1623,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Standart adres kuantum güvenli değildir. Buraya gönderilen paralar, kuantum güvenli adresinize taşıyana kadar risk altında kalır.';
+      'Standart adres her yerde çalışır, ancak ek güvenlik katmanı yoktur. Buraya gelen paralar, siz yükseltene kadar standart adreste kalır.';
 
   @override
-  String get upgradeQuantumTitle => 'Cüzdanınızı kuantum güvenli yapın';
+  String get upgradeQuantumTitle => 'Cüzdanınıza ek güvenlik ekleyin';
 
   @override
   String get upgradeQuantumCardText =>
-      'Paralarınızı kuantum güvenli bir adrese taşıyın. Tek dokunuş, gerisini uygulama yapar.';
+      'Paralarınıza ek bir güvenlik katmanı kazandırın. Tek dokunuş yeter, gerisini uygulama yapar.';
 
   @override
   String get upgradeQuantumButton => 'Yükselt';
@@ -1643,7 +1643,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Bir gün kuantum bilgisayarlar standart adresleri koruyan anahtarları kırabilir. Kuantum güvenli adresler, kırılamayan yeni tür bir anahtar kullanır. Yükseltme, paralarınızı standart adreslerinizden kendi kuantum güvenli adresinize taşır.';
+      'Kuantum güvenli adresler paralarınıza ek bir güvenlik katmanı ekler. Yükseltme, paralarınızı standart adreslerinizden size ait kuantum güvenli adrese taşır. İsteğe bağlıdır ve bu sürede paralarınızın kontrolü her zaman sizde kalır.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1666,11 +1666,12 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Tüm paralarınız kuantum güvenli.';
+  String get upgradeQuantumAllSafe =>
+      'Tüm paralarınızda ek güvenlik katmanı var.';
 
   @override
   String get upgradeQuantumDone =>
-      'Tamam. Paralarınız artık kuantum güvenli adresinizde.';
+      'Tamamlandı. Paralarınızda artık ek güvenlik katmanı var.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Daha fazla seçenek';
@@ -1681,19 +1682,19 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Bu cüzdan fazladan bir gizli sözcük (parola ifadesi) kullanıyor. Diğer Hoosat cüzdanları, böyle bir cüzdandan oluşturulan kuantum güvenli paraları açamaz, bu yüzden yükseltme kullanılamaz. Paralarınız güvende ve cüzdan eskisi gibi çalışır. Kuantum güvenli olmak için yeni bir cüzdan oluşturun ve paralarınızı ona gönderin.';
+      'Bu cüzdan ek bir gizli sözcük (parola ifadesi) kullanıyor, bu yüzden kuantum güvenli yükseltme bu cüzdan için kullanılamıyor: diğer Hoosat cüzdanları bu paraları açamazdı. Paralarınız güvende ve cüzdan eskisi gibi çalışıyor. Ek güvenliği eklemek için yeni bir cüzdan oluşturun ve paralarınızı oraya gönderin.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Bu yalnızca görüntüleme cüzdanıdır. Kuantum güvenli para tutamaz.';
+      'Bu salt görüntüleme cüzdanı olduğu için yükseltilemez.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Bu eski tür cüzdan kuantum güvenli para tutamaz. Yeni bir cüzdan oluşturun ve paralarınızı ona gönderin.';
+      'Bu eski tür cüzdan yükseltilemez. Ek güvenliği eklemek için yeni bir cüzdan oluşturun ve paralarınızı oraya gönderin.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Kuantum güvenli adresler kurulamadı. Paralarınız güvende. Lütfen tekrar deneyin.';
+      'Ek güvenlik adresleri kurulamadı. Paralarınız güvende. Lütfen tekrar deneyin.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1708,7 +1709,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Standart cüzdan kuantum güvenli değildir. Daha sonra yükseltebilirsiniz.';
+      'Standart cüzdanda ek güvenlik katmanı yoktur. İstediğiniz zaman yükseltebilirsiniz.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1746,18 +1747,18 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Bu hesaplar paralarınızı kuantum güvenli adreslerde tutar.';
+      'Bu hesaplarda ek güvenlik katmanı var (kuantum güvenli adresler).';
 
   @override
   String get accountsStandardIntro =>
-      'Bu hesaplar sıradan adresler kullanır. Kuantum güvenli değildirler.';
+      'Bu hesaplar standart adresler kullanıyor. Ek bir güvenlik katmanı için bunları yükseltebilirsiniz.';
 
   @override
   String get accountsUpgradeStandard => 'Kuantum güvenliye yükseltin';
 
   @override
   String get accountsQuantumNotReady =>
-      'Bu cüzdanda henüz kuantum güvenli adres yok.';
+      'Bu cüzdanın henüz kuantum güvenli adresleri yok.';
 
   @override
   String get upgradeQuantumReadyNothing =>

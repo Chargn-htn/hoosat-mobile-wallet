@@ -1618,7 +1618,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Questo indirizzo è resistente ai computer quantistici. Alcuni wallet ed exchange non possono ancora pagarlo. Se un pagamento non va a buon fine, usa un indirizzo standard.';
+      'Questo indirizzo ha il livello extra di sicurezza. Alcuni wallet e exchange non possono ancora inviarvi fondi. Se un pagamento non va a buon fine, usa un indirizzo standard.';
 
   @override
   String get receiveUseStandard => 'Usa invece un indirizzo standard';
@@ -1628,15 +1628,14 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Un indirizzo standard non è resistente ai computer quantistici. Le monete inviate qui restano esposte finché non le sposti sul tuo indirizzo resistente ai quantistici.';
+      'Un indirizzo standard funziona ovunque, ma non ha il livello extra di sicurezza. Le monete ricevute qui restano su un indirizzo standard finché non le aggiorni.';
 
   @override
-  String get upgradeQuantumTitle =>
-      'Rendi il tuo wallet resistente ai quantistici';
+  String get upgradeQuantumTitle => 'Aggiungi sicurezza extra al tuo wallet';
 
   @override
   String get upgradeQuantumCardText =>
-      'Sposta le tue monete su un indirizzo resistente ai quantistici. Un tocco, al resto pensa l\'app.';
+      'Dai alle tue monete un livello extra di sicurezza. Un tocco e l\'app fa il resto.';
 
   @override
   String get upgradeQuantumButton => 'Aggiorna';
@@ -1649,7 +1648,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Un giorno i computer quantistici potrebbero violare le chiavi che proteggono gli indirizzi standard. Gli indirizzi resistenti ai quantistici usano un nuovo tipo di chiave che non possono violare. L\'aggiornamento sposta le tue monete dai tuoi indirizzi standard al tuo indirizzo resistente ai quantistici.';
+      'Gli indirizzi resistenti ai quantistici aggiungono un livello extra di sicurezza alle tue monete. L\'aggiornamento sposta le tue monete dai tuoi indirizzi standard al tuo indirizzo resistente ai quantistici. È facoltativo e mantieni sempre il controllo delle tue monete.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1673,11 +1672,11 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Tutte le tue monete sono resistenti ai quantistici.';
+      'Tutte le tue monete hanno il livello extra di sicurezza.';
 
   @override
   String get upgradeQuantumDone =>
-      'Fatto. Le tue monete sono ora sul tuo indirizzo resistente ai quantistici.';
+      'Fatto. Ora le tue monete hanno il livello extra di sicurezza.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Altre opzioni';
@@ -1688,19 +1687,19 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Questo wallet usa una parola segreta in più (una passphrase). Gli altri wallet Hoosat non possono aprire le monete resistenti ai quantistici create da un wallet così, quindi l\'aggiornamento non è disponibile. Le tue monete sono al sicuro e il wallet funziona come prima. Per diventare resistente ai quantistici, crea un nuovo wallet e inviaci le tue monete.';
+      'Questo wallet usa una parola segreta aggiuntiva (una passphrase), quindi l\'aggiornamento resistente ai quantistici non è disponibile: altri wallet Hoosat non potrebbero aprire quelle monete. Le tue monete sono al sicuro e il wallet funziona come prima. Per aggiungere la sicurezza extra, crea un nuovo wallet e invia le tue monete al suo interno.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Questo è un wallet di sola lettura. Non può contenere monete resistenti ai quantistici.';
+      'Questo è un wallet di sola visualizzazione, quindi non può essere aggiornato.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Questo tipo di wallet più vecchio non può contenere monete resistenti ai quantistici. Crea un nuovo wallet e inviaci le tue monete.';
+      'Questo tipo di wallet più datato non può essere aggiornato. Per aggiungere la sicurezza extra, crea un nuovo wallet e invia le tue monete al suo interno.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Impossibile configurare gli indirizzi resistenti ai quantistici. Le tue monete sono al sicuro. Riprova.';
+      'Impossibile configurare gli indirizzi per la sicurezza extra. Le tue monete sono al sicuro. Riprova.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1716,7 +1715,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Un wallet standard non è resistente ai quantistici. Potrai aggiornarlo più tardi.';
+      'Un wallet standard non ha il livello extra di sicurezza. Puoi aggiornarlo quando vuoi.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1754,18 +1753,18 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Questi account tengono le tue monete su indirizzi resistenti ai quantistici.';
+      'Questi account hanno il livello extra di sicurezza (indirizzi resistenti ai quantistici).';
 
   @override
   String get accountsStandardIntro =>
-      'Questi account usano indirizzi normali. Non sono resistenti ai quantistici.';
+      'Questi account usano indirizzi standard. Puoi aggiornarli per avere un livello extra di sicurezza.';
 
   @override
   String get accountsUpgradeStandard => 'Passa alla resistenza ai quantistici';
 
   @override
   String get accountsQuantumNotReady =>
-      'Questo wallet non ha ancora indirizzi resistenti ai quantistici.';
+      'Questo wallet non ha ancora i suoi indirizzi resistenti ai quantistici.';
 
   @override
   String get upgradeQuantumReadyNothing =>

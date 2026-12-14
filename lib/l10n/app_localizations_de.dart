@@ -1619,7 +1619,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Diese Adresse ist quantensicher. Einige Wallets und Börsen können sie noch nicht bezahlen. Wenn eine Zahlung nicht klappt, nutze stattdessen eine Standardadresse.';
+      'Diese Adresse hat die zusätzliche Sicherheitsebene. Einige Wallets und Börsen können noch nicht an sie senden. Wenn eine Zahlung nicht durchgeht, nutze stattdessen eine Standard-Adresse.';
 
   @override
   String get receiveUseStandard => 'Stattdessen Standardadresse verwenden';
@@ -1629,14 +1629,14 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Eine Standardadresse ist nicht quantensicher. Coins, die hierher gesendet werden, bleiben ungeschützt, bis du sie auf deine quantensichere Adresse verschiebst.';
+      'Eine Standard-Adresse funktioniert überall, hat aber nicht die zusätzliche Sicherheitsebene. Coins, die hier eingehen, bleiben auf einer Standard-Adresse, bis du sie aktualisierst.';
 
   @override
-  String get upgradeQuantumTitle => 'Mache dein Wallet quantensicher';
+  String get upgradeQuantumTitle => 'Mehr Sicherheit für dein Wallet';
 
   @override
   String get upgradeQuantumCardText =>
-      'Verschiebe deine Coins auf eine quantensichere Adresse. Ein Tipp, den Rest erledigt die App.';
+      'Gib deinen Coins eine zusätzliche Sicherheitsebene. Ein Tipp, den Rest erledigt die App.';
 
   @override
   String get upgradeQuantumButton => 'Upgrade';
@@ -1649,7 +1649,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Eines Tages könnten Quantencomputer die Schlüssel knacken, die Standardadressen schützen. Quantensichere Adressen nutzen eine neue Art von Schlüssel, die sie nicht knacken können. Beim Upgrade werden deine Coins von deinen Standardadressen auf deine eigene quantensichere Adresse verschoben.';
+      'Quantensichere Adressen fügen deinen Coins eine zusätzliche Sicherheitsebene hinzu. Beim Upgrade werden deine Coins von deinen Standard-Adressen auf deine eigene quantensichere Adresse verschoben. Es ist freiwillig, und du behältst die ganze Zeit die Kontrolle über deine Coins.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1672,11 +1672,12 @@ class AppLocalizationsDe extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Alle deine Coins sind quantensicher.';
+  String get upgradeQuantumAllSafe =>
+      'Alle deine Coins haben die zusätzliche Sicherheitsebene.';
 
   @override
   String get upgradeQuantumDone =>
-      'Fertig. Deine Coins liegen jetzt auf deiner quantensicheren Adresse.';
+      'Fertig. Deine Coins haben jetzt die zusätzliche Sicherheitsebene.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Weitere Optionen';
@@ -1687,19 +1688,19 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Dieses Wallet nutzt ein zusätzliches geheimes Wort (eine Passphrase). Andere Hoosat-Wallets können quantensichere Coins aus einem solchen Wallet nicht öffnen, daher ist das Upgrade hier nicht verfügbar. Deine Coins sind sicher und das Wallet funktioniert wie bisher. Um quantensicher zu werden, erstelle ein neues Wallet und sende deine Coins dorthin.';
+      'Dieses Wallet verwendet ein zusätzliches geheimes Wort (eine Passphrase), daher ist das quantensichere Upgrade dafür nicht verfügbar: Andere Hoosat-Wallets könnten diese Coins nicht öffnen. Deine Coins sind sicher und das Wallet funktioniert wie bisher. Für die zusätzliche Sicherheit erstelle ein neues Wallet und sende deine Coins dorthin.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Dies ist ein reines Ansichts-Wallet. Es kann keine quantensicheren Coins halten.';
+      'Das ist ein reines Ansichts-Wallet und kann daher nicht aktualisiert werden.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Dieser ältere Wallet-Typ kann keine quantensicheren Coins halten. Erstelle ein neues Wallet und sende deine Coins dorthin.';
+      'Diese ältere Wallet-Art kann nicht aktualisiert werden. Für die zusätzliche Sicherheit erstelle ein neues Wallet und sende deine Coins dorthin.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Die quantensicheren Adressen konnten nicht eingerichtet werden. Deine Coins sind sicher. Bitte versuche es erneut.';
+      'Die Adressen für die zusätzliche Sicherheit konnten nicht eingerichtet werden. Deine Coins sind sicher. Bitte versuche es erneut.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1716,7 +1717,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Ein Standard-Wallet ist nicht quantensicher. Du kannst es später upgraden.';
+      'Ein Standard-Wallet hat nicht die zusätzliche Sicherheitsebene. Du kannst es jederzeit aktualisieren.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1754,11 +1755,11 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Diese Konten halten deine Coins auf quantensicheren Adressen.';
+      'Diese Konten haben die zusätzliche Sicherheitsebene (quantensichere Adressen).';
 
   @override
   String get accountsStandardIntro =>
-      'Diese Konten nutzen normale Adressen. Sie sind nicht quantensicher.';
+      'Diese Konten verwenden Standard-Adressen. Du kannst sie für eine zusätzliche Sicherheitsebene aktualisieren.';
 
   @override
   String get accountsUpgradeStandard => 'Auf quantensicher upgraden';

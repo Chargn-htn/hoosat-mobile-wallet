@@ -1574,7 +1574,7 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'הכתובת הזו חסינה מפני מחשבים קוונטיים. כמה ארנקים ובורסות עדיין לא יכולים לשלם אליה. אם תשלום לא עובר, השתמשו בכתובת רגילה.';
+      'לכתובת הזו יש שכבת אבטחה נוספת. כמה ארנקים ובורסות עדיין לא יכולים לשלוח אליה. אם תשלום לא עובר, השתמשו בכתובת רגילה במקום.';
 
   @override
   String get receiveUseStandard => 'השתמש בכתובת רגילה במקום';
@@ -1584,14 +1584,14 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'כתובת רגילה אינה חסינה מפני מחשבים קוונטיים. מטבעות שנשלחים אליה נשארים חשופים עד שתעבירו אותם לכתובת החסינה לקוונטים שלכם.';
+      'כתובת רגילה עובדת בכל מקום, אבל אין לה שכבת אבטחה נוספת. מטבעות שמתקבלים כאן נשארים בכתובת רגילה עד שתשדרגו אותם.';
 
   @override
-  String get upgradeQuantumTitle => 'הפכו את הארנק שלכם לחסין קוונטים';
+  String get upgradeQuantumTitle => 'הוסיפו אבטחה נוספת לארנק שלכם';
 
   @override
   String get upgradeQuantumCardText =>
-      'העבירו את המטבעות שלכם לכתובת חסינה לקוונטים. הקשה אחת, והאפליקציה עושה את השאר.';
+      'תנו למטבעות שלכם שכבת אבטחה נוספת. לחיצה אחת, והאפליקציה עושה את השאר.';
 
   @override
   String get upgradeQuantumButton => 'שדרג';
@@ -1604,7 +1604,7 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'יום אחד מחשבים קוונטיים עלולים לשבור את המפתחות שמגנים על כתובות רגילות. כתובות חסינות קוונטים משתמשות בסוג חדש של מפתח שאי אפשר לשבור. השדרוג מעביר את המטבעות שלכם מהכתובות הרגילות לכתובת החסינה לקוונטים שלכם.';
+      'כתובות חסינות קוונטים מוסיפות שכבת אבטחה נוספת למטבעות שלכם. השדרוג מעביר את המטבעות שלכם מהכתובות הרגילות לכתובת החסינה קוונטים שלכם. זה אופציונלי, ואתם שולטים במטבעות שלכם כל הזמן.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1627,11 +1627,11 @@ class AppLocalizationsHe extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'כל המטבעות שלכם חסינים לקוונטים.';
+  String get upgradeQuantumAllSafe => 'לכל המטבעות שלכם יש שכבת אבטחה נוספת.';
 
   @override
   String get upgradeQuantumDone =>
-      'הסתיים. המטבעות שלכם נמצאים עכשיו בכתובת החסינה לקוונטים.';
+      'בוצע. למטבעות שלכם יש עכשיו שכבת אבטחה נוספת.';
 
   @override
   String get upgradeQuantumMoreOptions => 'אפשרויות נוספות';
@@ -1641,19 +1641,19 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'הארנק הזה משתמש במילה סודית נוספת (ביטוי סיסמה). ארנקי Hoosat אחרים לא יכולים לפתוח מטבעות חסיני קוונטים שנוצרו מארנק כזה, ולכן השדרוג אינו זמין. המטבעות שלכם בטוחים והארנק עובד כמו קודם. כדי להיות חסינים לקוונטים, צרו ארנק חדש ושלחו אליו את המטבעות.';
+      'הארנק הזה משתמש במילה סודית נוספת (ביטוי סיסמה), ולכן שדרוג חסין קוונטים אינו זמין עבורו: ארנקי Hoosat אחרים לא יוכלו לפתוח את המטבעות האלה. המטבעות שלכם בטוחים והארנק עובד כמו קודם. כדי להוסיף את האבטחה הנוספת, צרו ארנק חדש ושלחו אליו את המטבעות שלכם.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'זה ארנק לצפייה בלבד. הוא לא יכול להחזיק מטבעות חסיני קוונטים.';
+      'זהו ארנק לצפייה בלבד, ולכן אי אפשר לשדרג אותו.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'סוג ארנק ישן זה לא יכול להחזיק מטבעות חסיני קוונטים. צרו ארנק חדש ושלחו אליו את המטבעות.';
+      'אי אפשר לשדרג את סוג הארנק הישן הזה. כדי להוסיף את האבטחה הנוספת, צרו ארנק חדש ושלחו אליו את המטבעות שלכם.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'לא ניתן היה להגדיר את הכתובות החסינות לקוונטים. המטבעות שלכם בטוחים. נסו שוב.';
+      'לא ניתן היה להגדיר את כתובות האבטחה הנוספת. המטבעות שלכם בטוחים. נסו שוב.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1668,7 +1668,7 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'ארנק רגיל אינו חסין קוונטים. אפשר לשדרג אותו אחר כך.';
+      'לארנק רגיל אין שכבת אבטחה נוספת. אפשר לשדרג אותו בכל עת.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1706,18 +1706,18 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'החשבונות האלה שומרים את המטבעות שלכם בכתובות חסינות קוונטים.';
+      'לחשבונות האלה יש שכבת אבטחה נוספת (כתובות חסינות קוונטים).';
 
   @override
   String get accountsStandardIntro =>
-      'החשבונות האלה משתמשים בכתובות רגילות. הם אינם חסינים קוונטים.';
+      'החשבונות האלה משתמשים בכתובות רגילות. אפשר לשדרג אותם כדי לקבל שכבת אבטחה נוספת.';
 
   @override
   String get accountsUpgradeStandard => 'שדרגו לחסין קוונטים';
 
   @override
   String get accountsQuantumNotReady =>
-      'בארנק הזה עדיין אין כתובות חסינות קוונטים.';
+      'לארנק הזה עדיין אין כתובות חסינות קוונטים.';
 
   @override
   String get upgradeQuantumReadyNothing =>

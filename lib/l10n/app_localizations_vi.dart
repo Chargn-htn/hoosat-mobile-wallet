@@ -1593,7 +1593,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Địa chỉ này an toàn trước máy tính lượng tử. Một số ví và sàn chưa thể thanh toán đến địa chỉ này. Nếu giao dịch không được, hãy dùng địa chỉ tiêu chuẩn.';
+      'Địa chỉ này có thêm một lớp bảo mật. Một số ví và sàn chưa thể gửi đến địa chỉ này. Nếu giao dịch không thành công, hãy dùng địa chỉ tiêu chuẩn.';
 
   @override
   String get receiveUseStandard => 'Dùng địa chỉ tiêu chuẩn';
@@ -1603,14 +1603,14 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Địa chỉ tiêu chuẩn không an toàn trước máy tính lượng tử. Xu gửi đến đây vẫn bị lộ cho đến khi bạn chuyển chúng sang địa chỉ an toàn lượng tử của mình.';
+      'Địa chỉ tiêu chuẩn dùng được ở mọi nơi nhưng không có thêm lớp bảo mật. Coin nhận ở đây sẽ nằm ở địa chỉ tiêu chuẩn cho đến khi bạn nâng cấp.';
 
   @override
-  String get upgradeQuantumTitle => 'Làm cho ví của bạn an toàn lượng tử';
+  String get upgradeQuantumTitle => 'Thêm bảo mật cho ví của bạn';
 
   @override
   String get upgradeQuantumCardText =>
-      'Chuyển xu của bạn sang địa chỉ an toàn lượng tử. Chỉ một chạm, ứng dụng sẽ lo phần còn lại.';
+      'Cho coin của bạn thêm một lớp bảo mật. Chỉ một lần chạm, phần còn lại để ứng dụng lo.';
 
   @override
   String get upgradeQuantumButton => 'Nâng cấp';
@@ -1623,7 +1623,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Một ngày nào đó, máy tính lượng tử có thể phá được các khóa bảo vệ địa chỉ tiêu chuẩn. Địa chỉ an toàn lượng tử dùng loại khóa mới mà chúng không phá được. Nâng cấp sẽ chuyển xu của bạn từ các địa chỉ tiêu chuẩn sang địa chỉ an toàn lượng tử của riêng bạn.';
+      'Địa chỉ an toàn lượng tử thêm một lớp bảo mật cho coin của bạn. Khi nâng cấp, coin của bạn được chuyển từ các địa chỉ tiêu chuẩn sang địa chỉ an toàn lượng tử của riêng bạn. Việc này là tùy chọn, và bạn luôn nắm quyền kiểm soát coin của mình.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1646,11 +1646,12 @@ class AppLocalizationsVi extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Tất cả xu của bạn đều an toàn lượng tử.';
+  String get upgradeQuantumAllSafe =>
+      'Tất cả coin của bạn đều có thêm lớp bảo mật.';
 
   @override
   String get upgradeQuantumDone =>
-      'Xong. Xu của bạn hiện đã ở địa chỉ an toàn lượng tử.';
+      'Xong rồi. Coin của bạn giờ đã có thêm lớp bảo mật.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Thêm tùy chọn';
@@ -1661,19 +1662,19 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Ví này dùng thêm một từ bí mật (cụm mật khẩu). Các ví Hoosat khác không thể mở xu an toàn lượng tử tạo từ ví như vậy, nên không thể nâng cấp. Xu của bạn vẫn an toàn và ví hoạt động như trước. Để an toàn lượng tử, hãy tạo ví mới và gửi xu sang đó.';
+      'Ví này dùng thêm một từ bí mật (cụm mật khẩu) nên không thể nâng cấp an toàn lượng tử: các ví Hoosat khác sẽ không mở được số coin đó. Coin của bạn vẫn an toàn và ví hoạt động như trước. Để thêm bảo mật, hãy tạo một ví mới và gửi coin của bạn sang đó.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Đây là ví chỉ xem. Nó không thể chứa xu an toàn lượng tử.';
+      'Đây là ví chỉ xem nên không thể nâng cấp.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Loại ví cũ này không thể chứa xu an toàn lượng tử. Hãy tạo ví mới và gửi xu sang đó.';
+      'Loại ví cũ này không thể nâng cấp. Để thêm bảo mật, hãy tạo một ví mới và gửi coin của bạn sang đó.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Không thể thiết lập địa chỉ an toàn lượng tử. Xu của bạn vẫn an toàn. Vui lòng thử lại.';
+      'Không thể thiết lập các địa chỉ bảo mật bổ sung. Coin của bạn vẫn an toàn. Vui lòng thử lại.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1688,7 +1689,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Ví tiêu chuẩn không an toàn lượng tử. Bạn có thể nâng cấp sau.';
+      'Ví tiêu chuẩn không có thêm lớp bảo mật. Bạn có thể nâng cấp bất cứ lúc nào.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1726,18 +1727,18 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Các tài khoản này giữ coin của bạn trên địa chỉ an toàn lượng tử.';
+      'Các tài khoản này có thêm lớp bảo mật (địa chỉ an toàn lượng tử).';
 
   @override
   String get accountsStandardIntro =>
-      'Các tài khoản này dùng địa chỉ thông thường. Chúng không an toàn lượng tử.';
+      'Các tài khoản này dùng địa chỉ tiêu chuẩn. Bạn có thể nâng cấp để có thêm một lớp bảo mật.';
 
   @override
   String get accountsUpgradeStandard => 'Nâng cấp lên an toàn lượng tử';
 
   @override
   String get accountsQuantumNotReady =>
-      'Ví này chưa có địa chỉ an toàn lượng tử.';
+      'Ví này chưa có các địa chỉ an toàn lượng tử.';
 
   @override
   String get upgradeQuantumReadyNothing =>

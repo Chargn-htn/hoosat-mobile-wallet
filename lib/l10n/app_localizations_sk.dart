@@ -1601,7 +1601,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Táto adresa je kvantovo bezpečná. Niektoré peňaženky a burzy na ňu zatiaľ nevedia platiť. Ak platba neprejde, použite namiesto nej štandardnú adresu.';
+      'Táto adresa má ďalšiu vrstvu zabezpečenia. Niektoré peňaženky a burzy na ňu zatiaľ nemôžu posielať. Ak platba neprejde, použite namiesto nej štandardnú adresu.';
 
   @override
   String get receiveUseStandard => 'Použiť namiesto toho štandardnú adresu';
@@ -1611,15 +1611,15 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Štandardná adresa nie je kvantovo bezpečná. Mince poslané sem zostávajú ohrozené, kým ich nepresuniete na svoju kvantovo bezpečnú adresu.';
+      'Štandardná adresa funguje všade, ale nemá ďalšiu vrstvu zabezpečenia. Mince prijaté sem zostanú na štandardnej adrese, kým ich nevylepšíte.';
 
   @override
   String get upgradeQuantumTitle =>
-      'Zabezpečte peňaženku proti kvantovým počítačom';
+      'Pridajte svojej peňaženke ďalšie zabezpečenie';
 
   @override
   String get upgradeQuantumCardText =>
-      'Presuňte svoje mince na kvantovo bezpečnú adresu. Jedno ťuknutie a zvyšok urobí aplikácia.';
+      'Dopriajte svojim minciam ďalšiu vrstvu zabezpečenia. Jedno ťuknutie a zvyšok urobí aplikácia.';
 
   @override
   String get upgradeQuantumButton => 'Upgradovať';
@@ -1632,7 +1632,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Jedného dňa by kvantové počítače mohli prelomiť kľúče, ktoré chránia štandardné adresy. Kvantovo bezpečné adresy používajú nový druh kľúča, ktorý prelomiť nemožno. Upgrade presunie vaše mince zo štandardných adries na vašu vlastnú kvantovo bezpečnú adresu.';
+      'Kvantovo bezpečné adresy pridávajú vašim minciam ďalšiu vrstvu zabezpečenia. Vylepšením sa vaše mince presunú zo štandardných adries na vašu vlastnú kvantovo bezpečnú adresu. Je to dobrovoľné a svoje mince máte celý čas pod kontrolou.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1655,11 +1655,12 @@ class AppLocalizationsSk extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Všetky vaše mince sú kvantovo bezpečné.';
+  String get upgradeQuantumAllSafe =>
+      'Všetky vaše mince majú ďalšiu vrstvu zabezpečenia.';
 
   @override
   String get upgradeQuantumDone =>
-      'Hotovo. Vaše mince sú teraz na kvantovo bezpečnej adrese.';
+      'Hotovo. Vaše mince majú teraz ďalšiu vrstvu zabezpečenia.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Ďalšie možnosti';
@@ -1670,19 +1671,19 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Táto peňaženka používa ďalšie tajné slovo (heslovú frázu). Iné peňaženky Hoosat nevedia otvoriť kvantovo bezpečné mince z takejto peňaženky, preto upgrade nie je dostupný. Vaše mince sú v bezpečí a peňaženka funguje ako predtým. Ak chcete byť kvantovo bezpeční, vytvorte novú peňaženku a pošlite do nej svoje mince.';
+      'Táto peňaženka používa navyše tajné slovo (prístupovú frázu), takže kvantovo bezpečné vylepšenie pre ňu nie je dostupné: iné peňaženky Hoosat by tieto mince nedokázali otvoriť. Vaše mince sú v bezpečí a peňaženka funguje ako predtým. Ak chcete pridať ďalšie zabezpečenie, vytvorte novú peňaženku a pošlite do nej svoje mince.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Toto je peňaženka iba na zobrazenie. Nemôže obsahovať kvantovo bezpečné mince.';
+      'Toto je peňaženka len na prezeranie, preto ju nemožno vylepšiť.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Tento starší typ peňaženky nemôže obsahovať kvantovo bezpečné mince. Vytvorte novú peňaženku a pošlite do nej svoje mince.';
+      'Tento starší typ peňaženky nemožno vylepšiť. Ak chcete pridať ďalšie zabezpečenie, vytvorte novú peňaženku a pošlite do nej svoje mince.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Kvantovo bezpečné adresy sa nepodarilo nastaviť. Vaše mince sú v bezpečí. Skúste to prosím znova.';
+      'Adresy pre ďalšie zabezpečenie sa nepodarilo nastaviť. Vaše mince sú v bezpečí. Skúste to, prosím, znova.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1698,7 +1699,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Štandardná peňaženka nie je kvantovo bezpečná. Môžete ju upgradovať neskôr.';
+      'Štandardná peňaženka nemá ďalšiu vrstvu zabezpečenia. Môžete ju vylepšiť kedykoľvek.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1736,18 +1737,18 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Tieto účty držia vaše mince na kvantovo bezpečných adresách.';
+      'Tieto účty majú ďalšiu vrstvu zabezpečenia (kvantovo bezpečné adresy).';
 
   @override
   String get accountsStandardIntro =>
-      'Tieto účty používajú bežné adresy. Nie sú kvantovo bezpečné.';
+      'Tieto účty používajú štandardné adresy. Môžete ich vylepšiť a získať ďalšiu vrstvu zabezpečenia.';
 
   @override
   String get accountsUpgradeStandard => 'Prejsť na kvantovo bezpečné';
 
   @override
   String get accountsQuantumNotReady =>
-      'Táto peňaženka zatiaľ nemá žiadne kvantovo bezpečné adresy.';
+      'Táto peňaženka zatiaľ nemá svoje kvantovo bezpečné adresy.';
 
   @override
   String get upgradeQuantumReadyNothing =>

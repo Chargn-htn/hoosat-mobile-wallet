@@ -1608,7 +1608,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Helbide hau segurua da ordenagailu kuantikoen aurrean. Zorro eta truke batzuek ezin diote oraindik ordaindu. Ordainketa batek huts egiten badu, erabili helbide estandarra.';
+      'Helbide honek segurtasun-geruza gehigarria du. Zorroren eta trukeen batzuek ezin dute oraindik helbide honetara bidali. Ordainketa batek huts egiten badu, erabili helbide estandar bat.';
 
   @override
   String get receiveUseStandard => 'Erabili helbide estandarra';
@@ -1618,14 +1618,15 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Helbide estandarra ez da segurua ordenagailu kuantikoen aurrean. Hona bidalitako txanponak agerian geratzen dira zure helbide kuantiko-segurura mugitu arte.';
+      'Helbide estandarrak toki guztietan funtzionatzen du, baina ez dauka segurtasun-geruza gehigarria. Hemen jasotzen dituzun txanponak helbide estandarrean geratzen dira, berritu arte.';
 
   @override
-  String get upgradeQuantumTitle => 'Egin zure zorroa kuantiko-segurua';
+  String get upgradeQuantumTitle =>
+      'Gehitu segurtasun gehigarria zure zorroari';
 
   @override
   String get upgradeQuantumCardText =>
-      'Mugitu zure txanponak helbide kuantiko-segurura. Ukitu bat, eta aplikazioak gainerakoa egingo du.';
+      'Eman zure txanponei segurtasun-geruza gehigarri bat. Ukitu bat, eta aplikazioak gainerakoa egiten du.';
 
   @override
   String get upgradeQuantumButton => 'Eguneratu';
@@ -1638,7 +1639,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Egunen batean ordenagailu kuantikoek helbide estandarrak babesten dituzten gakoak hauts ditzakete. Helbide kuantiko-seguruek gako mota berri bat erabiltzen dute, haustezina. Eguneratzeak zure txanponak helbide estandarretatik zure helbide kuantiko-segurura mugitzen ditu.';
+      'Kuantikoen aurkako helbideek segurtasun-geruza gehigarri bat gehitzen diete zure txanponei. Berritzean, zure txanponak helbide estandarretatik zure kuantikoen aurkako helbide propiora pasatzen dira. Aukerakoa da, eta une oro zuk duzu txanponen kontrola.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1662,11 +1663,11 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Zure txanpon guztiak kuantiko-seguruak dira.';
+      'Zure txanpon guztiek segurtasun-geruza gehigarria dute.';
 
   @override
   String get upgradeQuantumDone =>
-      'Eginda. Zure txanponak orain helbide kuantiko-seguruan daude.';
+      'Eginda. Zure txanponek segurtasun-geruza gehigarria dute orain.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Aukera gehiago';
@@ -1677,19 +1678,19 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Zorro honek hitz sekretu gehigarri bat erabiltzen du (pasaesaldia). Beste Hoosat zorroek ezin dituzte horrelako zorro batetik sortutako txanpon kuantiko-seguruak ireki, beraz eguneraketa ez dago erabilgarri. Zure txanponak seguru daude eta zorroak lehen bezala funtzionatzen du. Kuantiko-segurua izateko, sortu zorro berri bat eta bidali txanponak bertara.';
+      'Zorro honek hitz sekretu gehigarri bat (pasaesaldi bat) erabiltzen du, beraz kuantikoen aurkako berritzea ez dago erabilgarri: beste Hoosat zorroek ezingo lituzkete txanpon horiek ireki. Zure txanponak seguru daude eta zorroak lehen bezala funtzionatzen du. Segurtasun gehigarria gehitzeko, sortu zorro berri bat eta bidali zure txanponak harantz.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Zorro hau ikusteko soilik da. Ezin ditu txanpon kuantiko-seguruak gorde.';
+      'Hau ikusteko soilik den zorroa da, beraz ezin da berritu.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Zorro mota zahar honek ezin ditu txanpon kuantiko-seguruak gorde. Sortu zorro berri bat eta bidali txanponak bertara.';
+      'Zorro mota zahar hau ezin da berritu. Segurtasun gehigarria gehitzeko, sortu zorro berri bat eta bidali zure txanponak harantz.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Ezin izan dira helbide kuantiko-seguruak konfiguratu. Zure txanponak seguru daude. Saiatu berriro.';
+      'Ezin izan dira segurtasun gehigarriko helbideak konfiguratu. Zure txanponak seguru daude. Saiatu berriro.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1704,7 +1705,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Zorro estandarra ez da kuantiko-segurua. Geroago eguneratu dezakezu.';
+      'Zorro estandarrak ez dauka segurtasun-geruza gehigarria. Nahi duzunean berri dezakezu.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1742,18 +1743,18 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Kontu hauek zure txanponak kuantikoen aurkako helbideetan gordetzen dituzte.';
+      'Kontu hauek segurtasun-geruza gehigarria dute (kuantikoen aurkako helbideak).';
 
   @override
   String get accountsStandardIntro =>
-      'Kontu hauek ohiko helbideak erabiltzen dituzte. Ez dira kuantikoen aurkakoak.';
+      'Kontu hauek helbide estandarrak erabiltzen dituzte. Berritu ditzakezu segurtasun-geruza gehigarri bat izateko.';
 
   @override
   String get accountsUpgradeStandard => 'Eguneratu kuantikoen aurkakora';
 
   @override
   String get accountsQuantumNotReady =>
-      'Zorro honek ez du oraindik kuantikoen aurkako helbiderik.';
+      'Zorro honek ez ditu oraindik bere kuantikoen aurkako helbideak.';
 
   @override
   String get upgradeQuantumReadyNothing =>

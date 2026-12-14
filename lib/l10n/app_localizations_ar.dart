@@ -1593,7 +1593,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'هذا العنوان آمن ضد الحواسيب الكمّية. بعض المحافظ والمنصات لا تستطيع الدفع إليه بعد. إذا لم تتم الدفعة، استخدم عنوانًا قياسيًا.';
+      'يتمتع هذا العنوان بطبقة الأمان الإضافية. لا تستطيع بعض المحافظ والمنصات الإرسال إليه حتى الآن. إذا لم تتم عملية الدفع، فاستخدم عنوانًا عاديًا بدلًا منه.';
 
   @override
   String get receiveUseStandard => 'استخدم عنوانًا قياسيًا بدلًا منه';
@@ -1603,14 +1603,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'العنوان القياسي ليس آمنًا ضد الحواسيب الكمّية. تبقى العملات المرسلة إليه معرّضة للخطر حتى تنقلها إلى عنوانك الآمن ضد الكمّ.';
+      'يعمل العنوان العادي في كل مكان، لكنه لا يتمتع بطبقة الأمان الإضافية. تبقى العملات التي تستلمها هنا على عنوان عادي إلى أن تقوم بترقيتها.';
 
   @override
-  String get upgradeQuantumTitle => 'اجعل محفظتك آمنة ضد الكمّ';
+  String get upgradeQuantumTitle => 'أضف أمانًا إضافيًا إلى محفظتك';
 
   @override
   String get upgradeQuantumCardText =>
-      'انقل عملاتك إلى عنوان آمن ضد الكمّ. لمسة واحدة، والتطبيق يتولى الباقي.';
+      'امنح عملاتك طبقة أمان إضافية. نقرة واحدة، ويتولى التطبيق الباقي.';
 
   @override
   String get upgradeQuantumButton => 'ترقية';
@@ -1623,7 +1623,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'قد تتمكن الحواسيب الكمّية يومًا ما من كسر المفاتيح التي تحمي العناوين القياسية. تستخدم العناوين الآمنة ضد الكمّ نوعًا جديدًا من المفاتيح لا يمكنها كسره. تنقل الترقية عملاتك من عناوينك القياسية إلى عنوانك الخاص الآمن ضد الكمّ.';
+      'تضيف العناوين الآمنة ضد الكمّ طبقة أمان إضافية إلى عملاتك. تنقل الترقية عملاتك من عناوينك العادية إلى عنوانك الخاص الآمن ضد الكمّ. وهي اختيارية، وتبقى متحكمًا في عملاتك طوال الوقت.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1646,10 +1646,12 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'جميع عملاتك آمنة ضد الكمّ.';
+  String get upgradeQuantumAllSafe =>
+      'جميع عملاتك تتمتع بطبقة الأمان الإضافية.';
 
   @override
-  String get upgradeQuantumDone => 'تم. عملاتك الآن على عنوانك الآمن ضد الكمّ.';
+  String get upgradeQuantumDone =>
+      'تم. أصبحت عملاتك الآن تتمتع بطبقة الأمان الإضافية.';
 
   @override
   String get upgradeQuantumMoreOptions => 'خيارات أخرى';
@@ -1659,19 +1661,19 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'تستخدم هذه المحفظة كلمة سرية إضافية (عبارة مرور). لا تستطيع محافظ Hoosat الأخرى فتح العملات الآمنة ضد الكمّ المنشأة من محفظة كهذه، لذا الترقية غير متاحة. عملاتك بأمان والمحفظة تعمل كما كانت. لتصبح آمنًا ضد الكمّ، أنشئ محفظة جديدة وأرسل عملاتك إليها.';
+      'تستخدم هذه المحفظة كلمة سرية إضافية (عبارة مرور)، لذلك لا تتوفر لها الترقية الآمنة ضد الكمّ: فلن تتمكن محافظ Hoosat الأخرى من فتح هذه العملات. عملاتك بأمان وتعمل المحفظة كما كانت. لإضافة الأمان الإضافي، أنشئ محفظة جديدة وأرسل عملاتك إليها.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'هذه محفظة للعرض فقط. لا يمكنها الاحتفاظ بعملات آمنة ضد الكمّ.';
+      'هذه محفظة للعرض فقط، لذلك لا يمكن ترقيتها.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'هذا النوع الأقدم من المحافظ لا يمكنه الاحتفاظ بعملات آمنة ضد الكمّ. أنشئ محفظة جديدة وأرسل عملاتك إليها.';
+      'لا يمكن ترقية هذا النوع الأقدم من المحافظ. لإضافة الأمان الإضافي، أنشئ محفظة جديدة وأرسل عملاتك إليها.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'تعذّر إعداد العناوين الآمنة ضد الكمّ. عملاتك بأمان. حاول مرة أخرى.';
+      'تعذّر إعداد عناوين الأمان الإضافي. عملاتك بأمان. يُرجى المحاولة مرة أخرى.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1686,7 +1688,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'المحفظة القياسية ليست آمنة ضد الكمّ. يمكنك ترقيتها لاحقًا.';
+      'لا تتمتع المحفظة العادية بطبقة الأمان الإضافية. يمكنك ترقيتها في أي وقت.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1724,18 +1726,18 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'تحتفظ هذه الحسابات بعملاتك في عناوين آمنة ضد الكمّ.';
+      'تتمتع هذه الحسابات بطبقة الأمان الإضافية (عناوين آمنة ضد الكمّ).';
 
   @override
   String get accountsStandardIntro =>
-      'تستخدم هذه الحسابات عناوين عادية. وهي غير آمنة ضد الكمّ.';
+      'تستخدم هذه الحسابات عناوين عادية. يمكنك ترقيتها للحصول على طبقة أمان إضافية.';
 
   @override
   String get accountsUpgradeStandard => 'الترقية إلى حماية ضد الكمّ';
 
   @override
   String get accountsQuantumNotReady =>
-      'لا تحتوي هذه المحفظة على عناوين آمنة ضد الكمّ بعد.';
+      'ليست لدى هذه المحفظة عناوينها الآمنة ضد الكمّ بعد.';
 
   @override
   String get upgradeQuantumReadyNothing =>

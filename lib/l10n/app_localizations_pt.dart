@@ -1618,7 +1618,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Este endereço é resistente a computadores quânticos. Algumas carteiras e corretoras ainda não conseguem pagá-lo. Se um pagamento não passar, use um endereço padrão.';
+      'Este endereço tem a camada extra de segurança. Algumas carteiras e corretoras ainda não conseguem enviar para ele. Se um pagamento não for concluído, use um endereço padrão.';
 
   @override
   String get receiveUseStandard => 'Usar um endereço padrão';
@@ -1628,14 +1628,14 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Um endereço padrão não é resistente a computadores quânticos. As moedas enviadas para cá ficam expostas até você movê-las para o seu endereço resistente a quântico.';
+      'Um endereço padrão funciona em todo lugar, mas não tem a camada extra de segurança. As moedas recebidas aqui ficam em um endereço padrão até você atualizá-las.';
 
   @override
-  String get upgradeQuantumTitle => 'Deixe sua carteira resistente a quântico';
+  String get upgradeQuantumTitle => 'Adicione segurança extra à sua carteira';
 
   @override
   String get upgradeQuantumCardText =>
-      'Mova suas moedas para um endereço resistente a quântico. Um toque, e o app faz o resto.';
+      'Dê às suas moedas uma camada extra de segurança. Um toque e o app faz o resto.';
 
   @override
   String get upgradeQuantumButton => 'Atualizar';
@@ -1648,7 +1648,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Um dia, computadores quânticos poderão quebrar as chaves que protegem os endereços padrão. Os endereços resistentes a quântico usam um novo tipo de chave que eles não conseguem quebrar. A atualização move suas moedas dos seus endereços padrão para o seu próprio endereço resistente a quântico.';
+      'Endereços resistentes a quântico adicionam uma camada extra de segurança às suas moedas. A atualização move suas moedas dos seus endereços padrão para o seu próprio endereço resistente a quântico. É opcional, e você mantém o controle das suas moedas o tempo todo.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1672,11 +1672,11 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Todas as suas moedas são resistentes a quântico.';
+      'Todas as suas moedas têm a camada extra de segurança.';
 
   @override
   String get upgradeQuantumDone =>
-      'Pronto. Suas moedas agora estão no seu endereço resistente a quântico.';
+      'Pronto. Suas moedas agora têm a camada extra de segurança.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Mais opções';
@@ -1687,19 +1687,19 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Esta carteira usa uma palavra secreta extra (uma frase secreta). Outras carteiras Hoosat não conseguem abrir moedas resistentes a quântico criadas de uma carteira assim, então a atualização não está disponível. Suas moedas estão seguras e a carteira funciona como antes. Para ficar resistente a quântico, crie uma nova carteira e envie suas moedas para ela.';
+      'Esta carteira usa uma palavra secreta extra (uma senha adicional), então a atualização resistente a quântico não está disponível: outras carteiras Hoosat não conseguiriam abrir essas moedas. Suas moedas estão seguras e a carteira funciona como antes. Para adicionar a segurança extra, crie uma nova carteira e envie suas moedas para ela.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Esta é uma carteira somente de visualização. Ela não pode guardar moedas resistentes a quântico.';
+      'Esta é uma carteira somente de visualização, então não pode ser atualizada.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Este tipo de carteira mais antigo não pode guardar moedas resistentes a quântico. Crie uma nova carteira e envie suas moedas para ela.';
+      'Este tipo de carteira mais antigo não pode ser atualizado. Para adicionar a segurança extra, crie uma nova carteira e envie suas moedas para ela.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Não foi possível configurar os endereços resistentes a quântico. Suas moedas estão seguras. Tente novamente.';
+      'Não foi possível configurar os endereços de segurança extra. Suas moedas estão seguras. Tente novamente.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1715,7 +1715,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Uma carteira padrão não é resistente a quântico. Você pode atualizá-la depois.';
+      'Uma carteira padrão não tem a camada extra de segurança. Você pode atualizá-la quando quiser.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1753,18 +1753,18 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Estas contas guardam suas moedas em endereços resistentes a quântico.';
+      'Estas contas têm a camada extra de segurança (endereços resistentes a quântico).';
 
   @override
   String get accountsStandardIntro =>
-      'Estas contas usam endereços comuns. Elas não são resistentes a quântico.';
+      'Estas contas usam endereços padrão. Você pode atualizá-las para ter uma camada extra de segurança.';
 
   @override
   String get accountsUpgradeStandard => 'Atualizar para resistente a quântico';
 
   @override
   String get accountsQuantumNotReady =>
-      'Esta carteira ainda não tem endereços resistentes a quântico.';
+      'Esta carteira ainda não tem seus endereços resistentes a quântico.';
 
   @override
   String get upgradeQuantumReadyNothing =>

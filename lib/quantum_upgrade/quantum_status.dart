@@ -2,6 +2,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 import '../app_providers.dart';
 import '../hoosat/hoosat.dart';
+import '../l10n/app_localizations.dart';
 import 'upgrade_plan.dart';
 
 /// Where a wallet stands on quantum safety, for the home card and the upgrade
@@ -107,3 +108,15 @@ final quantumStatusProvider = Provider.autoDispose<QuantumStatus>((ref) {
     coins: coins,
   );
 });
+
+/// Why a wallet cannot be upgraded, in words for the screen.
+String quantumBlockedText(AppLocalizations l10n, String? reason) {
+  switch (reason) {
+    case 'passphrase':
+      return l10n.upgradeQuantumBlockedPassphrase;
+    case 'viewOnly':
+      return l10n.upgradeQuantumBlockedViewOnly;
+    default:
+      return l10n.upgradeQuantumBlockedLegacy;
+  }
+}

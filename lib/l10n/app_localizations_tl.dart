@@ -1602,7 +1602,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Quantum-safe ang address na ito. May ilang wallet at exchange na hindi pa makapagbayad dito. Kung hindi tumuloy ang bayad, gumamit ng standard na address.';
+      'May dagdag na antas ng seguridad ang address na ito. May ilang wallet at exchange na hindi pa makapagpadala rito. Kung hindi tumuloy ang bayad, gumamit na lang ng standard na address.';
 
   @override
   String get receiveUseStandard => 'Gumamit na lang ng standard na address';
@@ -1612,14 +1612,14 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Hindi quantum-safe ang standard na address. Mananatiling nakalantad ang mga coin na ipinadala rito hanggang ilipat mo sila sa quantum-safe mong address.';
+      'Gumagana kahit saan ang standard na address, pero wala itong dagdag na antas ng seguridad. Mananatili sa standard na address ang mga coin na matatanggap mo rito hanggang i-upgrade mo ang mga ito.';
 
   @override
-  String get upgradeQuantumTitle => 'Gawing quantum-safe ang wallet mo';
+  String get upgradeQuantumTitle => 'Dagdagan ng seguridad ang wallet mo';
 
   @override
   String get upgradeQuantumCardText =>
-      'Ilipat ang mga coin mo sa quantum-safe na address. Isang tap, at ang app na ang bahala sa iba.';
+      'Bigyan ng dagdag na antas ng seguridad ang mga coin mo. Isang tap lang, at ang app na ang bahala sa iba.';
 
   @override
   String get upgradeQuantumButton => 'I-upgrade';
@@ -1632,7 +1632,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Balang araw, maaaring mabasag ng mga quantum computer ang mga key na nagpoprotekta sa mga standard na address. Gumagamit ang mga quantum-safe na address ng bagong uri ng key na hindi nila mababasag. Inililipat ng pag-upgrade ang mga coin mo mula sa mga standard na address papunta sa sarili mong quantum-safe na address.';
+      'Nagdaragdag ng dagdag na antas ng seguridad sa mga coin mo ang mga quantum-safe na address. Inililipat ng pag-upgrade ang mga coin mo mula sa mga standard na address papunta sa sarili mong quantum-safe na address. Opsyonal ito, at ikaw pa rin ang may hawak ng mga coin mo sa buong oras.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1655,11 +1655,12 @@ class AppLocalizationsTl extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Quantum-safe na ang lahat ng coin mo.';
+  String get upgradeQuantumAllSafe =>
+      'May dagdag na antas ng seguridad ang lahat ng coin mo.';
 
   @override
   String get upgradeQuantumDone =>
-      'Tapos na. Nasa quantum-safe mong address na ang mga coin mo.';
+      'Tapos na. May dagdag na antas ng seguridad na ang mga coin mo.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Iba pang opsyon';
@@ -1670,19 +1671,19 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Gumagamit ang wallet na ito ng dagdag na lihim na salita (passphrase). Hindi mabubuksan ng ibang Hoosat wallet ang mga quantum-safe na coin mula sa ganitong wallet, kaya hindi available ang pag-upgrade. Ligtas ang mga coin mo at gumagana ang wallet gaya ng dati. Para maging quantum-safe, gumawa ng bagong wallet at ipadala ang mga coin mo roon.';
+      'Gumagamit ang wallet na ito ng dagdag na lihim na salita (passphrase), kaya hindi available para dito ang quantum-safe na upgrade: hindi mabubuksan ng ibang Hoosat wallet ang mga coin na iyon. Ligtas ang mga coin mo at gumagana pa rin ang wallet gaya ng dati. Para magdagdag ng dagdag na seguridad, gumawa ng bagong wallet at ipadala doon ang mga coin mo.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'View-only na wallet ito. Hindi ito makakahawak ng mga quantum-safe na coin.';
+      'View-only na wallet ito, kaya hindi ito maa-upgrade.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Hindi makakahawak ng mga quantum-safe na coin ang mas lumang uri ng wallet na ito. Gumawa ng bagong wallet at ipadala ang mga coin mo roon.';
+      'Hindi na-a-upgrade ang mas lumang uri ng wallet na ito. Para magdagdag ng dagdag na seguridad, gumawa ng bagong wallet at ipadala doon ang mga coin mo.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Hindi na-set up ang mga quantum-safe na address. Ligtas ang mga coin mo. Pakisubukan ulit.';
+      'Hindi na-set up ang mga address para sa dagdag na seguridad. Ligtas ang mga coin mo. Pakisubukan ulit.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1699,7 +1700,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Hindi quantum-safe ang standard na wallet. Maaari mo itong i-upgrade mamaya.';
+      'Walang dagdag na antas ng seguridad ang standard na wallet. Maaari mo itong i-upgrade anumang oras.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1738,11 +1739,11 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Nasa quantum-safe na address ang mga coin mo sa mga account na ito.';
+      'May dagdag na antas ng seguridad ang mga account na ito (mga quantum-safe na address).';
 
   @override
   String get accountsStandardIntro =>
-      'Karaniwang address ang gamit ng mga account na ito. Hindi sila quantum-safe.';
+      'Standard na address ang gamit ng mga account na ito. Maaari mo silang i-upgrade para magkaroon ng dagdag na antas ng seguridad.';
 
   @override
   String get accountsUpgradeStandard => 'Mag-upgrade sa quantum-safe';

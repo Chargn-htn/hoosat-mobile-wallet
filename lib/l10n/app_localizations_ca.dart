@@ -1606,7 +1606,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Aquesta adreça és resistent a la computació quàntica. Algunes carteres i borses encara no hi poden pagar. Si un pagament no passa, fes servir una adreça estàndard.';
+      'Aquesta adreça té la capa extra de seguretat. Algunes cartelles i plataformes encara no hi poden enviar. Si un pagament no es completa, fes servir una adreça estàndard.';
 
   @override
   String get receiveUseStandard => 'Fes servir una adreça estàndard';
@@ -1616,14 +1616,14 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Una adreça estàndard no és resistent a la computació quàntica. Les monedes enviades aquí queden exposades fins que les moguis a la teva adreça resistent a quàntics.';
+      'Una adreça estàndard funciona a tot arreu, però no té la capa extra de seguretat. Les monedes que rebis aquí es queden en una adreça estàndard fins que les actualitzis.';
 
   @override
-  String get upgradeQuantumTitle => 'Fes la teva cartera resistent a quàntics';
+  String get upgradeQuantumTitle => 'Afegeix seguretat extra a la teva cartera';
 
   @override
   String get upgradeQuantumCardText =>
-      'Mou les teves monedes a una adreça resistent a quàntics. Un toc, i l\'app fa la resta.';
+      'Dona a les teves monedes una capa extra de seguretat. Un toc i l\'app fa la resta.';
 
   @override
   String get upgradeQuantumButton => 'Actualitza';
@@ -1636,7 +1636,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Algun dia, els ordinadors quàntics podrien trencar les claus que protegeixen les adreces estàndard. Les adreces resistents a quàntics fan servir un nou tipus de clau que no poden trencar. L\'actualització mou les teves monedes de les adreces estàndard a la teva pròpia adreça resistent a quàntics.';
+      'Les adreces segures davant quàntics afegeixen una capa extra de seguretat a les teves monedes. En actualitzar, les teves monedes passen de les teves adreces estàndard a la teva pròpia adreça segura davant quàntics. És opcional i tens el control de les teves monedes en tot moment.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1660,11 +1660,11 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Totes les teves monedes són resistents a quàntics.';
+      'Totes les teves monedes tenen la capa extra de seguretat.';
 
   @override
   String get upgradeQuantumDone =>
-      'Fet. Les teves monedes ja són a la teva adreça resistent a quàntics.';
+      'Fet. Ara les teves monedes tenen la capa extra de seguretat.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Més opcions';
@@ -1675,19 +1675,19 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Aquesta cartera fa servir una paraula secreta addicional (una frase de contrasenya). Altres carteres Hoosat no poden obrir monedes resistents a quàntics creades des d\'una cartera així, per això l\'actualització no està disponible. Les teves monedes són segures i la cartera funciona com abans. Per ser resistent a quàntics, crea una cartera nova i envia-hi les monedes.';
+      'Aquesta cartera fa servir una paraula secreta addicional (una frase de contrasenya), així que l\'actualització segura davant quàntics no hi és disponible: altres carteres Hoosat no podrien obrir aquestes monedes. Les teves monedes estan a salvo i la cartera funciona com sempre. Per afegir la seguretat extra, crea una cartera nova i envia-hi les teves monedes.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Aquesta és una cartera només de visualització. No pot guardar monedes resistents a quàntics.';
+      'Aquesta és una cartera de només lectura, així que no es pot actualitzar.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Aquest tipus de cartera més antic no pot guardar monedes resistents a quàntics. Crea una cartera nova i envia-hi les monedes.';
+      'Aquest tipus de cartera més antic no es pot actualitzar. Per afegir la seguretat extra, crea una cartera nova i envia-hi les teves monedes.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'No s\'han pogut configurar les adreces resistents a quàntics. Les teves monedes són segures. Torna-ho a provar.';
+      'No s\'han pogut configurar les adreces de seguretat extra. Les teves monedes estan a salvo. Torna-ho a provar.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1702,7 +1702,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Una cartera estàndard no és resistent a quàntics. La pots actualitzar més tard.';
+      'Una cartera estàndard no té la capa extra de seguretat. Pots actualitzar-la quan vulguis.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1740,18 +1740,18 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Aquests comptes guarden les teves monedes en adreces segures davant quàntics.';
+      'Aquests comptes tenen la capa extra de seguretat (adreces segures davant quàntics).';
 
   @override
   String get accountsStandardIntro =>
-      'Aquests comptes fan servir adreces normals. No són segures davant quàntics.';
+      'Aquests comptes fan servir adreces estàndard. Pots actualitzar-los per tenir una capa extra de seguretat.';
 
   @override
   String get accountsUpgradeStandard => 'Actualitza a segur davant quàntics';
 
   @override
   String get accountsQuantumNotReady =>
-      'Aquesta cartera encara no té adreces segures davant quàntics.';
+      'Aquesta cartera encara no té les seves adreces segures davant quàntics.';
 
   @override
   String get upgradeQuantumReadyNothing =>

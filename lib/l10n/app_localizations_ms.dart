@@ -1605,7 +1605,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Alamat ini selamat daripada komputer kuantum. Beberapa dompet dan bursa belum dapat membayar ke alamat ini. Jika pembayaran tidak berjaya, gunakan alamat standard.';
+      'Alamat ini mempunyai lapisan keselamatan tambahan. Beberapa dompet dan bursa belum dapat menghantar ke sini. Jika pembayaran tidak berjaya, gunakan alamat standard.';
 
   @override
   String get receiveUseStandard => 'Gunakan alamat standard';
@@ -1615,14 +1615,15 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Alamat standard tidak selamat daripada komputer kuantum. Syiling yang dihantar ke sini kekal terdedah sehingga anda memindahkannya ke alamat selamat kuantum anda.';
+      'Alamat standard berfungsi di mana-mana, tetapi tidak mempunyai lapisan keselamatan tambahan. Syiling yang diterima di sini kekal pada alamat standard sehingga anda menaik tarafnya.';
 
   @override
-  String get upgradeQuantumTitle => 'Jadikan dompet anda selamat kuantum';
+  String get upgradeQuantumTitle =>
+      'Tambah keselamatan tambahan pada dompet anda';
 
   @override
   String get upgradeQuantumCardText =>
-      'Pindahkan syiling anda ke alamat selamat kuantum. Satu ketikan, aplikasi lakukan selebihnya.';
+      'Beri syiling anda lapisan keselamatan tambahan. Satu ketikan, dan aplikasi melakukan selebihnya.';
 
   @override
   String get upgradeQuantumButton => 'Naik taraf';
@@ -1635,7 +1636,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Suatu hari nanti komputer kuantum mungkin boleh memecahkan kunci yang melindungi alamat standard. Alamat selamat kuantum menggunakan jenis kunci baharu yang tidak dapat dipecahkan. Naik taraf memindahkan syiling anda daripada alamat standard ke alamat selamat kuantum anda sendiri.';
+      'Alamat selamat kuantum menambah lapisan keselamatan tambahan pada syiling anda. Menaik taraf akan memindahkan syiling anda daripada alamat standard ke alamat selamat kuantum anda sendiri. Ia pilihan, dan anda terus mengawal syiling anda sepanjang masa.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1658,11 +1659,12 @@ class AppLocalizationsMs extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Semua syiling anda selamat kuantum.';
+  String get upgradeQuantumAllSafe =>
+      'Semua syiling anda mempunyai lapisan keselamatan tambahan.';
 
   @override
   String get upgradeQuantumDone =>
-      'Selesai. Syiling anda kini berada di alamat selamat kuantum anda.';
+      'Selesai. Syiling anda kini mempunyai lapisan keselamatan tambahan.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Lagi pilihan';
@@ -1673,19 +1675,19 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Dompet ini menggunakan perkataan rahsia tambahan (frasa laluan). Dompet Hoosat lain tidak dapat membuka syiling selamat kuantum daripada dompet sebegini, jadi naik taraf tidak tersedia. Syiling anda selamat dan dompet berfungsi seperti biasa. Untuk menjadi selamat kuantum, cipta dompet baharu dan hantar syiling anda ke sana.';
+      'Dompet ini menggunakan satu perkataan rahsia tambahan (frasa laluan), jadi naik taraf selamat kuantum tidak tersedia untuknya: dompet Hoosat lain tidak dapat membuka syiling tersebut. Syiling anda selamat dan dompet berfungsi seperti biasa. Untuk menambah keselamatan tambahan, cipta dompet baharu dan hantar syiling anda ke sana.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Ini ialah dompet lihat sahaja. Ia tidak boleh menyimpan syiling selamat kuantum.';
+      'Ini ialah dompet lihat sahaja, jadi ia tidak boleh dinaik taraf.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Jenis dompet lama ini tidak boleh menyimpan syiling selamat kuantum. Cipta dompet baharu dan hantar syiling anda ke sana.';
+      'Jenis dompet lama ini tidak boleh dinaik taraf. Untuk menambah keselamatan tambahan, cipta dompet baharu dan hantar syiling anda ke sana.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Alamat selamat kuantum tidak dapat disediakan. Syiling anda selamat. Sila cuba lagi.';
+      'Tidak dapat menyediakan alamat keselamatan tambahan. Syiling anda selamat. Sila cuba lagi.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1700,7 +1702,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Dompet standard tidak selamat kuantum. Anda boleh menaik tarafnya kemudian.';
+      'Dompet standard tidak mempunyai lapisan keselamatan tambahan. Anda boleh menaik tarafnya pada bila-bila masa.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1738,18 +1740,18 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Akaun ini menyimpan syiling anda pada alamat yang selamat kuantum.';
+      'Akaun ini mempunyai lapisan keselamatan tambahan (alamat selamat kuantum).';
 
   @override
   String get accountsStandardIntro =>
-      'Akaun ini menggunakan alamat biasa. Ia tidak selamat kuantum.';
+      'Akaun ini menggunakan alamat standard. Anda boleh menaik tarafkannya untuk mendapat lapisan keselamatan tambahan.';
 
   @override
   String get accountsUpgradeStandard => 'Naik taraf kepada selamat kuantum';
 
   @override
   String get accountsQuantumNotReady =>
-      'Dompet ini belum mempunyai alamat selamat kuantum.';
+      'Dompet ini belum mempunyai alamat selamat kuantumnya.';
 
   @override
   String get upgradeQuantumReadyNothing =>

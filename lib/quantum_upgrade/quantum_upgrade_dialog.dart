@@ -223,18 +223,6 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
     }
   }
 
-  String _blockedText(String? reason) {
-    final l10n = l10nOf(context);
-    switch (reason) {
-      case 'passphrase':
-        return l10n.upgradeQuantumBlockedPassphrase;
-      case 'viewOnly':
-        return l10n.upgradeQuantumBlockedViewOnly;
-      default:
-        return l10n.upgradeQuantumBlockedLegacy;
-    }
-  }
-
   /// The standard-address coins worth moving (not in an account), largest
   /// first, as a short list to tick. Shows the 100 largest.
   Widget _buildCoinPicker(String symbol) {
@@ -294,7 +282,7 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             if (status.kind == QuantumStatusKind.unavailable)
-              Text(_blockedText(status.blockedReason),
+              Text(quantumBlockedText(l10nOf(context), status.blockedReason),
                   key: const Key('upgrade-blocked'),
                   style: styles.textStyleParagraph)
             else ...[

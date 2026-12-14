@@ -1600,7 +1600,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Tämä osoite on kvanttiturvallinen. Jotkin lompakot ja pörssit eivät vielä voi maksaa siihen. Jos maksu ei mene läpi, käytä tavallista osoitetta.';
+      'Tässä osoitteessa on lisäsuojakerros. Muutama lompakko ja pörssi ei vielä voi lähettää siihen. Jos maksu ei mene perille, käytä tavallista osoitetta.';
 
   @override
   String get receiveUseStandard => 'Käytä sen sijaan tavallista osoitetta';
@@ -1610,14 +1610,14 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Tavallinen osoite ei ole kvanttiturvallinen. Tänne lähetetyt kolikot jäävät alttiiksi, kunnes siirrät ne kvanttiturvalliseen osoitteeseesi.';
+      'Tavallinen osoite toimii kaikkialla, mutta siinä ei ole lisäsuojakerrosta. Tähän vastaanotetut kolikot pysyvät tavallisessa osoitteessa, kunnes päivität ne.';
 
   @override
-  String get upgradeQuantumTitle => 'Tee lompakostasi kvanttiturvallinen';
+  String get upgradeQuantumTitle => 'Lisää lompakkoosi lisäsuojaa';
 
   @override
   String get upgradeQuantumCardText =>
-      'Siirrä kolikkosi kvanttiturvalliseen osoitteeseen. Yksi napautus, sovellus hoitaa loput.';
+      'Anna kolikoillesi lisäsuojakerros. Yksi napautus, ja sovellus hoitaa loput.';
 
   @override
   String get upgradeQuantumButton => 'Päivitä';
@@ -1630,7 +1630,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Jonain päivänä kvanttitietokoneet voivat murtaa avaimet, jotka suojaavat tavallisia osoitteita. Kvanttiturvalliset osoitteet käyttävät uudenlaista avainta, jota ne eivät voi murtaa. Päivitys siirtää kolikkosi tavallisista osoitteistasi omaan kvanttiturvalliseen osoitteeseesi.';
+      'Kvanttiturvalliset osoitteet lisäävät kolikoidesi suojaksi lisäkerroksen. Päivitys siirtää kolikkosi tavallisista osoitteistasi omaan kvanttiturvalliseen osoitteeseesi. Se on vapaaehtoinen, ja kolikkosi pysyvät koko ajan hallinnassasi.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1654,11 +1654,11 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get upgradeQuantumAllSafe =>
-      'Kaikki kolikkosi ovat kvanttiturvallisia.';
+      'Kaikissa kolikoissasi on lisäsuojakerros.';
 
   @override
   String get upgradeQuantumDone =>
-      'Valmis. Kolikkosi ovat nyt kvanttiturvallisessa osoitteessasi.';
+      'Valmis. Kolikoissasi on nyt lisäsuojakerros.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Lisää vaihtoehtoja';
@@ -1669,19 +1669,19 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Tämä lompakko käyttää ylimääräistä salasanaa (salalausetta). Muut Hoosat-lompakot eivät voi avata tällaisesta lompakosta tehtyjä kvanttiturvallisia kolikoita, joten päivitys ei ole käytettävissä. Kolikkosi ovat turvassa ja lompakko toimii kuten ennen. Luo uusi lompakko ja lähetä kolikkosi sinne, jotta ne ovat kvanttiturvallisia.';
+      'Tämä lompakko käyttää ylimääräistä salasanaa (salalauseketta), joten kvanttiturvallinen päivitys ei ole sille käytettävissä: muut Hoosat-lompakot eivät voisi avata näitä kolikoita. Kolikkosi ovat turvassa ja lompakko toimii kuten ennenkin. Lisäsuojan saat luomalla uuden lompakon ja lähettämällä kolikkosi sinne.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Tämä on vain katseluun tarkoitettu lompakko. Se ei voi sisältää kvanttiturvallisia kolikoita.';
+      'Tämä on vain katseluun tarkoitettu lompakko, joten sitä ei voi päivittää.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Tämä vanhempi lompakkotyyppi ei voi sisältää kvanttiturvallisia kolikoita. Luo uusi lompakko ja lähetä kolikkosi sinne.';
+      'Tätä vanhempaa lompakkotyyppiä ei voi päivittää. Lisäsuojan saat luomalla uuden lompakon ja lähettämällä kolikkosi sinne.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Kvanttiturvallisten osoitteiden käyttöönotto epäonnistui. Kolikkosi ovat turvassa. Yritä uudelleen.';
+      'Lisäsuojan osoitteita ei voitu määrittää. Kolikkosi ovat turvassa. Yritä uudelleen.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1697,7 +1697,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Tavallinen lompakko ei ole kvanttiturvallinen. Voit päivittää sen myöhemmin.';
+      'Tavallisessa lompakossa ei ole lisäsuojakerrosta. Voit päivittää sen milloin tahansa.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1735,18 +1735,18 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Nämä tilit pitävät kolikkosi kvanttiturvallisissa osoitteissa.';
+      'Näissä tileissä on lisäsuojakerros (kvanttiturvalliset osoitteet).';
 
   @override
   String get accountsStandardIntro =>
-      'Nämä tilit käyttävät tavallisia osoitteita. Ne eivät ole kvanttiturvallisia.';
+      'Nämä tilit käyttävät tavallisia osoitteita. Voit päivittää ne saadaksesi lisäsuojakerroksen.';
 
   @override
   String get accountsUpgradeStandard => 'Päivitä kvanttiturvalliseksi';
 
   @override
   String get accountsQuantumNotReady =>
-      'Tässä lompakossa ei ole vielä kvanttiturvallisia osoitteita.';
+      'Tällä lompakolla ei ole vielä kvanttiturvallisia osoitteita.';
 
   @override
   String get upgradeQuantumReadyNothing =>

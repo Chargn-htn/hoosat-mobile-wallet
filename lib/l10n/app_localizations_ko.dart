@@ -1573,7 +1573,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      '이 주소는 양자 컴퓨터에 안전합니다. 일부 지갑과 거래소는 아직 이 주소로 결제할 수 없습니다. 결제가 되지 않으면 표준 주소를 사용하세요.';
+      '이 주소에는 추가 보안 계층이 있습니다. 일부 지갑과 거래소는 아직 이 주소로 보낼 수 없습니다. 결제가 되지 않으면 일반 주소를 대신 사용하세요.';
 
   @override
   String get receiveUseStandard => '대신 표준 주소 사용';
@@ -1583,14 +1583,14 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      '표준 주소는 양자 컴퓨터에 안전하지 않습니다. 여기로 보낸 코인은 양자 안전 주소로 옮길 때까지 위험한 상태로 남습니다.';
+      '일반 주소는 어디서나 쓸 수 있지만 추가 보안 계층은 없습니다. 여기서 받은 코인은 업그레이드하기 전까지 일반 주소에 머뭅니다.';
 
   @override
-  String get upgradeQuantumTitle => '지갑을 양자 안전하게 만드세요';
+  String get upgradeQuantumTitle => '지갑에 추가 보안을 더하세요';
 
   @override
   String get upgradeQuantumCardText =>
-      '코인을 양자 안전 주소로 옮기세요. 한 번만 누르면 나머지는 앱이 처리합니다.';
+      '코인에 추가 보안 계층을 더해 보세요. 한 번만 누르면 나머지는 앱이 알아서 합니다.';
 
   @override
   String get upgradeQuantumButton => '업그레이드';
@@ -1603,7 +1603,7 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      '언젠가 양자 컴퓨터가 표준 주소를 보호하는 키를 깨뜨릴 수 있습니다. 양자 안전 주소는 깨뜨릴 수 없는 새로운 종류의 키를 사용합니다. 업그레이드하면 코인이 표준 주소에서 내 양자 안전 주소로 옮겨집니다.';
+      '양자 안전 주소는 코인에 추가 보안 계층을 더해 줍니다. 업그레이드하면 코인이 일반 주소에서 나만의 양자 안전 주소로 옮겨집니다. 선택 사항이며, 그동안 코인은 계속 내가 직접 관리합니다.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1625,10 +1625,10 @@ class AppLocalizationsKo extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => '모든 코인이 양자 안전합니다.';
+  String get upgradeQuantumAllSafe => '모든 코인에 추가 보안 계층이 적용되어 있습니다.';
 
   @override
-  String get upgradeQuantumDone => '완료되었습니다. 이제 코인이 양자 안전 주소에 있습니다.';
+  String get upgradeQuantumDone => '완료되었습니다. 이제 코인에 추가 보안 계층이 적용되었습니다.';
 
   @override
   String get upgradeQuantumMoreOptions => '옵션 더 보기';
@@ -1638,19 +1638,18 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      '이 지갑은 추가 비밀 단어(패스프레이즈)를 사용합니다. 다른 Hoosat 지갑은 이런 지갑에서 만든 양자 안전 코인을 열 수 없어서 업그레이드할 수 없습니다. 코인은 안전하며 지갑은 이전처럼 작동합니다. 양자 안전해지려면 새 지갑을 만들고 코인을 보내세요.';
+      '이 지갑은 추가 비밀 단어(패스프레이즈)를 사용하므로 양자 안전 업그레이드를 이용할 수 없습니다. 다른 Hoosat 지갑에서는 해당 코인을 열 수 없기 때문입니다. 코인은 안전하며 지갑은 이전처럼 작동합니다. 추가 보안을 적용하려면 새 지갑을 만들고 코인을 그곳으로 보내세요.';
 
   @override
-  String get upgradeQuantumBlockedViewOnly =>
-      '이 지갑은 보기 전용입니다. 양자 안전 코인을 보유할 수 없습니다.';
+  String get upgradeQuantumBlockedViewOnly => '보기 전용 지갑이라 업그레이드할 수 없습니다.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      '이 오래된 유형의 지갑은 양자 안전 코인을 보유할 수 없습니다. 새 지갑을 만들고 코인을 보내세요.';
+      '이 오래된 유형의 지갑은 업그레이드할 수 없습니다. 추가 보안을 적용하려면 새 지갑을 만들고 코인을 그곳으로 보내세요.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      '양자 안전 주소를 설정하지 못했습니다. 코인은 안전합니다. 다시 시도해 주세요.';
+      '추가 보안 주소를 설정하지 못했습니다. 코인은 안전합니다. 다시 시도해 주세요.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1664,7 +1663,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get newStandardWalletAdvanced => '고급: 표준 지갑 만들기';
 
   @override
-  String get newStandardWalletNote => '표준 지갑은 양자 안전하지 않습니다. 나중에 업그레이드할 수 있습니다.';
+  String get newStandardWalletNote =>
+      '일반 지갑에는 추가 보안 계층이 없습니다. 언제든지 업그레이드할 수 있습니다.';
 
   @override
   String get upgradeQuantumAccountsNote => '각 계정은 이름이 같은 양자 안전 계정으로 이동합니다.';
@@ -1700,10 +1700,11 @@ class AppLocalizationsKo extends AppLocalizations {
   String get accountsTabStandard => '일반';
 
   @override
-  String get accountsQuantumIntro => '이 계정들은 코인을 양자 안전 주소에 보관합니다.';
+  String get accountsQuantumIntro => '이 계정들에는 추가 보안 계층이 있습니다(양자 안전 주소).';
 
   @override
-  String get accountsStandardIntro => '이 계정들은 일반 주소를 사용합니다. 양자 안전하지 않습니다.';
+  String get accountsStandardIntro =>
+      '이 계정들은 일반 주소를 사용합니다. 업그레이드하면 추가 보안 계층을 더할 수 있습니다.';
 
   @override
   String get accountsUpgradeStandard => '양자 안전으로 업그레이드';

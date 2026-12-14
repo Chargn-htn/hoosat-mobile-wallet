@@ -1608,7 +1608,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get receiveQuantumNote =>
-      'Alamat ini aman dari komputer kuantum. Beberapa dompet dan bursa belum bisa membayar ke alamat ini. Jika pembayaran tidak masuk, gunakan alamat standar.';
+      'Alamat ini memiliki lapisan keamanan ekstra. Beberapa dompet dan bursa belum bisa mengirim ke sini. Jika pembayaran tidak berhasil, gunakan alamat standar.';
 
   @override
   String get receiveUseStandard => 'Gunakan alamat standar';
@@ -1618,14 +1618,14 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get receiveStandardWarning =>
-      'Alamat standar tidak aman dari komputer kuantum. Koin yang dikirim ke sini tetap berisiko sampai Anda memindahkannya ke alamat aman kuantum Anda.';
+      'Alamat standar berfungsi di mana saja, tetapi tidak memiliki lapisan keamanan ekstra. Koin yang diterima di sini tetap berada di alamat standar sampai Anda meningkatkannya.';
 
   @override
-  String get upgradeQuantumTitle => 'Buat dompet Anda aman kuantum';
+  String get upgradeQuantumTitle => 'Tambahkan keamanan ekstra ke dompet Anda';
 
   @override
   String get upgradeQuantumCardText =>
-      'Pindahkan koin Anda ke alamat aman kuantum. Satu ketukan, aplikasi mengerjakan sisanya.';
+      'Beri koin Anda lapisan keamanan ekstra. Cukup satu ketukan, sisanya diurus aplikasi.';
 
   @override
   String get upgradeQuantumButton => 'Tingkatkan';
@@ -1638,7 +1638,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get upgradeQuantumExplain =>
-      'Suatu hari komputer kuantum bisa membobol kunci yang melindungi alamat standar. Alamat aman kuantum memakai jenis kunci baru yang tidak bisa mereka bobol. Peningkatan memindahkan koin Anda dari alamat standar ke alamat aman kuantum milik Anda.';
+      'Alamat aman kuantum menambahkan lapisan keamanan ekstra pada koin Anda. Peningkatan memindahkan koin Anda dari alamat standar ke alamat aman kuantum milik Anda sendiri. Ini opsional, dan Anda tetap memegang kendali atas koin Anda sepanjang waktu.';
 
   @override
   String upgradeQuantumFee(String symbol) {
@@ -1661,11 +1661,12 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get upgradeQuantumAllSafe => 'Semua koin Anda aman kuantum.';
+  String get upgradeQuantumAllSafe =>
+      'Semua koin Anda memiliki lapisan keamanan ekstra.';
 
   @override
   String get upgradeQuantumDone =>
-      'Selesai. Koin Anda kini berada di alamat aman kuantum Anda.';
+      'Selesai. Koin Anda sekarang memiliki lapisan keamanan ekstra.';
 
   @override
   String get upgradeQuantumMoreOptions => 'Opsi lainnya';
@@ -1676,19 +1677,19 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedPassphrase =>
-      'Dompet ini memakai kata rahasia tambahan (frasa sandi). Dompet Hoosat lain tidak bisa membuka koin aman kuantum dari dompet seperti ini, jadi peningkatan tidak tersedia. Koin Anda aman dan dompet berfungsi seperti biasa. Untuk menjadi aman kuantum, buat dompet baru lalu kirim koin Anda ke sana.';
+      'Dompet ini memakai kata rahasia tambahan (frasa sandi), sehingga peningkatan aman kuantum tidak tersedia untuknya: dompet Hoosat lain tidak akan bisa membuka koin tersebut. Koin Anda aman dan dompet berfungsi seperti biasa. Untuk menambahkan keamanan ekstra, buat dompet baru dan kirim koin Anda ke sana.';
 
   @override
   String get upgradeQuantumBlockedViewOnly =>
-      'Ini adalah dompet hanya-lihat. Dompet ini tidak bisa menyimpan koin aman kuantum.';
+      'Ini adalah dompet hanya-lihat, jadi tidak bisa ditingkatkan.';
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Jenis dompet lama ini tidak bisa menyimpan koin aman kuantum. Buat dompet baru lalu kirim koin Anda ke sana.';
+      'Dompet jenis lama ini tidak bisa ditingkatkan. Untuk menambahkan keamanan ekstra, buat dompet baru dan kirim koin Anda ke sana.';
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Alamat aman kuantum tidak dapat disiapkan. Koin Anda aman. Silakan coba lagi.';
+      'Tidak dapat menyiapkan alamat keamanan ekstra. Koin Anda aman. Silakan coba lagi.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
@@ -1703,7 +1704,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get newStandardWalletNote =>
-      'Dompet standar tidak aman kuantum. Anda dapat meningkatkannya nanti.';
+      'Dompet standar tidak memiliki lapisan keamanan ekstra. Anda bisa meningkatkannya kapan saja.';
 
   @override
   String get upgradeQuantumAccountsNote =>
@@ -1741,18 +1742,18 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get accountsQuantumIntro =>
-      'Akun-akun ini menyimpan koin Anda di alamat yang aman kuantum.';
+      'Akun-akun ini memiliki lapisan keamanan ekstra (alamat aman kuantum).';
 
   @override
   String get accountsStandardIntro =>
-      'Akun-akun ini memakai alamat biasa. Alamat ini tidak aman kuantum.';
+      'Akun-akun ini memakai alamat standar. Anda bisa meningkatkannya untuk mendapatkan lapisan keamanan ekstra.';
 
   @override
   String get accountsUpgradeStandard => 'Tingkatkan ke aman kuantum';
 
   @override
   String get accountsQuantumNotReady =>
-      'Dompet ini belum punya alamat aman kuantum.';
+      'Dompet ini belum memiliki alamat aman kuantumnya.';
 
   @override
   String get upgradeQuantumReadyNothing =>

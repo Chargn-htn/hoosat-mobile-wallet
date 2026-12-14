@@ -3082,7 +3082,7 @@ abstract class AppLocalizations {
   /// No description provided for @receiveQuantumNote.
   ///
   /// In en, this message translates to:
-  /// **'This address is quantum-safe. A few wallets and exchanges cannot pay it yet. If a payment will not go through, use a standard address instead.'**
+  /// **'This address has the extra layer of security. A few wallets and exchanges cannot send to it yet. If a payment will not go through, use a standard address instead.'**
   String get receiveQuantumNote;
 
   /// No description provided for @receiveUseStandard.
@@ -3100,19 +3100,19 @@ abstract class AppLocalizations {
   /// No description provided for @receiveStandardWarning.
   ///
   /// In en, this message translates to:
-  /// **'A standard address is not quantum-safe. Coins sent here stay exposed until you move them to your quantum-safe address.'**
+  /// **'A standard address works everywhere, but it does not have the extra layer of security. Coins received here stay on a standard address until you upgrade them.'**
   String get receiveStandardWarning;
 
   /// No description provided for @upgradeQuantumTitle.
   ///
   /// In en, this message translates to:
-  /// **'Make your wallet quantum-safe'**
+  /// **'Add extra security to your wallet'**
   String get upgradeQuantumTitle;
 
   /// No description provided for @upgradeQuantumCardText.
   ///
   /// In en, this message translates to:
-  /// **'Move your coins to a quantum-safe address. One tap, and the app does the rest.'**
+  /// **'Give your coins an extra layer of security. One tap, and the app does the rest.'**
   String get upgradeQuantumCardText;
 
   /// No description provided for @upgradeQuantumButton.
@@ -3136,7 +3136,7 @@ abstract class AppLocalizations {
   /// No description provided for @upgradeQuantumExplain.
   ///
   /// In en, this message translates to:
-  /// **'One day, quantum computers could break the keys that protect standard addresses. Quantum-safe addresses use a new kind of key that they cannot break. Upgrading moves your coins from your standard addresses to your own quantum-safe address.'**
+  /// **'Quantum-safe addresses add an extra layer of security to your coins. Upgrading moves your coins from your standard addresses to your own quantum-safe address. It is optional, and you stay in control of your coins the whole time.'**
   String get upgradeQuantumExplain;
 
   /// No description provided for @upgradeQuantumFee.
@@ -3167,13 +3167,13 @@ abstract class AppLocalizations {
   /// No description provided for @upgradeQuantumAllSafe.
   ///
   /// In en, this message translates to:
-  /// **'All your coins are quantum-safe.'**
+  /// **'All your coins have the extra layer of security.'**
   String get upgradeQuantumAllSafe;
 
   /// No description provided for @upgradeQuantumDone.
   ///
   /// In en, this message translates to:
-  /// **'Done. Your coins are now on your quantum-safe address.'**
+  /// **'Done. Your coins now have the extra layer of security.'**
   String get upgradeQuantumDone;
 
   /// No description provided for @upgradeQuantumMoreOptions.
@@ -3191,25 +3191,25 @@ abstract class AppLocalizations {
   /// No description provided for @upgradeQuantumBlockedPassphrase.
   ///
   /// In en, this message translates to:
-  /// **'This wallet uses an extra secret word (a passphrase). Other Hoosat wallets cannot open quantum-safe coins made from such a wallet, so the upgrade is not available for it. Your coins are safe and the wallet works as before. To become quantum-safe, create a new wallet and send your coins to it.'**
+  /// **'This wallet uses an extra secret word (a passphrase), so the quantum-safe upgrade is not available for it: other Hoosat wallets would not be able to open those coins. Your coins are safe and the wallet works as before. To add the extra security, create a new wallet and send your coins to it.'**
   String get upgradeQuantumBlockedPassphrase;
 
   /// No description provided for @upgradeQuantumBlockedViewOnly.
   ///
   /// In en, this message translates to:
-  /// **'This is a view-only wallet. It cannot hold quantum-safe coins.'**
+  /// **'This is a view-only wallet, so it cannot be upgraded.'**
   String get upgradeQuantumBlockedViewOnly;
 
   /// No description provided for @upgradeQuantumBlockedLegacy.
   ///
   /// In en, this message translates to:
-  /// **'This older type of wallet cannot hold quantum-safe coins. Create a new wallet and send your coins to it.'**
+  /// **'This older type of wallet cannot be upgraded. To add the extra security, create a new wallet and send your coins to it.'**
   String get upgradeQuantumBlockedLegacy;
 
   /// No description provided for @upgradeQuantumSetupFailed.
   ///
   /// In en, this message translates to:
-  /// **'Could not set up the quantum-safe addresses. Your coins are safe. Please try again.'**
+  /// **'Could not set up the extra security addresses. Your coins are safe. Please try again.'**
   String get upgradeQuantumSetupFailed;
 
   /// No description provided for @upgradeQuantumProgress.
@@ -3233,7 +3233,7 @@ abstract class AppLocalizations {
   /// No description provided for @newStandardWalletNote.
   ///
   /// In en, this message translates to:
-  /// **'A standard wallet is not quantum-safe. You can upgrade it later.'**
+  /// **'A standard wallet does not have the extra layer of security. You can upgrade it any time.'**
   String get newStandardWalletNote;
 
   /// No description provided for @upgradeQuantumAccountsNote.
@@ -3293,13 +3293,13 @@ abstract class AppLocalizations {
   /// No description provided for @accountsQuantumIntro.
   ///
   /// In en, this message translates to:
-  /// **'These accounts keep your coins on quantum-safe addresses.'**
+  /// **'These accounts have the extra layer of security (quantum-safe addresses).'**
   String get accountsQuantumIntro;
 
   /// No description provided for @accountsStandardIntro.
   ///
   /// In en, this message translates to:
-  /// **'These accounts use ordinary addresses. They are not quantum-safe.'**
+  /// **'These accounts use standard addresses. You can upgrade them for an extra layer of security.'**
   String get accountsStandardIntro;
 
   /// No description provided for @accountsUpgradeStandard.
@@ -3311,7 +3311,7 @@ abstract class AppLocalizations {
   /// No description provided for @accountsQuantumNotReady.
   ///
   /// In en, this message translates to:
-  /// **'This wallet has no quantum-safe addresses yet.'**
+  /// **'This wallet does not have its quantum-safe addresses yet.'**
   String get accountsQuantumNotReady;
 
   /// No description provided for @upgradeQuantumReadyNothing.
