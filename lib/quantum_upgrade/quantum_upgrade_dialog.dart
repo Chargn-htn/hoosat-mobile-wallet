@@ -5,6 +5,7 @@ import '../app_providers.dart';
 import '../app_router.dart';
 import '../hoosat/hoosat.dart';
 import '../l10n/l10n.dart';
+import '../settings/wallet_accounts.dart';
 import '../settings_advanced/compound_runner.dart' show CompoundPacer;
 import '../transactions/live_feeds.dart';
 import '../util/friendly_error.dart';
@@ -15,6 +16,7 @@ import '../wallet_address/quantum_discovery.dart';
 import '../wallet_address/quantum_pool.dart';
 import '../widgets/app_simpledialog.dart';
 import '../widgets/hs_kit.dart';
+import 'quantum_routing.dart';
 import 'quantum_status.dart';
 import 'upgrade_plan.dart';
 import 'upgrade_runner.dart';
@@ -120,18 +122,63 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
             : amount == null
                 ? const UpgradeSelection.all()
                 : UpgradeSelection.amount(amount);
-        target = chooseUpgradeTarget(
-          ref.read(liveUtxosProvider),
-          selection,
-          skipAddresses: ref.read(accountAddressesProvider),
-        );
+        target = chooseUpgradeTarget(ref.read(liveUtxosProvider), selection);
         _target = target;
       }
 
-      // 3. move them.
+      // 3. work out where each chosen coin goes: Main's coins to Main
+      //    (quantum-safe), a standard account's coins to the quantum-safe
+      //    account with the same name (made the first time).
+      final notifier = ref.read(addressNotifierProvider);
+      final accountsNotifier = ref.read(walletAccountsProvider.notifier);
+      final mainDestination = notifier.quantumReceiveAddress?.encoded;
+      if (mainDestination == null) {
+        if (mounted) setState(() => _setupError = l10n.upgradeQuantumSetupFailed);
+        return;
+      }
+      final chosen = [
+        for (final u in ref.read(liveUtxosProvider))
+          if (target.keys.contains(coinKey(u))) u
+      ];
+      final standardAccounts = {
+        for (final a in ref.read(walletAccountsProvider).accounts)
+          if (!isQuantumAddressString(a.address)) a.address: a.label
+      };
+      final destinations = await routeUpgrade(
+        coins: chosen,
+        standardAccountAddresses: standardAccounts.keys.toSet(),
+        mainDestination: mainDestination,
+        quantumAccountFor: (standardAddress) async {
+          final label = standardAccounts[standardAddress]!;
+          final existing = ref
+              .read(walletAccountsProvider)
+              .accounts
+              .where((a) =>
+                  isQuantumAddressString(a.address) &&
+                  a.label.toLowerCase() == label.toLowerCase())
+              .firstOrNull;
+          if (existing != null) {
+            if (existing.archived) {
+              await accountsNotifier.restoreAccount(existing.address);
+            }
+            return existing.address;
+          }
+          final fresh = await notifier.takeQuantumAccountAddress();
+          if (fresh == null) return null;
+          await accountsNotifier.addAccount(
+              address: fresh.encoded, label: label);
+          return fresh.encoded;
+        },
+      );
+      if (destinations.isEmpty) {
+        if (mounted) setState(() => _setupError = l10n.upgradeQuantumSetupFailed);
+        return;
+      }
+
+      // 4. move them.
       final runner = QuantumUpgradeRunner(
         WalletQuantumUpgradeEnv(ref, alive: () => mounted),
-        targetKeys: target.keys,
+        destinations: destinations,
         pacer: _pacer,
       );
       _runner = runner;
@@ -176,10 +223,9 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
   /// first, as a short list to tick. Shows the 100 largest.
   Widget _buildCoinPicker(String symbol) {
     final styles = ref.watch(stylesProvider);
-    final accounts = ref.watch(accountAddressesProvider);
     final coins = [
       for (final u in ref.watch(liveUtxosProvider))
-        if (isClassicCoin(u) && isWorthMoving(u) && !accounts.contains(u.address)) u
+        if (isClassicCoin(u) && isWorthMoving(u)) u
     ]..sort((a, b) => b.utxoEntry.amount.compareTo(a.utxoEntry.amount));
     final shown = coins.take(100).toList();
     return ConstrainedBox(
@@ -259,7 +305,7 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
                 const SizedBox(height: 8),
                 Text(l10n.upgradeQuantumAllSafe, style: styles.textStyleParagraph),
               ],
-              if (ref.watch(accountAddressesProvider).isNotEmpty &&
+              if (ref.watch(walletAccountsProvider).accounts.isNotEmpty &&
                   status.offersUpgrade) ...[
                 const SizedBox(height: 8),
                 Text(l10n.upgradeQuantumAccountsNote,

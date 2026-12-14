@@ -260,26 +260,43 @@ void main() {
     expect(() => signer.signManyQuantum([msg], stranger), throwsException);
   });
 
-  test('Main\'s change in a quantum wallet is the quantum change address (review fix)',
+  test('change stays on the side the money came from (standard / quantum-safe / Any)',
       () async {
     final plain = await notifier.changeAddressFor(ChangeAddressMode.keepPerAddress);
     expect(plain.type, AddressType.receive, reason: 'no pool: unchanged');
     await ensureQuantumPool(
         auth: auth, addresses: notifier, network: HoosatNetwork.mainnet);
-    final main = await notifier.changeAddressFor(ChangeAddressMode.keepPerAddress);
-    expect(main.type, AddressType.quantumChange);
-    // the main address object itself (what the Send screen passes for "Main")
-    final viaMainObject = await notifier.changeAddressFor(
-        ChangeAddressMode.keepPerAddress,
+    // Main (standard): its own, standard
+    final mainStd = await notifier.changeAddressFor(ChangeAddressMode.keepPerAddress,
         fromAddress: notifier.defaultReceiveAddress);
-    expect(viaMainObject.type, AddressType.quantumChange);
-    // a specific (account) address keeps its own change, as before
+    expect(mainStd.type, AddressType.receive);
+    // Main (quantum-safe) is stood for by quantum address 0
+    final mainQ = notifier.quantumReceiveAddressAt(0)!;
+    final q = await notifier.changeAddressFor(ChangeAddressMode.keepPerAddress,
+        fromAddress: mainQ);
+    expect(q.type, AddressType.quantumChange);
+    // a quantum-safe ACCOUNT keeps its own change
+    final qAcct = notifier.quantumReceiveAddressAt(3)!;
+    final kept = await notifier.changeAddressFor(ChangeAddressMode.keepPerAddress,
+        fromAddress: qAcct);
+    expect(kept.encoded, qAcct.encoded);
+    // a standard account keeps its own change
     final acct = notifier.getReceiveAddressWithIndex(5)!;
-    final kept = await notifier.changeAddressFor(
+    final keptStd = await notifier.changeAddressFor(
         ChangeAddressMode.keepPerAddress, fromAddress: acct);
-    expect(kept.encoded, acct.encoded);
-    final next = await notifier.changeAddressFor(ChangeAddressMode.private);
-    expect(next.type, AddressType.quantumChange);
+    expect(keptStd.encoded, acct.encoded);
+    // Any (mixed): quantum-safe change
+    final any = await notifier.changeAddressFor(ChangeAddressMode.keepPerAddress);
+    expect(any.type, AddressType.quantumChange);
+    // the "private" mode follows the same sides
+    expect((await notifier.changeAddressFor(ChangeAddressMode.private,
+            fromAddress: mainQ)).type,
+        AddressType.quantumChange);
+    expect((await notifier.changeAddressFor(ChangeAddressMode.private,
+            fromAddress: notifier.defaultReceiveAddress)).type,
+        AddressType.change);
+    expect((await notifier.changeAddressFor(ChangeAddressMode.private)).type,
+        AddressType.quantumChange);
   });
 
   test('a half-made pool (receive chain only) does not count as quantum-enabled',

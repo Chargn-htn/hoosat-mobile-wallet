@@ -129,6 +129,18 @@ class WalletAddressNotifier extends SafeChangeNotifier
     }
   }
 
+  /// Takes the next unused quantum-safe address for a new quantum-safe ACCOUNT
+  /// and marks it used, so Main's receive rotation moves on. Index 0 stands for
+  /// Main (quantum-safe) and is never taken. Null when the pool has no room.
+  Future<WalletAddress?> takeQuantumAccountAddress() async {
+    var i = _quantumReceive.nextUnusedIndex;
+    if (i < 1) i = 1;
+    final a = _quantumReceive.addressAtIndex(i);
+    if (a == null) return null;
+    await markUsed([a.encoded]);
+    return a;
+  }
+
   bool containsQuantumAddress(String address) =>
       quantumPathOf(address) != null;
 
@@ -174,22 +186,24 @@ class WalletAddressNotifier extends SafeChangeNotifier
     ChangeAddressMode mode, {
     WalletAddress? fromAddress,
   }) async {
+    // The wallet keeps standard and quantum-safe money apart, so change stays
+    // on the side the money came from: standard coins' change stays standard,
+    // quantum-safe coins' change stays quantum-safe (spending a quantum-safe
+    // coin must never leave change on a standard address: the HTND 2.19.1
+    // trap). "Any" can mix both, so its change goes quantum-safe.
+    final from = fromAddress;
+    final fromQuantum = from != null && from.type.isQuantum;
+    final isMainQuantum =
+        fromQuantum && from.type == AddressType.quantumReceive && from.index == 0;
     if (mode == ChangeAddressMode.keepPerAddress) {
-      // "Main" (the main address, or "Any" = null): in a wallet with a
-      // quantum-safe pool its change goes to the quantum-safe change address,
-      // because Main's coins may include quantum-safe ones whose change must
-      // never land on a standard address. A named account keeps its own change.
-      final isMain =
-          fromAddress == null || fromAddress.encoded == defaultReceiveAddress.encoded;
-      if (!isMain) return fromAddress;
-      return quantumChangeAddress ?? fromAddress ?? defaultReceiveAddress;
+      if (from == null) return quantumChangeAddress ?? defaultReceiveAddress;
+      if (isMainQuantum) return quantumChangeAddress ?? from;
+      return from; // Main (standard), or an account of either kind: its own
     }
-    // A wallet with a quantum-safe pool hands change back to its quantum-safe
-    // change address: spending a quantum-safe coin must never leave the change
-    // on a standard address (the HTND 2.19.1 trap), and for a payment made
-    // from standard coins it upgrades the change for free.
-    final quantumChange = quantumChangeAddress;
-    if (quantumChange != null) return quantumChange;
+    if (from == null ? hasQuantum : fromQuantum) {
+      final quantumChange = quantumChangeAddress;
+      if (quantumChange != null) return quantumChange;
+    }
     return nextChangeAddress;
   }
 

@@ -9,6 +9,8 @@ import '../l10n/l10n.dart';
 import '../settings/wallet_accounts.dart';
 import '../util/numberutil.dart';
 import '../wallet_address/account_adoption.dart';
+import '../quantum_upgrade/quantum_status.dart';
+import '../quantum_upgrade/quantum_upgrade_card.dart';
 import '../util/ui_util.dart';
 import '../widgets/app_simpledialog.dart';
 import '../widgets/qr_code_widget.dart';
@@ -22,6 +24,11 @@ import 'account_label_dialog.dart';
 /// archivable) plus any additional addresses the user has added. Reachable
 /// from the Advanced menu; the real home screen (step 13e) will surface
 /// this more prominently once it's built.
+/// Which list the Accounts screen shows: true = quantum-safe, false = standard,
+/// null = pick by itself (quantum-safe when the wallet has quantum-safe
+/// addresses, otherwise standard).
+final accountsKindProvider = StateProvider.autoDispose<bool?>((ref) => null);
+
 class AccountsScreen extends ConsumerWidget {
   /// true when shown as the Accounts tab (page header), false as a sheet.
   final bool isTab;
@@ -35,14 +42,25 @@ class AccountsScreen extends ConsumerWidget {
 
     final addressNotifier = ref.watch(addressNotifierProvider);
     final mainAddress = addressNotifier.defaultReceiveAddress;
-    final active = ref.watch(activeAdditionalAccountsProvider);
-    final archived = ref.watch(archivedAdditionalAccountsProvider);
+    final allActive = ref.watch(activeAdditionalAccountsProvider);
+    final allArchived = ref.watch(archivedAdditionalAccountsProvider);
     final kasSymbol = ref.watch(kasSymbolProvider);
+
+    // Standard and quantum-safe money are listed apart, on two tabs.
+    final mainQuantum = ref.watch(mainQuantumAddressProvider);
+    final hasQuantum = mainQuantum != null;
+    final quantumTab = (ref.watch(accountsKindProvider) ?? hasQuantum) && hasQuantum;
+    final qStatus = ref.watch(quantumStatusProvider);
+    bool kindMatches(String address) =>
+        isQuantumAddressString(address) == quantumTab;
+    final active = allActive.where((a) => kindMatches(a.address)).toList();
+    final archived = allArchived.where((a) => kindMatches(a.address)).toList();
 
     final allAddresses = [
       mainAddress.encoded,
-      ...active.map((a) => a.address),
-      ...archived.map((a) => a.address),
+      if (mainQuantum != null) mainQuantum,
+      ...allActive.map((a) => a.address),
+      ...allArchived.map((a) => a.address),
     ];
     final allAddressesKey = allAddresses.join(',');
 
@@ -56,7 +74,7 @@ class AccountsScreen extends ConsumerWidget {
             .where((b) => b.balance.toInt() > 0)
             .map((b) => b.address)
             .toSet();
-        final archivedAddresses = archived.map((a) => a.address).toSet();
+        final archivedAddresses = allArchived.map((a) => a.address).toSet();
         final fundedArchived = funded.intersection(archivedAddresses);
         if (fundedArchived.isNotEmpty) {
           ref.read(walletAccountsProvider.notifier).unarchiveFunded(funded);
@@ -68,7 +86,9 @@ class AccountsScreen extends ConsumerWidget {
     String balanceFor(String address) {
       final Amount amount = address == mainAddress.encoded
           ? ref.watch(mainBalanceProvider)
-          : ref.watch(balanceForAddressProvider(address));
+          : (mainQuantum != null && address == mainQuantum)
+              ? ref.watch(mainQuantumBalanceProvider)
+              : ref.watch(balanceForAddressProvider(address));
       return '${NumberUtil.formatedAmount(amount)} $kasSymbol';
     }
 
@@ -77,8 +97,18 @@ class AccountsScreen extends ConsumerWidget {
       if (label == null) return;
 
       try {
-        final newAddress = addressNotifier.receiveAddress.encoded;
-        await addressNotifier.addNewReceiveAddress();
+        final String newAddress;
+        if (quantumTab) {
+          // a quantum-safe account takes the next free quantum-safe address
+          final fresh = await addressNotifier.takeQuantumAccountAddress();
+          if (fresh == null) {
+            throw Exception('No quantum-safe address is free right now.');
+          }
+          newAddress = fresh.encoded;
+        } else {
+          newAddress = addressNotifier.receiveAddress.encoded;
+          await addressNotifier.addNewReceiveAddress();
+        }
         await ref.read(walletAccountsProvider.notifier).addAccount(
               address: newAddress,
               label: label,
@@ -223,9 +253,28 @@ class AccountsScreen extends ConsumerWidget {
     );
     final list = HsMenuList(children: [
 
+          if (hasQuantum)
+            _KindTabs(
+              quantum: quantumTab,
+              onChanged: (q) =>
+                  ref.read(accountsKindProvider.notifier).state = q,
+            ),
+          if (hasQuantum)
+            HsNote(quantumTab
+                ? l10n.accountsQuantumIntro
+                : l10n.accountsStandardIntro),
+          if (hasQuantum && !quantumTab && qStatus.offersUpgrade)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
+              child: OutlinedButton(
+                key: const Key('accounts-upgrade'),
+                onPressed: () => openQuantumUpgrade(context, ref),
+                child: Text(l10n.accountsUpgradeStandard),
+              ),
+            ),
           accountRow(
             label: l10n.mainAccountLabel,
-            address: mainAddress.encoded,
+            address: quantumTab ? mainQuantum : mainAddress.encoded,
           ),
           Divider(height: 1, color: theme.text15),
           for (final account in active) ...[
@@ -290,6 +339,67 @@ class AccountsScreen extends ConsumerWidget {
             active.length < maxActiveAdditionalAccounts ? addAccount : null,
       ),
       mainWidget: list,
+    );
+  }
+}
+
+/// The two lists of the Accounts screen: quantum-safe and standard.
+class _KindTabs extends ConsumerWidget {
+  const _KindTabs({required this.quantum, required this.onChanged});
+  final bool quantum;
+  final ValueChanged<bool> onChanged;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final theme = ref.watch(themeProvider);
+    final l10n = l10nOf(context);
+    Widget tab(String text, bool value, Key key) {
+      final selected = quantum == value;
+      return Expanded(
+        child: InkWell(
+          key: key,
+          borderRadius: BorderRadius.circular(14),
+          onTap: () => onChanged(value),
+          child: Container(
+            padding: const EdgeInsets.symmetric(vertical: 10),
+            decoration: BoxDecoration(
+              color: selected ? theme.primary15 : Colors.transparent,
+              borderRadius: BorderRadius.circular(14),
+              border: Border.all(
+                  color: selected ? theme.primary : theme.text15, width: 1.2),
+            ),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                if (value)
+                  Padding(
+                    padding: const EdgeInsets.only(right: 6),
+                    child: Icon(Icons.verified_user,
+                        size: 16, color: selected ? theme.primary : theme.text60),
+                  ),
+                Text(
+                  text,
+                  style: TextStyle(
+                    fontWeight: FontWeight.w700,
+                    color: selected ? theme.text : theme.text60,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+    }
+
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 4),
+      child: Row(
+        children: [
+          tab(l10n.accountsTabQuantum, true, const Key('accounts-tab-quantum')),
+          const SizedBox(width: 10),
+          tab(l10n.accountsTabStandard, false, const Key('accounts-tab-standard')),
+        ],
+      ),
     );
   }
 }

@@ -21,10 +21,6 @@ abstract class QuantumUpgradeEnv {
   double daaPerSecond();
   bool get walletLocked;
 
-  /// The wallet's own quantum-safe address the coins go to (never anyone
-  /// else's: the runner refuses anything this does not return).
-  String quantumDestination();
-
   /// Is [address] one of this wallet's quantum-safe pool addresses?
   bool isOwnQuantumAddress(String address);
 
@@ -87,7 +83,11 @@ enum _Outcome { ok, locked, tooNew, unknown, failed, stopped }
 /// fixed when it started.
 class QuantumUpgradeRunner {
   final QuantumUpgradeEnv env;
-  final Set<String> targetKeys;
+
+  /// The chosen coins (by coin key), each with the wallet's own quantum-safe
+  /// address it moves to. Fixed when the upgrade starts.
+  final Map<String, String> destinations;
+  Set<String> get targetKeys => destinations.keys.toSet();
   final CompoundPacer pacer;
   final Duration rateLimitWait;
   final Duration settleWait;
@@ -99,7 +99,7 @@ class QuantumUpgradeRunner {
 
   QuantumUpgradeRunner(
     this.env, {
-    required this.targetKeys,
+    required this.destinations,
     CompoundPacer? pacer,
     this.rateLimitWait = const Duration(seconds: 30),
     this.settleWait = const Duration(seconds: 12),
@@ -142,7 +142,7 @@ class QuantumUpgradeRunner {
   /// The chosen coins that still sit on a classic address.
   List<Utxo> _remaining() => [
         for (final u in env.allCoins())
-          if (targetKeys.contains(coinKey(u)) && isClassicCoin(u)) u,
+          if (destinations.containsKey(coinKey(u)) && isClassicCoin(u)) u,
       ];
 
   Stream<UpgradeProgress> run() {
@@ -183,10 +183,9 @@ class QuantumUpgradeRunner {
   }
 
   Future<void> _run(StreamController<UpgradeProgress> out) async {
-    final destination = env.quantumDestination();
     // The one thing that must never go wrong: the coins go to THIS wallet's own
-    // quantum-safe address, and nowhere else.
-    if (!env.isOwnQuantumAddress(destination)) {
+    // quantum-safe addresses, and nowhere else.
+    if (destinations.values.any((d) => !env.isOwnQuantumAddress(d))) {
       out.add(_p(UpgradePhase.failed,
           'The wallet has no quantum-safe address to move the coins to yet.'));
       return;
@@ -226,7 +225,7 @@ class QuantumUpgradeRunner {
 
       final chunks = planUpgradeRound(
         spendable: env.spendableCoins(),
-        targetKeys: targetKeys,
+        destinations: destinations,
         chunkSize: chunkSize,
       );
 
@@ -239,7 +238,7 @@ class QuantumUpgradeRunner {
         out.add(_p(UpgradePhase.moving, 'Moved 0 of ${chunks.length} batches',
             sent: 0, total: chunks.length));
         var settleNow = false;
-        for (final chunk in chunks) {
+        for (final (destination, chunk) in chunks) {
           final outcome =
               await _sendWithRetry(destination, chunk, out, sent, chunks.length);
           if (outcome == _Outcome.ok) {

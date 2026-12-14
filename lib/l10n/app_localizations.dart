@@ -3239,7 +3239,7 @@ abstract class AppLocalizations {
   /// No description provided for @upgradeQuantumAccountsNote.
   ///
   /// In en, this message translates to:
-  /// **'Money you set aside in accounts is not moved.'**
+  /// **'Each of your accounts moves into a quantum-safe account with the same name.'**
   String get upgradeQuantumAccountsNote;
 
   /// No description provided for @upgradeQuantumChooseCoins.
@@ -3253,6 +3253,66 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count} coins chosen'**
   String upgradeQuantumCoinsChosen(String count);
+
+  /// No description provided for @scopeMainStandard.
+  ///
+  /// In en, this message translates to:
+  /// **'Main (standard)'**
+  String get scopeMainStandard;
+
+  /// No description provided for @scopeMainQuantum.
+  ///
+  /// In en, this message translates to:
+  /// **'Main (quantum-safe)'**
+  String get scopeMainQuantum;
+
+  /// No description provided for @scopeAccountStandard.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} (standard)'**
+  String scopeAccountStandard(String name);
+
+  /// No description provided for @scopeAccountQuantum.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} (quantum-safe)'**
+  String scopeAccountQuantum(String name);
+
+  /// No description provided for @accountsTabQuantum.
+  ///
+  /// In en, this message translates to:
+  /// **'Quantum-safe'**
+  String get accountsTabQuantum;
+
+  /// No description provided for @accountsTabStandard.
+  ///
+  /// In en, this message translates to:
+  /// **'Standard'**
+  String get accountsTabStandard;
+
+  /// No description provided for @accountsQuantumIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'These accounts keep your coins on quantum-safe addresses.'**
+  String get accountsQuantumIntro;
+
+  /// No description provided for @accountsStandardIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'These accounts use ordinary addresses. They are not quantum-safe.'**
+  String get accountsStandardIntro;
+
+  /// No description provided for @accountsUpgradeStandard.
+  ///
+  /// In en, this message translates to:
+  /// **'Upgrade to quantum-safe'**
+  String get accountsUpgradeStandard;
+
+  /// No description provided for @accountsQuantumNotReady.
+  ///
+  /// In en, this message translates to:
+  /// **'This wallet has no quantum-safe addresses yet.'**
+  String get accountsQuantumNotReady;
 }
 
 class _AppLocalizationsDelegate

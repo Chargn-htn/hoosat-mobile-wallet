@@ -38,11 +38,8 @@ Utxo coin(String address, BigInt amount, {int daa = 0}) => Utxo(
 /// A pretend wallet + node: the clock and the chain's DAA score move only when
 /// the runner waits, so a test that "waits minutes" finishes at once.
 class FakeEnv implements QuantumUpgradeEnv {
-  FakeEnv(this.coins, {this.destination = ''}) {
-    if (destination.isEmpty) destination = _quantumMain;
-  }
+  FakeEnv(this.coins);
   List<Utxo> coins;
-  String destination;
   bool locked = false;
   int scoreNow = 100000;
   DateTime clock = DateTime(2026, 12, 14);
@@ -68,8 +65,6 @@ class FakeEnv implements QuantumUpgradeEnv {
   double daaPerSecond() => 5;
   @override
   bool get walletLocked => locked;
-  @override
-  String quantumDestination() => destination;
   @override
   bool isOwnQuantumAddress(String a) => a == _quantumMain;
   @override
@@ -163,26 +158,43 @@ void main() {
     test('200 coins make chunks of 84, 84, 32, largest first, target only', () {
       final coins = [for (var i = 0; i < 200; i++) coin(_classicA, hoo(1 + i))];
       final extra = coin(_classicA, hoo(500)); // not in the target
-      final target = {for (final u in coins) coinKey(u)};
-      final chunks = planUpgradeRound(
-          spendable: [...coins, extra], targetKeys: target);
-      expect(chunks.map((c) => c.length), [84, 84, 32]);
-      expect(chunks.first.first.utxoEntry.amount, hoo(200));
-      expect(chunks.expand((c) => c).any((u) => coinKey(u) == coinKey(extra)),
+      final dest = {for (final u in coins) coinKey(u): _quantumMain};
+      final chunks =
+          planUpgradeRound(spendable: [...coins, extra], destinations: dest);
+      expect(chunks.map((c) => c.$2.length), [84, 84, 32]);
+      expect(chunks.map((c) => c.$1).toSet(), {_quantumMain});
+      expect(chunks.first.$2.first.utxoEntry.amount, hoo(200));
+      expect(chunks.expand((c) => c.$2).any((u) => coinKey(u) == coinKey(extra)),
           isFalse);
+    });
+
+    test('coins for different destinations never share a transaction', () {
+      final a = [for (var i = 0; i < 3; i++) coin(_classicA, hoo(1 + i))];
+      final b = [for (var i = 0; i < 2; i++) coin(_classicB, hoo(5 + i))];
+      final dest = {
+        for (final u in a) coinKey(u): _quantumMain,
+        for (final u in b) coinKey(u): _quantumOther,
+      };
+      final chunks = planUpgradeRound(spendable: [...a, ...b], destinations: dest);
+      expect(chunks.length, 2);
+      for (final (d, coins) in chunks) {
+        expect(coins.every((u) => dest[coinKey(u)] == d), isTrue);
+      }
     });
 
     test('a quantum coin in the target set is still never planned', () {
       final q = coin(_quantumMain, hoo(5));
-      final chunks =
-          planUpgradeRound(spendable: [q], targetKeys: {coinKey(q)});
+      final chunks = planUpgradeRound(
+          spendable: [q], destinations: {coinKey(q): _quantumMain});
       expect(chunks, isEmpty);
     });
   });
 
   group('the runner', () {
-    QuantumUpgradeRunner runner(FakeEnv env, Set<String> keys) =>
-        QuantumUpgradeRunner(env, targetKeys: keys);
+    QuantumUpgradeRunner runner(FakeEnv env, Set<String> keys,
+            {String to = ''}) =>
+        QuantumUpgradeRunner(env,
+            destinations: {for (final k in keys) k: to.isEmpty ? _quantumMain : to});
 
     test('moves every chosen coin to the wallet\'s own quantum address',
         () async {
@@ -253,13 +265,13 @@ void main() {
     test('a destination that is not the wallet\'s own quantum address: nothing is sent',
         () async {
       final coins = [for (var i = 0; i < 4; i++) coin(_classicA, hoo(3))];
-      final env = FakeEnv(coins, destination: _quantumOther);
+      final env = FakeEnv(coins);
       final keys = chooseUpgradeTarget(coins, const UpgradeSelection.all()).keys;
-      final progress = await runAll(runner(env, keys));
+      final progress = await runAll(runner(env, keys, to: _quantumOther));
       expect(progress.last.phase, UpgradePhase.failed);
       expect(env.sends, isEmpty);
-      final classicDest = FakeEnv(coins, destination: _classicA);
-      final p2 = await runAll(runner(classicDest, keys));
+      final classicDest = FakeEnv(coins);
+      final p2 = await runAll(runner(classicDest, keys, to: _classicA));
       expect(p2.last.phase, UpgradePhase.failed);
       expect(classicDest.sends, isEmpty);
     });

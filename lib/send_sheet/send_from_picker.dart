@@ -5,7 +5,7 @@ import '../app_providers.dart';
 import '../app_router.dart';
 import '../l10n/l10n.dart';
 import '../settings/wallet_accounts.dart';
-import '../wallet_address/account_display_name_provider.dart';
+import '../wallet_address/scope_labels.dart';
 import '../widgets/app_simpledialog.dart';
 import 'send_from_providers.dart';
 
@@ -27,16 +27,9 @@ class SendFromRow extends ConsumerWidget {
     final l10n = l10nOf(context);
 
     final fromAddress = ref.watch(sendFromAddressProvider);
-    final mainAddress = ref.watch(addressNotifierProvider).defaultReceiveAddress;
     final label = fromAddress == null
         ? l10n.sendFromAny
-        : resolveAccountDisplayName(
-            ref: ref,
-            encodedAddress: fromAddress.encoded,
-            mainAddress: mainAddress.encoded,
-            mainLabel: l10n.mainAccountLabel,
-            fallbackName: fromAddress.name,
-          );
+        : scopeDisplayName(ref: ref, l10n: l10n, address: fromAddress);
 
     return InkWell(
       onTap: () => showSendFromDialog(context, ref),
@@ -90,8 +83,22 @@ class SendFromDialog extends ConsumerWidget {
     final addressNotifier = ref.watch(addressNotifierProvider);
     final mainAddress = addressNotifier.defaultReceiveAddress;
     final active = ref.watch(activeAdditionalAccountsProvider);
+    final mainQuantum = ref.watch(mainQuantumAddressProvider);
+    final notifier = ref.watch(addressNotifierProvider);
 
     final style = styles.textStyleDialogOptions;
+    // Standard accounts first, then the quantum-safe ones, each marked.
+    final standardAccounts =
+        active.where((a) => !isQuantumAddressString(a.address)).toList();
+    final quantumAccounts =
+        active.where((a) => isQuantumAddressString(a.address)).toList();
+    String nameOf(String address, String label) {
+      final wa = notifier.getAddress(address);
+      if (mainQuantum == null || wa == null) return label;
+      return wa.type.isQuantum
+          ? l10n.scopeAccountQuantum(label)
+          : l10n.scopeAccountStandard(label);
+    }
 
     return AppSimpleDialog(
       title: Padding(
@@ -116,10 +123,22 @@ class SendFromDialog extends ConsumerWidget {
           ),
           child: Padding(
             padding: const EdgeInsets.symmetric(vertical: 8),
-            child: Text(l10n.mainAccountLabel, style: style),
+            child: Text(
+                mainQuantum == null
+                    ? l10n.mainAccountLabel
+                    : l10n.scopeMainStandard,
+                style: style),
           ),
         ),
-        for (final account in active)
+        if (mainQuantum != null)
+          SimpleDialogOption(
+            onPressed: () => appRouter.pop(context, withResult: mainQuantum),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(vertical: 8),
+              child: Text(l10n.scopeMainQuantum, style: style),
+            ),
+          ),
+        for (final account in [...standardAccounts, ...quantumAccounts])
           SimpleDialogOption(
             onPressed: () => appRouter.pop(
               context,
@@ -127,7 +146,7 @@ class SendFromDialog extends ConsumerWidget {
             ),
             child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 8),
-              child: Text(account.label, style: style),
+              child: Text(nameOf(account.address, account.label), style: style),
             ),
           ),
       ],

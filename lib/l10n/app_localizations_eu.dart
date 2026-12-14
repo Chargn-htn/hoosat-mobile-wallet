@@ -1717,4 +1717,41 @@ class AppLocalizationsEu extends AppLocalizations {
   String upgradeQuantumCoinsChosen(String count) {
     return '$count txanpon aukeratuta';
   }
+
+  @override
+  String get scopeMainStandard => 'Main (standard)';
+
+  @override
+  String get scopeMainQuantum => 'Main (quantum-safe)';
+
+  @override
+  String scopeAccountStandard(String name) {
+    return '$name (standard)';
+  }
+
+  @override
+  String scopeAccountQuantum(String name) {
+    return '$name (quantum-safe)';
+  }
+
+  @override
+  String get accountsTabQuantum => 'Quantum-safe';
+
+  @override
+  String get accountsTabStandard => 'Standard';
+
+  @override
+  String get accountsQuantumIntro =>
+      'These accounts keep your coins on quantum-safe addresses.';
+
+  @override
+  String get accountsStandardIntro =>
+      'These accounts use ordinary addresses. They are not quantum-safe.';
+
+  @override
+  String get accountsUpgradeStandard => 'Upgrade to quantum-safe';
+
+  @override
+  String get accountsQuantumNotReady =>
+      'This wallet has no quantum-safe addresses yet.';
 }

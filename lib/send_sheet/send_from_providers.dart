@@ -24,6 +24,7 @@ final sendSpendableUtxosForProvider =
     fromAddress: address?.encoded,
     mainAddress: ref.watch(mainAddressProvider),
     accountAddresses: ref.watch(accountAddressesProvider),
+    mainQuantumAddress: ref.watch(mainQuantumAddressProvider),
   );
 });
 

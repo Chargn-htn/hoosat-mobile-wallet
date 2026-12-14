@@ -32,8 +32,12 @@ int coinsToMergeToRemove(
 /// Coins are counted per GROUP: "main" is every address that is not a named
 /// account, taken together; each named account is its own group. This is what
 /// a payment draws from, so it is what the spare-coin target applies to.
-String compoundGroupOf(String address, Set<String> accountAddresses) =>
-    accountAddresses.contains(address) ? address : 'main';
+String compoundGroupOf(String address, Set<String> accountAddresses) {
+  if (accountAddresses.contains(address)) return address;
+  // Main (standard) and Main (quantum-safe) are separate groups: their coins
+  // are never merged together.
+  return _isQuantumAddress(address) ? 'mainQuantum' : 'main';
+}
 
 /// A coin worth no more than the fee to move it. Merging it would cost more
 /// than it holds, so it is left alone: it stays in the wallet and still counts
@@ -93,8 +97,10 @@ List<(String, List<Utxo>)> planCompound({
   // always give the same plan.
   final groups = byGroup.entries.toList()
     ..sort((a, b) {
-      if (a.key == 'main') return b.key == 'main' ? 0 : -1;
-      if (b.key == 'main') return 1;
+      int rank(String k) => k == 'main' ? 0 : k == 'mainQuantum' ? 1 : 2;
+      final byRank = rank(a.key).compareTo(rank(b.key));
+      if (byRank != 0) return byRank;
+      if (rank(a.key) < 2) return 0;
       return a.key.compareTo(b.key);
     });
   for (final entry in groups) {
@@ -153,5 +159,13 @@ int _chunkFor(String address, int classic) {
         : classic;
   } catch (_) {
     return classic;
+  }
+}
+
+bool _isQuantumAddress(String address) {
+  try {
+    return isQuantumAddress(Address.decodeAddress(address));
+  } catch (_) {
+    return false;
   }
 }

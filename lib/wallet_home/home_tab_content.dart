@@ -76,6 +76,12 @@ class HomeTabContent extends HookConsumerWidget {
     // Every number on this screen comes from the same saved balances, so
     // they always add up: Total = Main + the accounts below it.
     final mainBalance = NumberUtil.formatedAmount(ref.watch(mainBalanceProvider));
+    // A wallet with quantum-safe addresses lists its two Mains apart.
+    final mainQuantum = ref.watch(mainQuantumAddressProvider);
+    final mainQuantumBalance =
+        NumberUtil.formatedAmount(ref.watch(mainQuantumBalanceProvider));
+    final standardMainHasMoney =
+        ref.watch(mainBalanceProvider).raw > BigInt.zero;
     String cardBalance(String address) => ref.watch(formatedBalanceForAddressProvider(address));
 
     final maturing = ref.watch(maturingAmountProvider);
@@ -534,14 +540,29 @@ class HomeTabContent extends HookConsumerWidget {
             padding: const EdgeInsets.fromLTRB(22, 12, 22, 0),
             child: Column(
               children: [
-                accountRow(
-                  l10n.mainAccountLabel,
-                  mainAddress.encoded,
-                  '$mainBalance $kasSymbol',
-                ),
+                if (mainQuantum != null)
+                  accountRow(
+                    l10n.scopeMainQuantum,
+                    mainQuantum,
+                    '$mainQuantumBalance $kasSymbol',
+                  ),
+                // With quantum-safe addresses, the standard Main is shown only
+                // while it still holds something (or accounts exist).
+                if (mainQuantum == null || standardMainHasMoney)
+                  accountRow(
+                    mainQuantum == null
+                        ? l10n.mainAccountLabel
+                        : l10n.scopeMainStandard,
+                    mainAddress.encoded,
+                    '$mainBalance $kasSymbol',
+                  ),
                 for (final account in activeAccounts.take(2))
                   accountRow(
-                    account.label,
+                    mainQuantum == null
+                        ? account.label
+                        : (addressNotifier.getAddress(account.address)?.type.isQuantum == true
+                            ? l10n.scopeAccountQuantum(account.label)
+                            : l10n.scopeAccountStandard(account.label)),
                     account.address,
                     '${cardBalance(account.address)} $kasSymbol',
                   ),

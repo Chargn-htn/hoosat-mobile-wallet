@@ -56,6 +56,7 @@ void main() {
       final container = ProviderContainer(overrides: [
         spendableUtxosProvider.overrideWithValue(utxos),
         mainAddressProvider.overrideWithValue('hoosat:not-any-test-address'),
+        mainQuantumAddressProvider.overrideWithValue(null),
         accountAddressesProvider.overrideWithValue(<String>{}),
       ]);
       addTearDown(container.dispose);
@@ -73,6 +74,7 @@ void main() {
       final container = ProviderContainer(overrides: [
         spendableUtxosProvider.overrideWithValue(utxos),
         mainAddressProvider.overrideWithValue('hoosat:not-any-test-address'),
+        mainQuantumAddressProvider.overrideWithValue(null),
         accountAddressesProvider.overrideWithValue(<String>{}),
       ]);
       addTearDown(container.dispose);
@@ -88,6 +90,7 @@ void main() {
       final container = ProviderContainer(overrides: [
         spendableUtxosProvider.overrideWithValue(utxos),
         mainAddressProvider.overrideWithValue('hoosat:not-any-test-address'),
+        mainQuantumAddressProvider.overrideWithValue(null),
         accountAddressesProvider.overrideWithValue(<String>{}),
       ]);
       addTearDown(container.dispose);
@@ -107,6 +110,7 @@ void main() {
       final container = ProviderContainer(overrides: [
         spendableUtxosProvider.overrideWithValue(utxos),
         mainAddressProvider.overrideWithValue('hoosat:not-any-test-address'),
+        mainQuantumAddressProvider.overrideWithValue(null),
         accountAddressesProvider.overrideWithValue(<String>{}),
       ]);
       addTearDown(container.dispose);
@@ -124,6 +128,7 @@ void main() {
       final container = ProviderContainer(overrides: [
         spendableUtxosProvider.overrideWithValue(utxos),
         mainAddressProvider.overrideWithValue('hoosat:not-any-test-address'),
+        mainQuantumAddressProvider.overrideWithValue(null),
         accountAddressesProvider.overrideWithValue(<String>{}),
       ]);
       addTearDown(container.dispose);
@@ -139,6 +144,7 @@ void main() {
       final container = ProviderContainer(overrides: [
         spendableUtxosProvider.overrideWithValue(utxos),
         mainAddressProvider.overrideWithValue('hoosat:not-any-test-address'),
+        mainQuantumAddressProvider.overrideWithValue(null),
         accountAddressesProvider.overrideWithValue(<String>{}),
       ]);
       addTearDown(container.dispose);

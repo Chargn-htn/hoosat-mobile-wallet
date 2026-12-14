@@ -1,6 +1,8 @@
 import 'package:fast_immutable_collections/fast_immutable_collections.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../hoosat/quantum/quantum_signing.dart';
+import '../../hoosat/types/address.dart';
 import '../settings_repository.dart';
 import 'wallet_accounts_types.dart';
 
@@ -60,7 +62,11 @@ class WalletAccountsStateNotifier extends StateNotifier<WalletAccounts> {
   WalletAccountsStateNotifier(this.repository, {this.walletId})
       : super(repository.getWalletAccounts(walletId: walletId));
 
-  String? _validateLabel(String raw, {String? selfAddress}) {
+  /// Standard and quantum-safe accounts are listed apart, so the same name may
+  /// be used once in each (an upgraded "Savings" keeps its name).
+  bool _sameKind(String a, String b) => _isQuantum(a) == _isQuantum(b);
+
+  String? _validateLabel(String raw, {String? selfAddress, String? kindOf}) {
     final label = raw.trim();
     if (label.isEmpty) {
       return 'Enter a name for this account.';
@@ -68,9 +74,11 @@ class WalletAccountsStateNotifier extends StateNotifier<WalletAccounts> {
     if (label.runes.length > maxAccountLabelLength) {
       return 'That name is too long -- please use $maxAccountLabelLength characters or fewer.';
     }
+    final kindAddress = kindOf ?? selfAddress;
     final clash = state.accounts.any(
       (a) =>
           a.address != selfAddress &&
+          (kindAddress == null || _sameKind(a.address, kindAddress)) &&
           a.label.toLowerCase() == label.toLowerCase(),
     );
     if (clash) {
@@ -87,18 +95,20 @@ class WalletAccountsStateNotifier extends StateNotifier<WalletAccounts> {
     required String address,
     required String label,
   }) async {
-    final activeCount = state.accounts.where((a) => !a.archived).length;
+    // the limits count each kind on its own (standard and quantum-safe lists)
+    final sameKind = state.accounts.where((a) => _sameKind(a.address, address));
+    final activeCount = sameKind.where((a) => !a.archived).length;
     if (activeCount >= maxActiveAdditionalAccounts) {
       throw const AccountLimitException(
         'You already have 10 accounts. Archive an empty one to make room.',
       );
     }
-    if (state.accounts.length >= maxTotalAdditionalAccounts) {
+    if (sameKind.length >= maxTotalAdditionalAccounts) {
       throw const AccountLimitException(
         'You have a lot of archived accounts. Restore one of them instead of adding a new one.',
       );
     }
-    final error = _validateLabel(label);
+    final error = _validateLabel(label, kindOf: address);
     if (error != null) {
       throw AccountLabelException(error);
     }
@@ -182,5 +192,13 @@ class WalletAccountsStateNotifier extends StateNotifier<WalletAccounts> {
     );
     await repository.setWalletAccounts(updated, walletId: walletId);
     state = updated;
+  }
+}
+
+bool _isQuantum(String address) {
+  try {
+    return isQuantumAddress(Address.decodeAddress(address));
+  } catch (_) {
+    return false;
   }
 }

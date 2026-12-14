@@ -105,6 +105,5 @@ final quantumStatusProvider = Provider.autoDispose<QuantumStatus>((ref) {
     blockedReason: auth.quantumBlockedReason,
     hasPool: hasPool,
     coins: coins,
-    skipAddresses: ref.watch(accountAddressesProvider),
   );
 });

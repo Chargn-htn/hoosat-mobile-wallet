@@ -720,8 +720,20 @@
   "walletSetupQuantum": "Setting up quantum-safe addresses…",
   "newStandardWalletAdvanced": "Advanced: create a standard wallet",
   "newStandardWalletNote": "A standard wallet is not quantum-safe. You can upgrade it later.",
-  "upgradeQuantumAccountsNote": "Money you set aside in accounts is not moved.",
+  "upgradeQuantumAccountsNote": "Each of your accounts moves into a quantum-safe account with the same name.",
   "upgradeQuantumChooseCoins": "Choose which coins to upgrade",
   "upgradeQuantumCoinsChosen": "{count} coins chosen",
-  "@upgradeQuantumCoinsChosen": {"placeholders": {"count": {"type": "String"}}}
+  "@upgradeQuantumCoinsChosen": {"placeholders": {"count": {"type": "String"}}},
+  "scopeMainStandard": "Main (standard)",
+  "scopeMainQuantum": "Main (quantum-safe)",
+  "scopeAccountStandard": "{name} (standard)",
+  "@scopeAccountStandard": {"placeholders": {"name": {"type": "String"}}},
+  "scopeAccountQuantum": "{name} (quantum-safe)",
+  "@scopeAccountQuantum": {"placeholders": {"name": {"type": "String"}}},
+  "accountsTabQuantum": "Quantum-safe",
+  "accountsTabStandard": "Standard",
+  "accountsQuantumIntro": "These accounts keep your coins on quantum-safe addresses.",
+  "accountsStandardIntro": "These accounts use ordinary addresses. They are not quantum-safe.",
+  "accountsUpgradeStandard": "Upgrade to quantum-safe",
+  "accountsQuantumNotReady": "This wallet has no quantum-safe addresses yet."
 }

@@ -740,6 +740,7 @@ class _SendSheetState extends ConsumerState<SendSheet> {
         fromAddress: fromAddress?.encoded,
         mainAddress: ref.read(mainAddressProvider),
         accountAddresses: ref.read(accountAddressesProvider),
+        mainQuantumAddress: ref.read(mainQuantumAddressProvider),
       );
       final score = ref.read(matureScoreProvider);
       final heldBack = ref.read(heldBackCoinsProvider.notifier).active();

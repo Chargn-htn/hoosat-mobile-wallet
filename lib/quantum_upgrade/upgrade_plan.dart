@@ -72,6 +72,10 @@ class UpgradeTarget {
 
   int get count => keys.length;
   bool get isEmpty => keys.isEmpty;
+
+  /// Every chosen coin going to the one [destination] (a wallet with no accounts).
+  Map<String, String> toDestination(String destination) =>
+      {for (final k in keys) k: destination};
 }
 
 /// Decides, once, which coins an upgrade will move.
@@ -110,19 +114,33 @@ UpgradeTarget chooseUpgradeTarget(
 }
 
 /// The transactions for one round: the target coins that exist and are old
-/// enough, largest first, in chunks of at most [kUpgradeChunk]. Every chunk goes
-/// to the wallet's own quantum-safe address and carries no quantum-safe coin.
-List<List<Utxo>> planUpgradeRound({
+/// enough, largest first, grouped by where they go, in chunks of at most
+/// [kUpgradeChunk]. [destinations] says, for every chosen coin (by [coinKey]),
+/// which of the wallet's own quantum-safe addresses it moves to: Main's coins
+/// go to Main (quantum-safe), an account's coins to that account's own
+/// quantum-safe account. No chunk carries a quantum-safe coin.
+/// Returns (destination, coins) pairs, one per transaction.
+List<(String, List<Utxo>)> planUpgradeRound({
   required Iterable<Utxo> spendable,
-  required Set<String> targetKeys,
+  required Map<String, String> destinations,
   int chunkSize = kUpgradeChunk,
 }) {
-  final coins = spendable
-      .where((u) => targetKeys.contains(coinKey(u)) && isClassicCoin(u))
-      .toList()
-    ..sort((a, b) => b.utxoEntry.amount.compareTo(a.utxoEntry.amount));
-  return [
-    for (var i = 0; i < coins.length; i += chunkSize)
-      coins.sublist(i, i + chunkSize > coins.length ? coins.length : i + chunkSize),
-  ];
+  final byDestination = <String, List<Utxo>>{};
+  for (final u in spendable) {
+    final d = destinations[coinKey(u)];
+    if (d == null || !isClassicCoin(u)) continue;
+    byDestination.putIfAbsent(d, () => []).add(u);
+  }
+  final plan = <(String, List<Utxo>)>[];
+  for (final entry in byDestination.entries) {
+    final coins = entry.value
+      ..sort((a, b) => b.utxoEntry.amount.compareTo(a.utxoEntry.amount));
+    for (var i = 0; i < coins.length; i += chunkSize) {
+      plan.add((
+        entry.key,
+        coins.sublist(i, i + chunkSize > coins.length ? coins.length : i + chunkSize),
+      ));
+    }
+  }
+  return plan;
 }

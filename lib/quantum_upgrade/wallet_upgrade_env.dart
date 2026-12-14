@@ -41,12 +41,6 @@ class WalletQuantumUpgradeEnv implements QuantumUpgradeEnv {
   @override
   bool get walletLocked => alive() && ref.read(walletAuthProvider).isLocked;
 
-  /// The first quantum-safe address not used yet (empty when the wallet has no
-  /// pool, which the runner refuses).
-  @override
-  String quantumDestination() =>
-      ref.read(addressNotifierProvider).quantumReceiveAddress?.encoded ?? '';
-
   @override
   bool isOwnQuantumAddress(String address) =>
       address.isNotEmpty &&
