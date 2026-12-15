@@ -1604,7 +1604,7 @@ class AppLocalizationsHu extends AppLocalizations {
       'Ez a cím rendelkezik a további biztonsági réteggel. Néhány tárca és tőzsde még nem tud ide küldeni. Ha egy fizetés nem megy át, használj helyette normál címet.';
 
   @override
-  String get receiveUseStandard => 'Inkább szokásos címet használok';
+  String get receiveUseStandard => 'Használj inkább normál címet';
 
   @override
   String get receiveUseQuantum => 'Kvantumbiztos cím használata';
@@ -1697,7 +1697,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get walletSetupQuantum => 'Kvantumbiztos címek beállítása…';
 
   @override
-  String get newStandardWalletAdvanced => 'Haladó: szokásos tárca létrehozása';
+  String get newStandardWalletAdvanced => 'Haladó: normál tárca létrehozása';
 
   @override
   String get newStandardWalletNote =>

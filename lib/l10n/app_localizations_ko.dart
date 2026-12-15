@@ -1576,7 +1576,7 @@ class AppLocalizationsKo extends AppLocalizations {
       '이 주소에는 추가 보안 계층이 있습니다. 일부 지갑과 거래소는 아직 이 주소로 보낼 수 없습니다. 결제가 되지 않으면 일반 주소를 대신 사용하세요.';
 
   @override
-  String get receiveUseStandard => '대신 표준 주소 사용';
+  String get receiveUseStandard => '대신 일반 주소 사용';
 
   @override
   String get receiveUseQuantum => '양자 안전 주소 사용';
@@ -1664,7 +1664,7 @@ class AppLocalizationsKo extends AppLocalizations {
   String get walletSetupQuantum => '양자 안전 주소 설정 중…';
 
   @override
-  String get newStandardWalletAdvanced => '고급: 표준 지갑 만들기';
+  String get newStandardWalletAdvanced => '고급: 일반 지갑 만들기';
 
   @override
   String get newStandardWalletNote =>

@@ -504,7 +504,7 @@
   "upgradeQuantumAmountLabel": "Jaunināt tikai aptuveni šo summu (nav obligāti)",
   "upgradeQuantumBlockedPassphrase": "Šis maciņš izmanto papildu slepeno vārdu (paroles frāzi), tāpēc kvantu drošā jaunināšana tam nav pieejama: citi Hoosat maciņi nevarētu atvērt šīs monētas. Jūsu monētas ir drošībā, un maciņš darbojas kā iepriekš. Lai pievienotu papildu drošību, izveidojiet jaunu maciņu un nosūtiet tajā savas monētas.",
   "upgradeQuantumBlockedViewOnly": "Šis ir tikai skatīšanās maciņš, tāpēc to nevar jaunināt.",
-  "upgradeQuantumBlockedLegacy": "Šo vecāko maciņa veidu nevar jaunināt. Lai pievienotu papildu drošību, izveidojiet jaunu maciņu un nosūtiet tajā savas monētas.",
+  "upgradeQuantumBlockedLegacy": "Šo vecāku maciņa veidu nevar jaunināt. Lai pievienotu papildu drošību, izveidojiet jaunu maciņu un nosūtiet tajā savas monētas.",
   "upgradeQuantumSetupFailed": "Neizdevās sagatavot jūsu papildu drošības adreses. Neviena monēta nav pārvietota. Lūdzu, pārbaudiet savienojumu un pēc minūtes mēģiniet vēlreiz.",
   "upgradeQuantumNoDestination": "Neizdevās atrast, uz kurieni pārvietot jūsu monētas. Neviena monēta nav pārvietota. Lūdzu, aizveriet šo logu un pēc minūtes mēģiniet vēlreiz.",
   "upgradeQuantumProgress": "Atlicis pārvietot {left} no {total} monētām",

@@ -1667,7 +1667,7 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get upgradeQuantumAmountLabel =>
-      'I-upgrade lang ang halos ganito karami (opsyonal)';
+      'I-upgrade lang ang mga ganito karami (opsyonal)';
 
   @override
   String get upgradeQuantumBlockedPassphrase =>

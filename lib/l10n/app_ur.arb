@@ -509,7 +509,7 @@
   "upgradeQuantumNoDestination": "یہ معلوم نہیں ہو سکا کہ آپ کے سکے کہاں منتقل کرنے ہیں۔ کوئی سکہ منتقل نہیں ہوا۔ براہ کرم یہ ونڈو بند کریں اور ایک منٹ بعد دوبارہ کوشش کریں۔",
   "upgradeQuantumProgress": "{total} میں سے {left} سکے منتقل ہونا باقی ہیں",
   "walletSetupQuantum": "کوانٹم سے محفوظ پتے سیٹ اپ ہو رہے ہیں…",
-  "newStandardWalletAdvanced": "اعلیٰ: معیاری والٹ بنائیں",
+  "newStandardWalletAdvanced": "ایڈوانسڈ: معیاری والٹ بنائیں",
   "newStandardWalletNote": "معیاری والٹ میں سیکیورٹی کی اضافی تہہ نہیں ہوتی۔ آپ اسے کسی بھی وقت اپ گریڈ کر سکتے ہیں۔",
   "upgradeQuantumAccountsNote": "آپ کا ہر اکاؤنٹ اسی نام کے کوانٹم سے محفوظ اکاؤنٹ میں منتقل ہو جاتا ہے۔",
   "upgradeQuantumChooseCoins": "منتخب کریں کون سے سکے اپ گریڈ کرنے ہیں",

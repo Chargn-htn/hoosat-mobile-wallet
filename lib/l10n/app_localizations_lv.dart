@@ -1675,7 +1675,7 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get upgradeQuantumBlockedLegacy =>
-      'Šo vecāko maciņa veidu nevar jaunināt. Lai pievienotu papildu drošību, izveidojiet jaunu maciņu un nosūtiet tajā savas monētas.';
+      'Šo vecāku maciņa veidu nevar jaunināt. Lai pievienotu papildu drošību, izveidojiet jaunu maciņu un nosūtiet tajā savas monētas.';
 
   @override
   String get upgradeQuantumSetupFailed =>

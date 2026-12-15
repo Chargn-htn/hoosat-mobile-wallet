@@ -1693,7 +1693,7 @@ class AppLocalizationsUr extends AppLocalizations {
   String get walletSetupQuantum => 'کوانٹم سے محفوظ پتے سیٹ اپ ہو رہے ہیں…';
 
   @override
-  String get newStandardWalletAdvanced => 'اعلیٰ: معیاری والٹ بنائیں';
+  String get newStandardWalletAdvanced => 'ایڈوانسڈ: معیاری والٹ بنائیں';
 
   @override
   String get newStandardWalletNote =>
