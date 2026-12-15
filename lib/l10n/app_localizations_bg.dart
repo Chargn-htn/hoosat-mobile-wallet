@@ -1691,7 +1691,11 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Адресите за допълнителната сигурност не можаха да бъдат настроени. Монетите ви са в безопасност. Моля, опитайте отново.';
+      'Адресите ви за допълнителна сигурност не можаха да бъдат подготвени. Никакви монети не са преместени. Моля, проверете връзката си и опитайте отново след минута.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Не успяхме да намерим къде да преместим монетите ви. Никакви монети не са преместени. Моля, затворете този прозорец и опитайте отново след минута.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

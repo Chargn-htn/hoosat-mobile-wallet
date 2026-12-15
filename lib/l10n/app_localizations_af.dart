@@ -1681,7 +1681,11 @@ class AppLocalizationsAf extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Kon nie die adresse vir die ekstra veiligheid opstel nie. Jou muntstukke is veilig. Probeer asseblief weer.';
+      'Kon nie die adresse vir die ekstra veiligheid gereed kry nie. Geen muntstukke is geskuif nie. Kontroleer asseblief jou verbinding en probeer oor \'n minuut weer.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Kon nie vind waarheen om jou muntstukke te skuif nie. Geen muntstukke is geskuif nie. Maak asseblief hierdie venster toe en probeer oor \'n minuut weer.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

@@ -1690,7 +1690,11 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Ezin izan dira segurtasun gehigarriko helbideak konfiguratu. Zure txanponak seguru daude. Saiatu berriro.';
+      'Ezin izan dira prestatu segurtasun gehigarriko helbideak. Ez da txanponik mugitu. Egiaztatu zure konexioa eta saiatu berriro minutu bat barru.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Ezin izan da aurkitu non mugitu zure txanponak. Ez da txanponik mugitu. Itxi leiho hau eta saiatu berriro minutu bat barru.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

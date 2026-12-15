@@ -1647,7 +1647,11 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      '追加のセキュリティ用アドレスを設定できませんでした。コインは安全です。もう一度お試しください。';
+      '追加のセキュリティ用アドレスを準備できませんでした。コインは移動していません。接続を確認して、1分ほどしてからもう一度お試しください。';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'コインの移動先が見つかりませんでした。コインは移動していません。このウィンドウを閉じて、1分ほどしてからもう一度お試しください。';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

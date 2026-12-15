@@ -1719,7 +1719,11 @@ class AppLocalizationsEl extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Δεν ήταν δυνατή η ρύθμιση των διευθύνσεων για την επιπλέον ασφάλεια. Τα νομίσματά σας είναι ασφαλή. Δοκιμάστε ξανά.';
+      'Δεν ήταν δυνατή η προετοιμασία των διευθύνσεών σας για την επιπλέον ασφάλεια. Δεν έχουν μετακινηθεί νομίσματα. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά σε ένα λεπτό.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Δεν ήταν δυνατό να βρεθεί πού να μετακινηθούν τα νομίσματά σας. Δεν έχουν μετακινηθεί νομίσματα. Κλείστε αυτό το παράθυρο και δοκιμάστε ξανά σε ένα λεπτό.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

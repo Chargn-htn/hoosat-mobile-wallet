@@ -187,7 +187,7 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
         },
       );
       if (destinations.isEmpty) {
-        if (mounted) setState(() => _setupError = l10n.upgradeQuantumSetupFailed);
+        if (mounted) setState(() => _setupError = l10n.upgradeQuantumNoDestination);
         return;
       }
 

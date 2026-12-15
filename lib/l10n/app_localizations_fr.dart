@@ -1718,7 +1718,11 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Impossible de configurer les adresses de sécurité supplémentaire. Vos pièces sont en sécurité. Veuillez réessayer.';
+      'Impossible de préparer vos adresses de sécurité supplémentaire. Aucune pièce n\'a été déplacée. Vérifiez votre connexion et réessayez dans une minute.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Impossible de trouver où déplacer vos pièces. Aucune pièce n\'a été déplacée. Fermez cette fenêtre et réessayez dans une minute.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

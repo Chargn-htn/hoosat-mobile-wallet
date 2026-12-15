@@ -1687,7 +1687,11 @@ class AppLocalizationsDa extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Adresserne til den ekstra sikkerhed kunne ikke oprettes. Dine mønter er i sikkerhed. Prøv igen.';
+      'Adresserne til den ekstra sikkerhed kunne ikke gøres klar. Ingen mønter er flyttet. Tjek din forbindelse, og prøv igen om et øjeblik.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Vi kunne ikke finde ud af, hvor dine mønter skal flyttes hen. Ingen mønter er flyttet. Luk dette vindue, og prøv igen om et øjeblik.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

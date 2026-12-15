@@ -1688,7 +1688,11 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'De adressen voor de extra beveiliging konden niet worden ingesteld. Je coins zijn veilig. Probeer het opnieuw.';
+      'De adressen voor je extra beveiliging konden niet worden klaargemaakt. Er zijn geen coins verplaatst. Controleer je verbinding en probeer het over een minuut opnieuw.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'We konden niet vinden waarheen je coins moeten worden verplaatst. Er zijn geen coins verplaatst. Sluit dit venster en probeer het over een minuut opnieuw.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

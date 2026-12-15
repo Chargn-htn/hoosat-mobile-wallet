@@ -1673,7 +1673,11 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'تعذّر إعداد عناوين الأمان الإضافي. عملاتك بأمان. يُرجى المحاولة مرة أخرى.';
+      'تعذّر تجهيز عناوين الأمان الإضافي الخاصة بك. لم يتم نقل أي عملات. يُرجى التحقق من اتصالك والمحاولة مرة أخرى بعد دقيقة.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'تعذّر العثور على الوجهة التي ستُنقل إليها عملاتك. لم يتم نقل أي عملات. يُرجى إغلاق هذه النافذة والمحاولة مرة أخرى بعد دقيقة.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

@@ -1684,7 +1684,11 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'অতিরিক্ত নিরাপত্তার ঠিকানাগুলো সেট আপ করা যায়নি। আপনার কয়েন নিরাপদ। অনুগ্রহ করে আবার চেষ্টা করুন।';
+      'আপনার অতিরিক্ত নিরাপত্তার ঠিকানাগুলো প্রস্তুত করা যায়নি। কোনো কয়েন সরানো হয়নি। অনুগ্রহ করে আপনার সংযোগ পরীক্ষা করুন এবং এক মিনিট পরে আবার চেষ্টা করুন।';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'আপনার কয়েন কোথায় সরাতে হবে তা খুঁজে পাওয়া যায়নি। কোনো কয়েন সরানো হয়নি। অনুগ্রহ করে এই উইন্ডোটি বন্ধ করুন এবং এক মিনিট পরে আবার চেষ্টা করুন।';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

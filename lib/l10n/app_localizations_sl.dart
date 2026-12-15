@@ -1676,7 +1676,11 @@ class AppLocalizationsSl extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Naslovov za dodatno varnost ni bilo mogoče nastaviti. Vaši kovanci so na varnem. Poskusite znova.';
+      'Vaših naslovov za dodatno varnost ni bilo mogoče pripraviti. Noben kovanec ni bil premaknjen. Preverite povezavo in poskusite znova čez minuto.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Ni bilo mogoče ugotoviti, kam premakniti vaše kovance. Noben kovanec ni bil premaknjen. Zaprite to okno in poskusite znova čez minuto.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

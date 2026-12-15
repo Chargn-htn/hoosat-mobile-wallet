@@ -1682,7 +1682,11 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'A további biztonsághoz tartozó címeket nem sikerült beállítani. Az érméid biztonságban vannak. Kérjük, próbáld újra.';
+      'Nem sikerült előkészíteni a további biztonsághoz tartozó címeidet. Egyetlen érme sem került át. Kérjük, ellenőrizd a kapcsolatot, és egy perc múlva próbáld újra.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Nem találtuk meg, hová kell átvinni az érméidet. Egyetlen érme sem került át. Kérjük, zárd be ezt az ablakot, és egy perc múlva próbáld újra.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

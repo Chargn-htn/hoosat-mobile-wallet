@@ -1687,7 +1687,11 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Tidak dapat menyediakan alamat keselamatan tambahan. Syiling anda selamat. Sila cuba lagi.';
+      'Tidak dapat menyediakan alamat keselamatan tambahan anda. Tiada syiling telah dipindahkan. Sila semak sambungan anda dan cuba lagi sebentar lagi.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Tidak dapat mencari tempat untuk memindahkan syiling anda. Tiada syiling telah dipindahkan. Sila tutup tetingkap ini dan cuba lagi sebentar lagi.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

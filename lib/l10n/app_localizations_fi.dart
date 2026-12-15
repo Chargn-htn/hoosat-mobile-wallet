@@ -1681,7 +1681,11 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Lisäsuojan osoitteita ei voitu määrittää. Kolikkosi ovat turvassa. Yritä uudelleen.';
+      'Lisäsuojan osoitteita ei saatu valmiiksi. Kolikoita ei ole siirretty. Tarkista yhteytesi ja yritä uudelleen minuutin kuluttua.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Paikkaa, johon kolikkosi siirretään, ei löytynyt. Kolikoita ei ole siirretty. Sulje tämä ikkuna ja yritä uudelleen minuutin kuluttua.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

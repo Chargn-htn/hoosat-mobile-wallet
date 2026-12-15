@@ -1674,7 +1674,11 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Không thể thiết lập các địa chỉ bảo mật bổ sung. Coin của bạn vẫn an toàn. Vui lòng thử lại.';
+      'Không thể chuẩn bị các địa chỉ bảo mật bổ sung của bạn. Chưa có coin nào được chuyển đi. Vui lòng kiểm tra kết nối và thử lại sau một phút.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Không thể tìm thấy nơi để chuyển coin của bạn. Chưa có coin nào được chuyển đi. Vui lòng đóng cửa sổ này và thử lại sau một phút.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

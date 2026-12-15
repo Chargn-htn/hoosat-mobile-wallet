@@ -1679,7 +1679,11 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'آدرس‌های امنیت اضافه راه‌اندازی نشدند. سکه‌های شما امن هستند. لطفاً دوباره تلاش کنید.';
+      'آماده‌سازی آدرس‌های امنیت اضافه شما ممکن نشد. هیچ سکه‌ای جابه‌جا نشده است. لطفاً اتصال خود را بررسی کنید و یک دقیقه دیگر دوباره تلاش کنید.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'پیدا کردن مقصد انتقال سکه‌های شما ممکن نشد. هیچ سکه‌ای جابه‌جا نشده است. لطفاً این پنجره را ببندید و یک دقیقه دیگر دوباره تلاش کنید.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

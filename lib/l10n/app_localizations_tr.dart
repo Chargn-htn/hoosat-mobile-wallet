@@ -1694,7 +1694,11 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Ek güvenlik adresleri kurulamadı. Paralarınız güvende. Lütfen tekrar deneyin.';
+      'Ek güvenlik adresleriniz hazırlanamadı. Hiçbir para taşınmadı. Lütfen bağlantınızı kontrol edin ve bir dakika sonra tekrar deneyin.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Paralarınızın taşınacağı yer bulunamadı. Hiçbir para taşınmadı. Lütfen bu pencereyi kapatın ve bir dakika sonra tekrar deneyin.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

@@ -1677,7 +1677,11 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'अतिरिक्त सुरक्षा के पते सेट अप नहीं हो सके। आपके कॉइन सुरक्षित हैं। कृपया फिर से कोशिश करें।';
+      'आपके अतिरिक्त सुरक्षा वाले पते तैयार नहीं हो सके। कोई कॉइन नहीं भेजा गया है। कृपया अपना कनेक्शन जाँचें और एक मिनट बाद फिर से कोशिश करें।';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'यह नहीं मिल सका कि आपके कॉइन कहाँ भेजने हैं। कोई कॉइन नहीं भेजा गया है। कृपया यह विंडो बंद करें और एक मिनट बाद फिर से कोशिश करें।';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

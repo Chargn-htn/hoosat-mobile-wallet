@@ -1679,7 +1679,11 @@ class AppLocalizationsLv extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Neizdevās iestatīt papildu drošības adreses. Jūsu monētas ir drošībā. Lūdzu, mēģiniet vēlreiz.';
+      'Neizdevās sagatavot jūsu papildu drošības adreses. Neviena monēta nav pārvietota. Lūdzu, pārbaudiet savienojumu un pēc minūtes mēģiniet vēlreiz.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Neizdevās atrast, uz kurieni pārvietot jūsu monētas. Neviena monēta nav pārvietota. Lūdzu, aizveriet šo logu un pēc minūtes mēģiniet vēlreiz.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

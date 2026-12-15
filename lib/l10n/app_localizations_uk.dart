@@ -1690,7 +1690,11 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Не вдалося налаштувати адреси для додаткового захисту. Ваші монети в безпеці. Будь ласка, спробуйте ще раз.';
+      'Не вдалося підготувати адреси для додаткового захисту. Жодну монету не переміщено. Будь ласка, перевірте підключення й повторіть спробу за хвилину.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Не вдалося знайти, куди перемістити ваші монети. Жодну монету не переміщено. Будь ласка, закрийте це вікно й повторіть спробу за хвилину.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

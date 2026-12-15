@@ -3209,8 +3209,14 @@ abstract class AppLocalizations {
   /// No description provided for @upgradeQuantumSetupFailed.
   ///
   /// In en, this message translates to:
-  /// **'Could not set up the extra security addresses. Your coins are safe. Please try again.'**
+  /// **'Could not get your quantum-safe addresses ready. No coins have moved. Please check your connection and try again in a minute.'**
   String get upgradeQuantumSetupFailed;
+
+  /// No description provided for @upgradeQuantumNoDestination.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not find where to move your coins. No coins have moved. Please close this window and try again in a minute.'**
+  String get upgradeQuantumNoDestination;
 
   /// No description provided for @upgradeQuantumProgress.
   ///

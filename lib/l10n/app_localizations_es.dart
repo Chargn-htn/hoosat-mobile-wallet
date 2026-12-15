@@ -1711,7 +1711,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'No se pudieron configurar las direcciones de seguridad extra. Tus monedas están a salvo. Inténtalo de nuevo.';
+      'No se pudieron preparar tus direcciones de seguridad extra. No se ha movido ninguna moneda. Revisa tu conexión e inténtalo de nuevo en un minuto.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'No se pudo encontrar adónde mover tus monedas. No se ha movido ninguna moneda. Cierra esta ventana e inténtalo de nuevo en un minuto.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

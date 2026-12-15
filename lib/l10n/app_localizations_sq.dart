@@ -1684,7 +1684,11 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Adresat për sigurinë shtesë nuk u konfiguruan dot. Monedhat e tua janë të sigurta. Provo përsëri.';
+      'Adresat e tua për sigurinë shtesë nuk u përgatitën dot. Asnjë monedhë nuk u zhvendos. Kontrollo lidhjen dhe provo përsëri pas një minute.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Nuk u gjet dot se ku duhen zhvendosur monedhat e tua. Asnjë monedhë nuk u zhvendos. Mbylle këtë dritare dhe provo përsëri pas një minute.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

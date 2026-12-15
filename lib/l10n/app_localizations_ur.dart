@@ -1678,7 +1678,11 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'اضافی سیکیورٹی کے پتے سیٹ اپ نہیں ہو سکے۔ آپ کے سکے محفوظ ہیں۔ براہ کرم دوبارہ کوشش کریں۔';
+      'آپ کے اضافی سیکیورٹی کے پتے تیار نہیں ہو سکے۔ کوئی سکہ منتقل نہیں ہوا۔ براہ کرم اپنا کنکشن چیک کریں اور ایک منٹ بعد دوبارہ کوشش کریں۔';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'یہ معلوم نہیں ہو سکا کہ آپ کے سکے کہاں منتقل کرنے ہیں۔ کوئی سکہ منتقل نہیں ہوا۔ براہ کرم یہ ونڈو بند کریں اور ایک منٹ بعد دوبارہ کوشش کریں۔';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

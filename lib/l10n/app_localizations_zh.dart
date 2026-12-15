@@ -1617,7 +1617,12 @@ class AppLocalizationsZh extends AppLocalizations {
       '这种较旧的钱包类型无法升级。想要增加额外的安全保护，请创建一个新钱包，并把你的币转到里面。';
 
   @override
-  String get upgradeQuantumSetupFailed => '无法设置额外安全保护所需的地址。你的币是安全的。请再试一次。';
+  String get upgradeQuantumSetupFailed =>
+      '无法准备好你的额外安全保护地址。没有任何币被转移。请检查网络连接，一分钟后再试一次。';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      '找不到要把你的币转移到哪里。没有任何币被转移。请关闭此窗口，一分钟后再试一次。';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

@@ -1653,7 +1653,11 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'לא ניתן היה להגדיר את כתובות האבטחה הנוספת. המטבעות שלכם בטוחים. נסו שוב.';
+      'לא הצלחנו להכין את כתובות האבטחה הנוספת שלכם. לא הועבר אף מטבע. בדקו את החיבור ונסו שוב בעוד דקה.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'לא הצלחנו למצוא לאן להעביר את המטבעות שלכם. לא הועבר אף מטבע. סגרו את החלון הזה ונסו שוב בעוד דקה.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

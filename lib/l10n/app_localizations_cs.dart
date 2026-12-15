@@ -1683,7 +1683,11 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Adresy pro další zabezpečení se nepodařilo nastavit. Vaše mince jsou v bezpečí. Zkuste to prosím znovu.';
+      'Nepodařilo se připravit adresy pro další zabezpečení. Žádné mince se nepřesunuly. Zkontrolujte prosím připojení a zkuste to znovu za minutu.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Nepodařilo se zjistit, kam své mince přesunout. Žádné mince se nepřesunuly. Zavřete prosím toto okno a zkuste to znovu za minutu.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

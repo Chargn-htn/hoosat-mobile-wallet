@@ -1683,7 +1683,11 @@ class AppLocalizationsTl extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Hindi na-set up ang mga address para sa dagdag na seguridad. Ligtas ang mga coin mo. Pakisubukan ulit.';
+      'Hindi na-ready ang mga address mo para sa dagdag na seguridad. Walang coin na nailipat. Pakisuri ang koneksyon mo at subukan ulit pagkalipas ng isang minuto.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Hindi nahanap kung saan ililipat ang mga coin mo. Walang coin na nailipat. Pakisara ang window na ito at subukan ulit pagkalipas ng isang minuto.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

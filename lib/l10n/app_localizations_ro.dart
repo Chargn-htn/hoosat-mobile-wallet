@@ -1702,7 +1702,11 @@ class AppLocalizationsRo extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Nu s-au putut configura adresele pentru securitatea suplimentară. Monedele tale sunt în siguranță. Te rugăm să încerci din nou.';
+      'Nu s-au putut pregăti adresele tale pentru securitatea suplimentară. Nicio monedă nu a fost mutată. Te rugăm să verifici conexiunea și să încerci din nou peste un minut.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Nu s-a putut găsi unde să fie mutate monedele tale. Nicio monedă nu a fost mutată. Te rugăm să închizi această fereastră și să încerci din nou peste un minut.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

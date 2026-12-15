@@ -1700,7 +1700,11 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Die Adressen für die zusätzliche Sicherheit konnten nicht eingerichtet werden. Deine Coins sind sicher. Bitte versuche es erneut.';
+      'Die Adressen für die zusätzliche Sicherheit konnten nicht vorbereitet werden. Es wurden keine Coins verschoben. Bitte prüfe deine Verbindung und versuche es in einer Minute erneut.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Es konnte nicht ermittelt werden, wohin deine Coins verschoben werden sollen. Es wurden keine Coins verschoben. Bitte schließe dieses Fenster und versuche es in einer Minute erneut.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

@@ -1690,7 +1690,11 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Nie udało się skonfigurować adresów dla dodatkowego bezpieczeństwa. Twoje monety są bezpieczne. Spróbuj ponownie.';
+      'Nie udało się przygotować Twoich adresów dla dodatkowego bezpieczeństwa. Żadne monety nie zostały przeniesione. Sprawdź połączenie i spróbuj ponownie za minutę.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Nie udało się znaleźć miejsca, do którego mają trafić Twoje monety. Żadne monety nie zostały przeniesione. Zamknij to okno i spróbuj ponownie za minutę.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

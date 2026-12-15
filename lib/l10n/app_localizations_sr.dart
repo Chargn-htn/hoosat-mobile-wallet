@@ -1681,7 +1681,11 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Није било могуће подесити адресе за додатну безбедност. Ваши новчићи су безбедни. Покушајте поново.';
+      'Није било могуће припремити ваше адресе за додатну безбедност. Ниједан новчић није премештен. Проверите везу и покушајте поново за минут.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Није било могуће пронаћи где да се преместе ваши новчићи. Ниједан новчић није премештен. Затворите овај прозор и покушајте поново за минут.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

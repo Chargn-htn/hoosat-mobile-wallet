@@ -1689,7 +1689,11 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Tidak dapat menyiapkan alamat keamanan ekstra. Koin Anda aman. Silakan coba lagi.';
+      'Tidak dapat menyiapkan alamat keamanan ekstra Anda. Tidak ada koin yang dipindahkan. Silakan periksa koneksi Anda dan coba lagi satu menit lagi.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Tidak dapat menemukan tujuan pemindahan koin Anda. Tidak ada koin yang dipindahkan. Silakan tutup jendela ini dan coba lagi satu menit lagi.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

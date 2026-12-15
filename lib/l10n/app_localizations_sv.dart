@@ -1687,7 +1687,11 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Det gick inte att ställa in adresserna för den extra säkerheten. Dina mynt är säkra. Försök igen.';
+      'Adresserna för din extra säkerhet kunde inte göras klara. Inga mynt har flyttats. Kontrollera anslutningen och försök igen om en minut.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Det gick inte att hitta vart dina mynt ska flyttas. Inga mynt har flyttats. Stäng det här fönstret och försök igen om en minut.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

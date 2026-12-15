@@ -1698,7 +1698,11 @@ class AppLocalizationsTe extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'అదనపు భద్రత చిరునామాలను సెటప్ చేయలేకపోయాం. మీ కాయిన్లు సురక్షితంగా ఉన్నాయి. దయచేసి మళ్లీ ప్రయత్నించండి.';
+      'మీ అదనపు భద్రత చిరునామాలను సిద్ధం చేయలేకపోయాం. ఏ కాయిన్లూ తరలించబడలేదు. దయచేసి మీ కనెక్షన్‌ను తనిఖీ చేసి, ఒక నిమిషం తర్వాత మళ్లీ ప్రయత్నించండి.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'మీ కాయిన్లను ఎక్కడికి తరలించాలో కనుగొనలేకపోయాం. ఏ కాయిన్లూ తరలించబడలేదు. దయచేసి ఈ విండోను మూసివేసి, ఒక నిమిషం తర్వాత మళ్లీ ప్రయత్నించండి.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

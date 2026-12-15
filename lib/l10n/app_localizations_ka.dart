@@ -1691,7 +1691,11 @@ class AppLocalizationsKa extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'დამატებითი უსაფრთხოების მისამართების მოწყობა ვერ მოხერხდა. თქვენი მონეტები უსაფრთხოა. გთხოვთ, სცადოთ ხელახლა.';
+      'თქვენი დამატებითი უსაფრთხოების მისამართების მომზადება ვერ მოხერხდა. არცერთი მონეტა არ გადატანილა. გთხოვთ, შეამოწმოთ კავშირი და ერთ წუთში ისევ სცადოთ.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'ვერ მოიძებნა, სად უნდა გადაიტანოთ თქვენი მონეტები. არცერთი მონეტა არ გადატანილა. გთხოვთ, დახუროთ ეს ფანჯარა და ერთ წუთში ისევ სცადოთ.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

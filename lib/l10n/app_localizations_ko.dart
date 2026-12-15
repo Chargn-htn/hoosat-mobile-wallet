@@ -1649,7 +1649,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      '추가 보안 주소를 설정하지 못했습니다. 코인은 안전합니다. 다시 시도해 주세요.';
+      '추가 보안 주소를 준비하지 못했습니다. 이동된 코인은 없습니다. 연결 상태를 확인하고 1분 뒤에 다시 시도해 주세요.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      '코인을 옮길 곳을 찾지 못했습니다. 이동된 코인은 없습니다. 이 창을 닫고 1분 뒤에 다시 시도해 주세요.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {

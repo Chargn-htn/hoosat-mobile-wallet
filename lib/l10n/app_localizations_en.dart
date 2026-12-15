@@ -1682,7 +1682,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get upgradeQuantumSetupFailed =>
-      'Could not set up the extra security addresses. Your coins are safe. Please try again.';
+      'Could not get your quantum-safe addresses ready. No coins have moved. Please check your connection and try again in a minute.';
+
+  @override
+  String get upgradeQuantumNoDestination =>
+      'Could not find where to move your coins. No coins have moved. Please close this window and try again in a minute.';
 
   @override
   String upgradeQuantumProgress(String left, String total) {
