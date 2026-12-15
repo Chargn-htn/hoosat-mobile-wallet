@@ -1652,6 +1652,17 @@ class AppLocalizationsKo extends AppLocalizations {
       '추가 보안 주소를 준비하지 못했습니다. 이동된 코인은 없습니다. 연결 상태를 확인하고 1분 뒤에 다시 시도해 주세요.';
 
   @override
+  String get standardFirstTitle => '일반 주소를 먼저 표시';
+
+  @override
+  String get standardFirstOn =>
+      '켜짐. 받기 화면이 일반 주소로 열립니다. 양자 안전 주소도 계속 사용할 수 있으며 언제든 바꿀 수 있습니다.';
+
+  @override
+  String get standardFirstOff =>
+      '꺼짐. 받기 화면이 양자 안전 주소로 열리며, 일반 주소로 바꾸는 스위치가 있습니다.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       '코인을 옮길 곳을 찾지 못했습니다. 이동된 코인은 없습니다. 이 창을 닫고 1분 뒤에 다시 시도해 주세요.';
 

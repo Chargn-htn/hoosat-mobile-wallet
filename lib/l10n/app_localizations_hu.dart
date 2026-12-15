@@ -1685,6 +1685,17 @@ class AppLocalizationsHu extends AppLocalizations {
       'Nem sikerült előkészíteni a további biztonsághoz tartozó címeidet. Egyetlen érme sem került át. Kérjük, ellenőrizd a kapcsolatot, és egy perc múlva próbáld újra.';
 
   @override
+  String get standardFirstTitle => 'Normál címek megjelenítése elöl';
+
+  @override
+  String get standardFirstOn =>
+      'Bekapcsolva. A cím-képernyők normál címmel nyílnak meg. A kvantumbiztos címek továbbra is elérhetők, és bármikor válthatsz.';
+
+  @override
+  String get standardFirstOff =>
+      'Kikapcsolva. A cím-képernyők a kvantumbiztos címmel nyílnak meg, egy kapcsolóval a normál címre váltáshoz.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Nem találtuk meg, hová kell átvinni az érméidet. Egyetlen érme sem került át. Kérjük, zárd be ezt az ablakot, és egy perc múlva próbáld újra.';
 

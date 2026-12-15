@@ -1685,6 +1685,17 @@ class AppLocalizationsEn extends AppLocalizations {
       'Could not get your quantum-safe addresses ready. No coins have moved. Please check your connection and try again in a minute.';
 
   @override
+  String get standardFirstTitle => 'Show standard addresses first';
+
+  @override
+  String get standardFirstOn =>
+      'On. Receive screens open on a standard address. Quantum-safe addresses stay available, and you can switch at any time.';
+
+  @override
+  String get standardFirstOff =>
+      'Off. Receive screens open on the quantum-safe address, with a switch to a standard one.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Could not find where to move your coins. No coins have moved. Please close this window and try again in a minute.';
 

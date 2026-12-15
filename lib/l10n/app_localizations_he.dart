@@ -1656,6 +1656,17 @@ class AppLocalizationsHe extends AppLocalizations {
       'לא הצלחנו להכין את כתובות האבטחה הנוספת שלכם. לא הועבר אף מטבע. בדקו את החיבור ונסו שוב בעוד דקה.';
 
   @override
+  String get standardFirstTitle => 'הצג כתובות רגילות קודם';
+
+  @override
+  String get standardFirstOn =>
+      'פועל. מסכי הקבלה נפתחים עם כתובת רגילה. הכתובות החסינות לקוונטים נשארות זמינות, ואפשר לעבור בכל עת.';
+
+  @override
+  String get standardFirstOff =>
+      'כבוי. מסכי הקבלה נפתחים עם הכתובת החסינה לקוונטים, עם מתג למעבר לכתובת רגילה.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'לא הצלחנו למצוא לאן להעביר את המטבעות שלכם. לא הועבר אף מטבע. סגרו את החלון הזה ונסו שוב בעוד דקה.';
 

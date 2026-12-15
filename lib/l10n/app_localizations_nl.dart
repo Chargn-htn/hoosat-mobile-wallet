@@ -1691,6 +1691,17 @@ class AppLocalizationsNl extends AppLocalizations {
       'De adressen voor je extra beveiliging konden niet worden klaargemaakt. Er zijn geen coins verplaatst. Controleer je verbinding en probeer het over een minuut opnieuw.';
 
   @override
+  String get standardFirstTitle => 'Standaardadressen eerst tonen';
+
+  @override
+  String get standardFirstOn =>
+      'Aan. Ontvangschermen openen met een standaardadres. Quantumveilige adressen blijven beschikbaar en je kunt op elk moment wisselen.';
+
+  @override
+  String get standardFirstOff =>
+      'Uit. Ontvangschermen openen met het quantumveilige adres, met een schakelaar naar een standaardadres.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'We konden niet vinden waarheen je coins moeten worden verplaatst. Er zijn geen coins verplaatst. Sluit dit venster en probeer het over een minuut opnieuw.';
 

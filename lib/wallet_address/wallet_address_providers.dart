@@ -10,6 +10,7 @@ import '../wallet/wallet_types.dart';
 import 'wallet_address.dart';
 import 'quantum_pool.dart';
 import 'wallet_address_notifier.dart';
+import 'standard_first.dart';
 
 final addressBoxProvider = Provider.autoDispose
     .family<TypedBox<WalletAddress>, WalletInfo>((ref, wallet) {
@@ -159,9 +160,11 @@ final selectedAddressProvider = StateProvider.autoDispose((ref) {
 });
 
 /// The person chose "use a standard address instead" on the receive screen.
-/// Resets every time the screen closes: it always opens on the quantum-safe
-/// address when the wallet has one.
-final receiveUseStandardProvider = StateProvider.autoDispose<bool>((ref) => false);
+/// Resets every time the screen closes: it opens on the quantum-safe address
+/// when the wallet has one, unless the person turned on "Show standard
+/// addresses first" in Settings.
+final receiveUseStandardProvider =
+    StateProvider.autoDispose<bool>((ref) => ref.watch(standardFirstProvider));
 
 /// The wallet's quantum-safe address to receive on, or null when the wallet has
 /// no quantum-safe pool.

@@ -1684,6 +1684,17 @@ class AppLocalizationsFi extends AppLocalizations {
       'Lisäsuojan osoitteita ei saatu valmiiksi. Kolikoita ei ole siirretty. Tarkista yhteytesi ja yritä uudelleen minuutin kuluttua.';
 
   @override
+  String get standardFirstTitle => 'Näytä tavalliset osoitteet ensin';
+
+  @override
+  String get standardFirstOn =>
+      'Päällä. Vastaanottonäkymät avautuvat tavallisella osoitteella. Kvanttiturvalliset osoitteet ovat edelleen käytettävissä, ja voit vaihtaa milloin tahansa.';
+
+  @override
+  String get standardFirstOff =>
+      'Pois. Vastaanottonäkymät avautuvat kvanttiturvallisella osoitteella, ja siinä on kytkin tavalliseen osoitteeseen.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Paikkaa, johon kolikkosi siirretään, ei löytynyt. Kolikoita ei ole siirretty. Sulje tämä ikkuna ja yritä uudelleen minuutin kuluttua.';
 

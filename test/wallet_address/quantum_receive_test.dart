@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hoosat_mobile/wallet_address/wallet_address_providers.dart';
+import 'package:hoosat_mobile/wallet_address/standard_first.dart';
 import 'package:hive/hive.dart';
 import 'package:hoosat_mobile/database/boxes.dart';
 import 'package:hoosat_mobile/database/database.dart';
@@ -96,6 +97,7 @@ void main() {
     await settle(notifier);
     container = ProviderContainer(overrides: [
       addressNotifierProvider.overrideWith((ref) => notifier),
+      standardFirstProvider.overrideWith((ref) => false),
     ]);
     // the screen holds these open while it is showing; do the same here
     container.listen(addressNotifierProvider, (_, __) {});
@@ -134,6 +136,26 @@ void main() {
     expect(container.read(shownReceiveAddressProvider).encoded, quantum.encoded);
   });
 
+  test('"Show standard addresses first": opens on the standard address, switch gives quantum',
+      () async {
+    await ensureQuantumPool(
+        auth: auth, addresses: notifier, network: HoosatNetwork.mainnet);
+    final quantum = notifier.quantumReceiveAddress!;
+    // the person turned the setting on
+    container.read(standardFirstProvider.notifier).state = true;
+    final shown = container.read(shownReceiveAddressProvider);
+    expect(shown.type, AddressType.receive);
+    expect(shown.encoded, notifier.receiveAddress.encoded);
+    expect(shown.encoded == quantum.encoded, isFalse);
+    // the quantum-safe address is still one tap away on the same screen
+    container.read(receiveUseStandardProvider.notifier).state = false;
+    expect(container.read(shownReceiveAddressProvider).encoded, quantum.encoded);
+    // and turning the setting off again goes back to quantum-safe first
+    container.read(standardFirstProvider.notifier).state = false;
+    expect(container.read(receiveUseStandardProvider), isFalse);
+    expect(container.read(shownReceiveAddressProvider).encoded, quantum.encoded);
+  });
+
   test('once the shown quantum address is used, the next one is shown', () async {
     await ensureQuantumPool(
         auth: auth, addresses: notifier, network: HoosatNetwork.mainnet);
@@ -159,6 +181,7 @@ void main() {
     await settle(reopened);
     final fresh = ProviderContainer(overrides: [
       addressNotifierProvider.overrideWith((ref) => reopened),
+      standardFirstProvider.overrideWith((ref) => false),
     ]);
     fresh.listen(addressNotifierProvider, (_, __) {});
     fresh.listen(shownReceiveAddressProvider, (_, __) {});

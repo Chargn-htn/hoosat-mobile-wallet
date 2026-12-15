@@ -1650,6 +1650,16 @@ class AppLocalizationsJa extends AppLocalizations {
       '追加のセキュリティ用アドレスを準備できませんでした。コインは移動していません。接続を確認して、1分ほどしてからもう一度お試しください。';
 
   @override
+  String get standardFirstTitle => '標準アドレスを先に表示';
+
+  @override
+  String get standardFirstOn =>
+      'オン。着金画面は標準アドレスで開きます。量子耐性アドレスもそのまま使え、いつでも切り替えられます。';
+
+  @override
+  String get standardFirstOff => 'オフ。着金画面は量子耐性アドレスで開き、標準アドレスへ切り替えるスイッチがあります。';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'コインの移動先が見つかりませんでした。コインは移動していません。このウィンドウを閉じて、1分ほどしてからもう一度お試しください。';
 

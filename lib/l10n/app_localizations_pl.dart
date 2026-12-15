@@ -1693,6 +1693,17 @@ class AppLocalizationsPl extends AppLocalizations {
       'Nie udało się przygotować Twoich adresów dla dodatkowego bezpieczeństwa. Żadne monety nie zostały przeniesione. Sprawdź połączenie i spróbuj ponownie za minutę.';
 
   @override
+  String get standardFirstTitle => 'Najpierw pokazuj adresy standardowe';
+
+  @override
+  String get standardFirstOn =>
+      'Włączone. Ekrany odbierania otwierają się z adresem standardowym. Adresy odporne na komputery kwantowe nadal są dostępne i możesz przełączyć w dowolnej chwili.';
+
+  @override
+  String get standardFirstOff =>
+      'Wyłączone. Ekrany odbierania otwierają się z adresem odpornym na komputery kwantowe, z przełącznikiem na adres standardowy.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Nie udało się znaleźć miejsca, do którego mają trafić Twoje monety. Żadne monety nie zostały przeniesione. Zamknij to okno i spróbuj ponownie za minutę.';
 

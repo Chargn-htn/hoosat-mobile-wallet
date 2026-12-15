@@ -1703,6 +1703,17 @@ class AppLocalizationsDe extends AppLocalizations {
       'Die Adressen für die zusätzliche Sicherheit konnten nicht vorbereitet werden. Es wurden keine Coins verschoben. Bitte prüfe deine Verbindung und versuche es in einer Minute erneut.';
 
   @override
+  String get standardFirstTitle => 'Standardadressen zuerst anzeigen';
+
+  @override
+  String get standardFirstOn =>
+      'An. Die Empfangen-Bildschirme öffnen mit einer Standardadresse. Quantensichere Adressen bleiben verfügbar, und du kannst jederzeit wechseln.';
+
+  @override
+  String get standardFirstOff =>
+      'Aus. Die Empfangen-Bildschirme öffnen mit der quantensicheren Adresse, mit einem Schalter zu einer Standardadresse.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Es konnte nicht ermittelt werden, wohin deine Coins verschoben werden sollen. Es wurden keine Coins verschoben. Bitte schließe dieses Fenster und versuche es in einer Minute erneut.';
 

@@ -1677,6 +1677,17 @@ class AppLocalizationsVi extends AppLocalizations {
       'Không thể chuẩn bị các địa chỉ bảo mật bổ sung của bạn. Chưa có coin nào được chuyển đi. Vui lòng kiểm tra kết nối và thử lại sau một phút.';
 
   @override
+  String get standardFirstTitle => 'Hiện địa chỉ tiêu chuẩn trước';
+
+  @override
+  String get standardFirstOn =>
+      'Bật. Màn hình nhận mở ra với địa chỉ tiêu chuẩn. Địa chỉ an toàn lượng tử vẫn dùng được, và bạn có thể chuyển bất cứ lúc nào.';
+
+  @override
+  String get standardFirstOff =>
+      'Tắt. Màn hình nhận mở ra với địa chỉ an toàn lượng tử, kèm nút chuyển sang địa chỉ tiêu chuẩn.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Không thể tìm thấy nơi để chuyển coin của bạn. Chưa có coin nào được chuyển đi. Vui lòng đóng cửa sổ này và thử lại sau một phút.';
 

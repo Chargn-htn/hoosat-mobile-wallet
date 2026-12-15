@@ -1687,6 +1687,17 @@ class AppLocalizationsSq extends AppLocalizations {
       'Adresat e tua për sigurinë shtesë nuk u përgatitën dot. Asnjë monedhë nuk u zhvendos. Kontrollo lidhjen dhe provo përsëri pas një minute.';
 
   @override
+  String get standardFirstTitle => 'Shfaq fillimisht adresat standarde';
+
+  @override
+  String get standardFirstOn =>
+      'Aktiv. Ekranet e marrjes hapen me një adresë standarde. Adresat e sigurta kuantike mbeten të disponueshme dhe mund të ndërroni në çdo kohë.';
+
+  @override
+  String get standardFirstOff =>
+      'Joaktiv. Ekranet e marrjes hapen me adresën e sigurt kuantike, me një çelës për të kaluar te një adresë standarde.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Nuk u gjet dot se ku duhen zhvendosur monedhat e tua. Asnjë monedhë nuk u zhvendos. Mbylle këtë dritare dhe provo përsëri pas një minute.';
 

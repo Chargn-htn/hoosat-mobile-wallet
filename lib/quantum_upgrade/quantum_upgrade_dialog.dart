@@ -12,7 +12,6 @@ import '../util/friendly_error.dart';
 import '../util/keep_awake.dart';
 import '../util/numberutil.dart';
 import '../util/ui_util.dart';
-import '../wallet_address/quantum_auto_setup.dart';
 import '../wallet_address/quantum_discovery.dart';
 import '../wallet_address/quantum_pool.dart';
 import '../widgets/app_simpledialog.dart';
@@ -22,6 +21,7 @@ import 'quantum_status.dart';
 import 'upgrade_plan.dart';
 import 'upgrade_runner.dart';
 import 'wallet_upgrade_env.dart';
+import '../wallet_address/standard_first.dart';
 
 /// "Make your wallet quantum-safe": one button that moves every coin from the
 /// wallet's standard addresses to its own quantum-safe address, in as many
@@ -90,8 +90,7 @@ class _QuantumUpgradeDialogState extends ConsumerState<QuantumUpgradeDialog> {
       //    unlocked wallet): create the pool if the wallet has none yet.
       try {
         final notifier = ref.read(addressNotifierProvider);
-        await setQuantumOptOut(ref.read(settingsRepositoryProvider),
-            ref.read(walletProvider).wid, false);
+        await setStandardFirst(ref, false);
         if (notifier.hasQuantum) {
           await ensureQuantumPool(
             auth: ref.read(walletAuthProvider.notifier),

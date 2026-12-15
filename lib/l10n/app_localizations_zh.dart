@@ -1621,6 +1621,15 @@ class AppLocalizationsZh extends AppLocalizations {
       '无法准备好你的额外安全保护地址。没有任何币被转移。请检查网络连接，一分钟后再试一次。';
 
   @override
+  String get standardFirstTitle => '优先显示标准地址';
+
+  @override
+  String get standardFirstOn => '已开启。接收页面会先显示标准地址。抗量子地址仍可使用，你可以随时切换。';
+
+  @override
+  String get standardFirstOff => '已关闭。接收页面会先显示抗量子地址，并提供切换到标准地址的开关。';
+
+  @override
   String get upgradeQuantumNoDestination =>
       '找不到要把你的币转移到哪里。没有任何币被转移。请关闭此窗口，一分钟后再试一次。';
 

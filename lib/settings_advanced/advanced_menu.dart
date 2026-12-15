@@ -17,6 +17,7 @@ import 'change_address_mode_settings.dart';
 import 'compound_utxos_dialog.dart';
 import 'move_to_main_dialog.dart';
 import 'kpub_sheet.dart';
+import '../wallet_address/standard_first.dart';
 
 class AdvancedMenu extends ConsumerWidget {
   final VoidCallback onBackAction;
@@ -138,6 +139,19 @@ class AdvancedMenu extends ConsumerWidget {
                         iconSize: 28,
                         onPressed: showAccounts,
                       ),
+                      if (ref.read(walletAuthProvider.notifier).canUseQuantum) ...[
+                        Divider(height: 2, color: theme.text15),
+                        DoubleLineItemTwo(
+                          heading: l10n.standardFirstTitle,
+                          text: ref.watch(standardFirstProvider)
+                              ? l10n.standardFirstOn
+                              : l10n.standardFirstOff,
+                          icon: Icons.swap_horiz,
+                          iconSize: 28,
+                          onPressed: () => setStandardFirst(
+                              ref, !ref.read(standardFirstProvider)),
+                        ),
+                      ],
                       Divider(height: 2, color: theme.text15),
                       const ChangeAddressModeSettings(),
                       Divider(height: 2, color: theme.text15),

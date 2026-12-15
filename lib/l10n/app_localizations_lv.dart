@@ -1682,6 +1682,17 @@ class AppLocalizationsLv extends AppLocalizations {
       'Neizdevās sagatavot jūsu papildu drošības adreses. Neviena monēta nav pārvietota. Lūdzu, pārbaudiet savienojumu un pēc minūtes mēģiniet vēlreiz.';
 
   @override
+  String get standardFirstTitle => 'Vispirms rādīt standarta adreses';
+
+  @override
+  String get standardFirstOn =>
+      'Ieslēgts. Saņemšanas ekrāni atveras ar standarta adresi. Kvantu drošās adreses joprojām ir pieejamas, un jūs varat pārslēgties jebkurā laikā.';
+
+  @override
+  String get standardFirstOff =>
+      'Izslēgts. Saņemšanas ekrāni atveras ar kvantu drošo adresi, ar pārslēgu uz standarta adresi.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Neizdevās atrast, uz kurieni pārvietot jūsu monētas. Neviena monēta nav pārvietota. Lūdzu, aizveriet šo logu un pēc minūtes mēģiniet vēlreiz.';
 

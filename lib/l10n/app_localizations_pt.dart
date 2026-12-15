@@ -1702,6 +1702,17 @@ class AppLocalizationsPt extends AppLocalizations {
       'Não foi possível preparar seus endereços de segurança extra. Nenhuma moeda foi movida. Verifique sua conexão e tente novamente em um minuto.';
 
   @override
+  String get standardFirstTitle => 'Mostrar primeiro os endereços padrão';
+
+  @override
+  String get standardFirstOn =>
+      'Ativado. As telas de recebimento abrem com um endereço padrão. Os endereços resistentes a quântico continuam disponíveis, e você pode alternar quando quiser.';
+
+  @override
+  String get standardFirstOff =>
+      'Desativado. As telas de recebimento abrem com o endereço resistente a quântico, com um botão para trocar para um endereço padrão.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Não foi possível encontrar para onde mover suas moedas. Nenhuma moeda foi movida. Feche esta janela e tente novamente em um minuto.';
 

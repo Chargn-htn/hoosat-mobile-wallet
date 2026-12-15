@@ -1688,6 +1688,17 @@ class AppLocalizationsNo extends AppLocalizations {
       'Kunne ikke gjøre adressene for ekstra sikkerhet klare. Ingen mynter er flyttet. Sjekk tilkoblingen din og prøv igjen om et minutt.';
 
   @override
+  String get standardFirstTitle => 'Vis standardadresser først';
+
+  @override
+  String get standardFirstOn =>
+      'På. Mottaksskjermer åpnes med en standardadresse. Kvantesikre adresser er fortsatt tilgjengelige, og du kan bytte når som helst.';
+
+  @override
+  String get standardFirstOff =>
+      'Av. Mottaksskjermer åpnes med den kvantesikre adressen, med en bryter til en standardadresse.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Kunne ikke finne ut hvor myntene dine skal flyttes. Ingen mynter er flyttet. Lukk dette vinduet og prøv igjen om et minutt.';
 

@@ -1714,6 +1714,17 @@ class AppLocalizationsEs extends AppLocalizations {
       'No se pudieron preparar tus direcciones de seguridad extra. No se ha movido ninguna moneda. Revisa tu conexión e inténtalo de nuevo en un minuto.';
 
   @override
+  String get standardFirstTitle => 'Mostrar primero las direcciones estándar';
+
+  @override
+  String get standardFirstOn =>
+      'Activado. Las pantallas de recepción se abren con una dirección estándar. Las direcciones resistentes a cuánticos siguen disponibles y puedes cambiar cuando quieras.';
+
+  @override
+  String get standardFirstOff =>
+      'Desactivado. Las pantallas de recepción se abren con la dirección resistente a cuánticos, con un interruptor para pasar a una estándar.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'No se pudo encontrar adónde mover tus monedas. No se ha movido ninguna moneda. Cierra esta ventana e inténtalo de nuevo en un minuto.';
 

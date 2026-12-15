@@ -1702,6 +1702,17 @@ class AppLocalizationsIt extends AppLocalizations {
       'Non è stato possibile preparare i tuoi indirizzi per la sicurezza extra. Nessuna moneta è stata spostata. Controlla la connessione e riprova tra un minuto.';
 
   @override
+  String get standardFirstTitle => 'Mostra prima gli indirizzi standard';
+
+  @override
+  String get standardFirstOn =>
+      'Attivo. Le schermate di ricezione si aprono con un indirizzo standard. Gli indirizzi resistenti ai quantistici restano disponibili e puoi cambiare in qualsiasi momento.';
+
+  @override
+  String get standardFirstOff =>
+      'Disattivo. Le schermate di ricezione si aprono con l\'indirizzo resistente ai quantistici, con un interruttore per passare a uno standard.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Non è stato possibile trovare dove spostare le tue monete. Nessuna moneta è stata spostata. Chiudi questa finestra e riprova tra un minuto.';
 

@@ -1693,6 +1693,17 @@ class AppLocalizationsEu extends AppLocalizations {
       'Ezin izan dira prestatu segurtasun gehigarriko helbideak. Ez da txanponik mugitu. Egiaztatu zure konexioa eta saiatu berriro minutu bat barru.';
 
   @override
+  String get standardFirstTitle => 'Erakutsi helbide estandarrak lehenengo';
+
+  @override
+  String get standardFirstOn =>
+      'Aktibatuta. Jasotzeko pantailak helbide estandar batekin irekitzen dira. Helbide kuantiko-seguruak eskuragarri jarraitzen dute, eta noiznahi alda dezakezu.';
+
+  @override
+  String get standardFirstOff =>
+      'Desaktibatuta. Jasotzeko pantailak helbide kuantiko-segurua erabiliz irekitzen dira, helbide estandar batera pasatzeko etengailu batekin.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Ezin izan da aurkitu non mugitu zure txanponak. Ez da txanponik mugitu. Itxi leiho hau eta saiatu berriro minutu bat barru.';
 

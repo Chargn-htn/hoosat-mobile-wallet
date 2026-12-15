@@ -1679,6 +1679,17 @@ class AppLocalizationsSl extends AppLocalizations {
       'Vaših naslovov za dodatno varnost ni bilo mogoče pripraviti. Noben kovanec ni bil premaknjen. Preverite povezavo in poskusite znova čez minuto.';
 
   @override
+  String get standardFirstTitle => 'Najprej prikaži standardne naslove';
+
+  @override
+  String get standardFirstOn =>
+      'Vklopljeno. Zasloni za prejem se odprejo s standardnim naslovom. Kvantno varni naslovi ostanejo na voljo, preklopite pa lahko kadar koli.';
+
+  @override
+  String get standardFirstOff =>
+      'Izklopljeno. Zasloni za prejem se odprejo s kvantno varnim naslovom, s stikalom za preklop na standardni naslov.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Ni bilo mogoče ugotoviti, kam premakniti vaše kovance. Noben kovanec ni bil premaknjen. Zaprite to okno in poskusite znova čez minuto.';
 

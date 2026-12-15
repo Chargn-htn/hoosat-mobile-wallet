@@ -1690,6 +1690,17 @@ class AppLocalizationsCa extends AppLocalizations {
       'No s\'han pogut preparar les adreces de seguretat extra. No s\'ha mogut cap moneda. Comprova la connexió i torna-ho a provar d\'aquí a un minut.';
 
   @override
+  String get standardFirstTitle => 'Mostra primer les adreces estàndard';
+
+  @override
+  String get standardFirstOn =>
+      'Activat. Les pantalles de recepció s\'obren amb una adreça estàndard. Les adreces resistents a quàntics continuen disponibles i pots canviar en qualsevol moment.';
+
+  @override
+  String get standardFirstOff =>
+      'Desactivat. Les pantalles de recepció s\'obren amb l\'adreça resistent a quàntics, amb un interruptor per passar a una d\'estàndard.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'No s\'ha pogut trobar on moure les teves monedes. No s\'ha mogut cap moneda. Tanca aquesta finestra i torna-ho a provar d\'aquí a un minut.';
 

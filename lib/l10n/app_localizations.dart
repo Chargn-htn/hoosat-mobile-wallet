@@ -3212,6 +3212,24 @@ abstract class AppLocalizations {
   /// **'Could not get your quantum-safe addresses ready. No coins have moved. Please check your connection and try again in a minute.'**
   String get upgradeQuantumSetupFailed;
 
+  /// No description provided for @standardFirstTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Show standard addresses first'**
+  String get standardFirstTitle;
+
+  /// No description provided for @standardFirstOn.
+  ///
+  /// In en, this message translates to:
+  /// **'On. Receive screens open on a standard address. Quantum-safe addresses stay available, and you can switch at any time.'**
+  String get standardFirstOn;
+
+  /// No description provided for @standardFirstOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Off. Receive screens open on the quantum-safe address, with a switch to a standard one.'**
+  String get standardFirstOff;
+
   /// No description provided for @upgradeQuantumNoDestination.
   ///
   /// In en, this message translates to:

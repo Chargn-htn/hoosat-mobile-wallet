@@ -1705,6 +1705,17 @@ class AppLocalizationsRo extends AppLocalizations {
       'Nu s-au putut pregăti adresele tale pentru securitatea suplimentară. Nicio monedă nu a fost mutată. Te rugăm să verifici conexiunea și să încerci din nou peste un minut.';
 
   @override
+  String get standardFirstTitle => 'Afișează mai întâi adresele standard';
+
+  @override
+  String get standardFirstOn =>
+      'Activat. Ecranele de primire se deschid cu o adresă standard. Adresele rezistente cuantic rămân disponibile și poți comuta oricând.';
+
+  @override
+  String get standardFirstOff =>
+      'Dezactivat. Ecranele de primire se deschid cu adresa rezistentă cuantic, cu un comutator către o adresă standard.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Nu s-a putut găsi unde să fie mutate monedele tale. Nicio monedă nu a fost mutată. Te rugăm să închizi această fereastră și să încerci din nou peste un minut.';
 

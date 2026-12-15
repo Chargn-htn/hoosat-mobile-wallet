@@ -1692,6 +1692,17 @@ class AppLocalizationsId extends AppLocalizations {
       'Tidak dapat menyiapkan alamat keamanan ekstra Anda. Tidak ada koin yang dipindahkan. Silakan periksa koneksi Anda dan coba lagi satu menit lagi.';
 
   @override
+  String get standardFirstTitle => 'Tampilkan alamat standar lebih dulu';
+
+  @override
+  String get standardFirstOn =>
+      'Aktif. Layar terima terbuka dengan alamat standar. Alamat aman kuantum tetap tersedia, dan Anda bisa beralih kapan saja.';
+
+  @override
+  String get standardFirstOff =>
+      'Nonaktif. Layar terima terbuka dengan alamat aman kuantum, dengan tombol untuk beralih ke alamat standar.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Tidak dapat menemukan tujuan pemindahan koin Anda. Tidak ada koin yang dipindahkan. Silakan tutup jendela ini dan coba lagi satu menit lagi.';
 

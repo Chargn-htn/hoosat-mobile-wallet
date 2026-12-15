@@ -1686,6 +1686,17 @@ class AppLocalizationsTl extends AppLocalizations {
       'Hindi na-ready ang mga address mo para sa dagdag na seguridad. Walang coin na nailipat. Pakisuri ang koneksyon mo at subukan ulit pagkalipas ng isang minuto.';
 
   @override
+  String get standardFirstTitle => 'Ipakita muna ang mga standard na address';
+
+  @override
+  String get standardFirstOn =>
+      'Naka-on. Magbubukas ang mga Receive screen sa standard na address. Mananatiling available ang mga quantum-safe na address, at puwede kang lumipat anumang oras.';
+
+  @override
+  String get standardFirstOff =>
+      'Naka-off. Magbubukas ang mga Receive screen sa quantum-safe na address, na may switch papunta sa standard na address.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Hindi nahanap kung saan ililipat ang mga coin mo. Walang coin na nailipat. Pakisara ang window na ito at subukan ulit pagkalipas ng isang minuto.';
 

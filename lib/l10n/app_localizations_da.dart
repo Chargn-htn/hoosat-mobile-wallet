@@ -1690,6 +1690,17 @@ class AppLocalizationsDa extends AppLocalizations {
       'Adresserne til den ekstra sikkerhed kunne ikke gøres klar. Ingen mønter er flyttet. Tjek din forbindelse, og prøv igen om et øjeblik.';
 
   @override
+  String get standardFirstTitle => 'Vis standardadresser først';
+
+  @override
+  String get standardFirstOn =>
+      'Til. Modtagskærme åbner med en standardadresse. Kvantesikre adresser er stadig tilgængelige, og du kan skifte når som helst.';
+
+  @override
+  String get standardFirstOff =>
+      'Fra. Modtagskærme åbner med den kvantesikre adresse, med en kontakt til en standardadresse.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Vi kunne ikke finde ud af, hvor dine mønter skal flyttes hen. Ingen mønter er flyttet. Luk dette vindue, og prøv igen om et øjeblik.';
 

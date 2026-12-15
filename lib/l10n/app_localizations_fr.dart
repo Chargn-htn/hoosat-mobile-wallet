@@ -1721,6 +1721,17 @@ class AppLocalizationsFr extends AppLocalizations {
       'Impossible de préparer vos adresses de sécurité supplémentaire. Aucune pièce n\'a été déplacée. Vérifiez votre connexion et réessayez dans une minute.';
 
   @override
+  String get standardFirstTitle => 'Afficher d\'abord les adresses standard';
+
+  @override
+  String get standardFirstOn =>
+      'Activé. Les écrans de réception s\'ouvrent sur une adresse standard. Les adresses résistantes au quantique restent disponibles, et vous pouvez changer à tout moment.';
+
+  @override
+  String get standardFirstOff =>
+      'Désactivé. Les écrans de réception s\'ouvrent sur l\'adresse résistante au quantique, avec un bouton pour passer à une adresse standard.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Impossible de trouver où déplacer vos pièces. Aucune pièce n\'a été déplacée. Fermez cette fenêtre et réessayez dans une minute.';
 

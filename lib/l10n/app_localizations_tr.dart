@@ -1697,6 +1697,17 @@ class AppLocalizationsTr extends AppLocalizations {
       'Ek güvenlik adresleriniz hazırlanamadı. Hiçbir para taşınmadı. Lütfen bağlantınızı kontrol edin ve bir dakika sonra tekrar deneyin.';
 
   @override
+  String get standardFirstTitle => 'Standart adresleri önce göster';
+
+  @override
+  String get standardFirstOn =>
+      'Açık. Alma ekranları standart adresle açılır. Kuantum güvenli adresler kullanılabilir kalır ve istediğiniz zaman geçiş yapabilirsiniz.';
+
+  @override
+  String get standardFirstOff =>
+      'Kapalı. Alma ekranları kuantum güvenli adresle açılır; standart adrese geçmek için bir anahtar bulunur.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Paralarınızın taşınacağı yer bulunamadı. Hiçbir para taşınmadı. Lütfen bu pencereyi kapatın ve bir dakika sonra tekrar deneyin.';
 

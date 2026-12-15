@@ -1690,6 +1690,17 @@ class AppLocalizationsMs extends AppLocalizations {
       'Tidak dapat menyediakan alamat keselamatan tambahan anda. Tiada syiling telah dipindahkan. Sila semak sambungan anda dan cuba lagi sebentar lagi.';
 
   @override
+  String get standardFirstTitle => 'Papar alamat standard dahulu';
+
+  @override
+  String get standardFirstOn =>
+      'Hidup. Skrin terima dibuka dengan alamat standard. Alamat selamat kuantum kekal tersedia, dan anda boleh bertukar pada bila-bila masa.';
+
+  @override
+  String get standardFirstOff =>
+      'Mati. Skrin terima dibuka dengan alamat selamat kuantum, dengan suis untuk beralih ke alamat standard.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Tidak dapat mencari tempat untuk memindahkan syiling anda. Tiada syiling telah dipindahkan. Sila tutup tetingkap ini dan cuba lagi sebentar lagi.';
 

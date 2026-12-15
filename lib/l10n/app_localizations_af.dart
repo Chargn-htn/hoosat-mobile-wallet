@@ -1684,6 +1684,17 @@ class AppLocalizationsAf extends AppLocalizations {
       'Kon nie die adresse vir die ekstra veiligheid gereed kry nie. Geen muntstukke is geskuif nie. Kontroleer asseblief jou verbinding en probeer oor \'n minuut weer.';
 
   @override
+  String get standardFirstTitle => 'Wys eers standaardadresse';
+
+  @override
+  String get standardFirstOn =>
+      'Aan. Ontvangskerms maak met \'n standaardadres oop. Kwantumveilige adresse bly beskikbaar, en jy kan enige tyd wissel.';
+
+  @override
+  String get standardFirstOff =>
+      'Af. Ontvangskerms maak met die kwantumveilige adres oop, met \'n skakelaar na \'n standaardadres.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Kon nie vind waarheen om jou muntstukke te skuif nie. Geen muntstukke is geskuif nie. Maak asseblief hierdie venster toe en probeer oor \'n minuut weer.';
 

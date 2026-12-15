@@ -1686,6 +1686,17 @@ class AppLocalizationsCs extends AppLocalizations {
       'Nepodařilo se připravit adresy pro další zabezpečení. Žádné mince se nepřesunuly. Zkontrolujte prosím připojení a zkuste to znovu za minutu.';
 
   @override
+  String get standardFirstTitle => 'Zobrazovat nejdřív standardní adresy';
+
+  @override
+  String get standardFirstOn =>
+      'Zapnuto. Obrazovky pro příjem se otevřou se standardní adresou. Kvantově bezpečné adresy zůstávají dostupné a můžete kdykoli přepnout.';
+
+  @override
+  String get standardFirstOff =>
+      'Vypnuto. Obrazovky pro příjem se otevřou s kvantově bezpečnou adresou a s přepínačem na standardní adresu.';
+
+  @override
   String get upgradeQuantumNoDestination =>
       'Nepodařilo se zjistit, kam své mince přesunout. Žádné mince se nepřesunuly. Zavřete prosím toto okno a zkuste to znovu za minutu.';
 
