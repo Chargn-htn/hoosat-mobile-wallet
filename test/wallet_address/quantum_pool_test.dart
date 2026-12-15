@@ -328,6 +328,25 @@ void main() {
         [1, 2, 3, 4, 5]);
   });
 
+  test('a new quantum account never takes the address Main is showing', () async {
+    await ensureQuantumPool(
+        auth: auth, addresses: notifier, network: HoosatNetwork.mainnet);
+    // index 0 stands for Main, so Main shows 0 until something is used
+    final shown = notifier.quantumReceiveAddress!;
+    expect(shown.index, 0);
+    final account = await notifier.takeQuantumAccountAddress();
+    expect(account, isNotNull);
+    expect(account!.encoded, isNot(shown.encoded));
+    expect(account.index, greaterThan(shown.index));
+    // the address that was shown still belongs to Main (never an account's)
+    expect(notifier.quantumPathOf(shown.encoded), isNotNull);
+    expect(notifier.quantumReceiveAddress!.encoded, isNot(account.encoded));
+    // a second account is different again
+    final second = await notifier.takeQuantumAccountAddress();
+    expect(second!.encoded, isNot(account.encoded));
+    expect(second.encoded, isNot(shown.encoded));
+  });
+
   test('WalletSigner refuses when the stored address does not match the seed key',
       () async {
     final bad = WalletAddress(

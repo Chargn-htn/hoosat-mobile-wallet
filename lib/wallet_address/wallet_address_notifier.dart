@@ -133,7 +133,9 @@ class WalletAddressNotifier extends SafeChangeNotifier
   /// and marks it used, so Main's receive rotation moves on. Index 0 stands for
   /// Main (quantum-safe) and is never taken. Null when the pool has no room.
   Future<WalletAddress?> takeQuantumAccountAddress() async {
-    var i = _quantumReceive.nextUnusedIndex;
+    // Skip the address Main (quantum-safe) is showing right now: it may already
+    // be on a screen or shared, and a late payment to it must stay Main's.
+    var i = _quantumReceive.nextUnusedIndex + 1;
     if (i < 1) i = 1;
     final a = _quantumReceive.addressAtIndex(i);
     if (a == null) return null;
